@@ -1,0 +1,5 @@
+# `flutter run -d chrome` serves the app here every time. The browser keeps saved data per address
+# (host + port), so a fixed port keeps progress from one launch to the next. See run_web.ps1.
+server:
+  host: localhost
+  port: 5180

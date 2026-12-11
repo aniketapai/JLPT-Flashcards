@@ -1,0 +1,150 @@
+1351	The office is on the fifth floor.	*オフィス=office|は=(topic)|五階=ごかい=fifth floor|です=is|。
+1352	I want to see the Olympics.	*オリンピック=Olympics|を=(object)|見たい=みたい=want to see (見る)|です=is|。
+1353	A new store opened.	新しい=あたらしい=new|店=みせ=store|が=(subject)|*オープンしました=opened (オープンする)|。
+1354	I got a haircut.	髪=かみ=hair|を=(object)|*カットしました=cut (カットする)|。
+1355	Let's meet at a café.	*カフェ=café|で=at|会いましょう=あいましょう=let's meet (会う)|。
+1356	This cake has a lot of calories.	この=this|ケーキ=cake|は=(topic)|*カロリー=calories|が=(subject)|高い=たかい=high|です=is|。
+1357	Can I pay by card?	*カード=card|で=by|払えます=はらえます=can pay (払う)|か=?|。
+1358	I canceled the reservation.	予約=よやく=reservation|を=(object)|*キャンセルしました=canceled (キャンセルする)|。
+1359	We camped by the river.	川=かわ=river|の=(of)|そば=side|で=at|*キャンプ=camping|しました=did (する)|。
+1360	I baked cookies.	*クッキー=cookies|を=(object)|焼きました=やきました=baked (焼く)|。
+1361	I listen to classical music.	*クラシック音楽=クラシックおんがく=classical music|を=(object)|聞きます=ききます=listen (聞く)|。
+1362	I went to karaoke with classmates.	*クラスメイト=classmates|と=with|カラオケ=karaoke|に=to|行きました=いきました=went (行く)|。
+1363	What do you do at Christmas?	*クリスマス=Christmas|に=at|何=なに=what|を=(object)|します=do|か=?|。
+1364	I put cream in my coffee.	コーヒー=coffee|に=in|*クリーム=cream|を=(object)|入れます=いれます=put (入れる)|。
+1365	The students are running on the sports ground.	学生=がくせい=students|が=(subject)|*グラウンド=sports ground|を=(on)|走っています=はしっています=are running (走る)|。
+1366	I poured wine into a glass.	*グラス=glass|に=into|ワイン=wine|を=(object)|注ぎました=そそぎました=poured (注ぐ)|。
+1367	He is a gourmet.	彼=かれ=he|は=(topic)|*グルメ=gourmet|です=is|。
+1368	I bought a grey coat.	*グレー=grey|の=(links)|コート=coat|を=(object)|買いました=かいました=bought (買う)|。
+1369	It's a global problem.	*グローバルな=global|問題=もんだい=problem|です=is|。
+1370	I put my glasses in their case.	眼鏡=めがね=glasses|を=(object)|*ケース=case|に=in|入れました=いれました=put (入れる)|。
+1371	I play games every day.	毎日=まいにち=every day|*ゲーム=games|を=(object)|します=play (する)|。
+1372	I saw a koala at the zoo.	動物園=どうぶつえん=zoo|で=at|*コアラ=koala|を=(object)|見ました=みました=saw (見る)|。
+1373	Communication is important.	*コミュニケーション=communication|は=(topic)|大切=たいせつ=important|です=is|。
+1374	I like comedy movies.	*コメディー=comedy|映画=えいが=movies|が=(subject)|好き=すき=like|です=is|。
+1375	I wear contact lenses.	*コンタクトレンズ=contact lenses|を=(object)|しています=wear (する)|。
+1376	He is the soccer team's coach.	彼=かれ=he|は=(topic)|サッカー=soccer|部=ぶ=club|の=(of)|*コーチ=coach|です=is|。
+1377	Please plug in the cord.	*コード=cord|を=(object)|コンセント=outlet|に=into|差してください=さしてください=please plug in (差す)|。
+1378	My father plays golf on Sundays.	父=ちち=(my) father|は=(topic)|日曜日=にちようび=Sunday|に=on|*ゴルフ=golf|を=(object)|します=plays (する)|。
+1379	He scored a goal.	彼=かれ=he|が=(subject)|*ゴール=goal|を=(object)|決めました=きめました=scored (決める)|。
+1380	I got a famous singer's autograph.	有名な=ゆうめいな=famous|歌手=かしゅ=singer|の=('s)|*サイン=autograph|を=(object)|もらいました=received (もらう)|。
+1381	My father is an office worker.	父=ちち=(my) father|は=(topic)|*サラリーマン=office worker|です=is|。
+1382	I'm wearing sunglasses.	*サングラス=sunglasses|を=(object)|かけています=am wearing (かける)|。
+1383	Santa Claus brought a present.	*サンタクロース=Santa Claus|が=(subject)|プレゼント=present|を=(object)|持ってきました=もってきました=brought (持ってくる)|。
+1384	I joined a tennis club.	テニス=tennis|の=(of)|*サークル=club|に=in|入りました=はいりました=joined (入る)|。
+1385	The service at this hotel is good.	この=this|ホテル=hotel|は=(topic)|*サービス=service|が=(subject)|いい=good|です=is|。
+1386	The new system was introduced.	新しい=あたらしい=new|*システム=system|が=(subject)|導入されました=どうにゅうされました=was introduced (導入する)|。
+1387	I drink orange juice.	オレンジ=orange|*ジュース=juice|を=(object)|飲みます=のみます=drink (飲む)|。
+1388	I always wear jeans.	いつも=always|*ジーンズ=jeans|を=(object)|はいています=wear (はく)|。
+1389	Please turn on the switch.	*スイッチ=switch|を=(object)|入れてください=いれてください=please turn on (入れる)|。
+1390	I go skiing in winter.	冬=ふゆ=winter|は=(topic)|*スキー=skiing|に=to|行きます=いきます=go (行く)|。
+1391	I went skating on the lake.	湖=みずうみ=lake|で=on|*スケート=skating|を=(object)|しました=did (する)|。
+1392	She has a good figure.	彼女=かのじょ=she|は=(topic)|*スタイル=figure|が=(subject)|いい=good|です=is|。
+1393	Please ask the staff.	*スタッフ=staff|に=to|聞いてください=きいてください=please ask (聞く)|。
+1394	The stands were full of fans.	*スタンド=stands|は=(topic)|ファン=fans|で=with|いっぱい=full|でした=was|。
+1395	I'm stressed from work.	仕事=しごと=work|で=from|*ストレス=stress|が=(subject)|たまっています=has built up (たまる)|。
+1396	I made pasta for dinner.	夕食=ゆうしょく=dinner|に=for|*パスタ=pasta|を=(object)|作りました=つくりました=made (作る)|。
+1397	I gave a speech at the wedding.	結婚式=けっこんしき=wedding|で=at|*スピーチ=speech|を=(object)|しました=did (する)|。
+1398	Please slow down.	*スピード=speed|を=(object)|落としてください=おとしてください=please lower (落とす)|。
+1399	This soup is hot.	この=this|*スープ=soup|は=(topic)|熱い=あつい=hot|です=is|。
+1400	I go to the sports center.	スポーツ=sports|*センター=center|に=to|通っています=かよっています=go regularly (通う)|。
+1401	That store is having a sale.	あの=that|店=みせ=store|で=at|*セール=sale|を=(object)|しています=is doing (する)|。
+1402	What's the title of this book?	この=this|本=ほん=book|の=('s)|*タイトル=title|は=(topic)|何=なん=what|です=is|か=?|。
+1403	Please use this towel.	この=this|*タオル=towel|を=(object)|使ってください=つかってください=please use (使う)|。
+1404	I'm on a diet.	*ダイエット=diet|中=ちゅう=during|です=am|。
+1405	She is wearing a diamond ring.	彼女=かのじょ=she|は=(topic)|*ダイヤ=diamond|の=(links)|指輪=ゆびわ=ring|を=(object)|しています=is wearing (する)|。
+1406	I'm learning to dance.	*ダンス=dance|を=(object)|習っています=ならっています=am learning (習う)|。
+1407	Our team won.	私たち=わたしたち=our|の=('s)|*チーム=team|が=(subject)|勝ちました=かちました=won (勝つ)|。
+1408	Teamwork is important.	*チームワーク=teamwork|が=(subject)|大切=たいせつ=important|です=is|。
+1409	She works at a TV station.	彼女=かのじょ=she|は=(topic)|*テレビ局=テレビきょく=TV station|で=at|働いています=はたらいています=works (働く)|。
+1410	We put up a tent.	*テント=tent|を=(object)|張りました=はりました=put up (張る)|。
+1411	What is the theme of the essay?	作文=さくぶん=essay|の=(of)|*テーマ=theme|は=(topic)|何=なん=what|です=is|か=?|。
+1412	We had a discussion in class.	授業=じゅぎょう=class|で=in|*ディスカッション=discussion|を=(object)|しました=did (する)|。
+1413	I had dinner at a hotel.	ホテル=hotel|で=at|*ディナー=dinner|を=(object)|食べました=たべました=ate (食べる)|。
+1414	We're out of toilet paper.	*トイレットペーパー=toilet paper|が=(subject)|ありません=there isn't|。
+1415	I put tomatoes in the salad.	サラダ=salad|に=in|*トマト=tomato|を=(object)|入れました=いれました=put (入れる)|。
+1416	A big truck passed by.	大きな=おおきな=big|*トラック=truck|が=(subject)|通りました=とおりました=passed (通る)|。
+1417	Let's play cards.	*トランプ=playing cards|を=(object)|しましょう=let's do (する)|。
+1418	I train every day.	毎日=まいにち=every day|*トレーニング=training|を=(object)|しています=am doing (する)|。
+1419	The train went into a tunnel.	電車=でんしゃ=train|が=(subject)|*トンネル=tunnel|に=into|入りました=はいりました=entered (入る)|。
+1420	Let's go for a drive along the coast.	海岸=かいがん=coast|を=(along)|*ドライブ=drive|しましょう=let's do (する)|。
+1421	A drink is included in the set.	セット=set|に=in|*ドリンク=drink|が=(subject)|付いています=ついています=is included (付く)|。
+1422	The curry became thick and gooey.	カレー=curry|が=(subject)|*ドロドロ=gooey|に=(into)|なりました=became (なる)|。
+1423	We make products that meet customer needs.	お客様=おきゃくさま=customers|の=('s)|*ニーズ=needs|に=to|合った=あった=matching (合う)|商品=しょうひん=products|を=(object)|作ります=つくります=make (作る)|。
+1424	Please knock before entering.	入る=はいる=enter|前=まえ=before|に=(at)|*ノックしてください=please knock (ノックする)|。
+1425	We went hiking in the mountains.	山=やま=mountains|へ=to|*ハイキング=hiking|に=for|行きました=いきました=went (行く)|。
+1426	I made a ham sandwich.	*ハム=ham|の=(links)|サンドイッチ=sandwich|を=(object)|作りました=つくりました=made (作る)|。
+1427	I ate a hamburger for lunch.	昼=ひる=lunch|に=at|*ハンバーガー=hamburger|を=(object)|食べました=たべました=ate (食べる)|。
+1428	She plays the violin.	彼女=かのじょ=she|は=(topic)|*バイオリン=violin|を=(object)|弾きます=ひきます=plays (弾く)|。
+1429	He rides a motorcycle to work.	彼=かれ=he|は=(topic)|*バイク=motorcycle|で=by|通勤しています=つうきんしています=commutes (通勤する)|。
+1430	I bought a new bag.	新しい=あたらしい=new|*バッグ=bag|を=(object)|買いました=かいました=bought (買う)|。
+1431	Let's play badminton.	*バドミントン=badminton|を=(object)|しましょう=let's do (する)|。
+1432	Let's eat a well-balanced diet.	*バランス=balance|の=(of)|いい=good|食事=しょくじ=meals|を=(object)|しましょう=let's have (する)|。
+1433	I gave chocolate on Valentine's Day.	*バレンタインデー=Valentine's Day|に=on|チョコ=chocolate|を=(object)|あげました=gave (あげる)|。
+1434	I'm in a band.	*バンド=band|を=(object)|組んでいます=くんでいます=have formed (組む)|。
+1435	The pipe is clogged.	*パイプ=pipe|が=(subject)|詰まっています=つまっています=is clogged (詰まる)|。
+1436	I want to become a pilot.	*パイロット=pilot|に=(into)|なりたい=want to become (なる)|です=is|。
+1437	He passed the ball to me.	彼=かれ=he|は=(topic)|私=わたし=me|に=to|ボール=ball|を=(object)|*パスしました=passed (パスする)|。
+1438	Please show me your passport.	*パスポート=passport|を=(object)|見せてください=みせてください=please show (見せる)|。
+1439	It's 20 percent off.	二十=にじゅう=twenty|*パーセント=percent|オフ=off|です=is|。
+1440	This song was a big hit.	この=this|歌=うた=song|は=(topic)|大=だい=big|*ヒット=hit|しました=did (する)|。
+1441	I recorded a video.	*ビデオ=video|を=(object)|撮りました=とりました=took (撮る)|。
+1442	Cold beer is delicious.	冷たい=つめたい=cold|*ビール=beer|は=(topic)|おいしい=delicious|です=is|。
+1443	She is wearing earrings.	彼女=かのじょ=she|は=(topic)|*ピアス=earrings|を=(object)|しています=is wearing (する)|。
+1444	We went on a picnic at the park.	公園=こうえん=park|で=at|*ピクニック=picnic|を=(object)|しました=did (する)|。
+1445	Let's order pizza.	*ピザ=pizza|を=(object)|頼みましょう=たのみましょう=let's order (頼む)|。
+1446	He is the team's pitcher.	彼=かれ=he|は=(topic)|チーム=team|の=('s)|*ピッチャー=pitcher|です=is|。
+1447	I put the paper on the wall with pins.	*ピン=pins|で=with|紙=かみ=paper|を=(object)|壁=かべ=wall|に=on|留めました=とめました=fastened (留める)|。
+1448	I saved the file.	*ファイル=file|を=(object)|保存しました=ほぞんしました=saved (保存する)|。
+1449	Don't eat too much fast food.	*ファストフード=fast food|を=(object)|食べ過ぎないで=たべすぎないで=don't overeat (食べ過ぎる)|。
+1450	She is interested in fashion.	彼女=かのじょ=she|は=(topic)|*ファッション=fashion|に=in|興味=きょうみ=interest|が=(subject)|あります=there is|。
+1451	I eat fruit every morning.	毎朝=まいあさ=every morning|*フルーツ=fruit|を=(object)|食べます=たべます=eat (食べる)|。
+1452	I hit the brakes hard.	急=きゅう=sudden|*ブレーキ=brake|を=(object)|かけました=applied (かける)|。
+1453	This is a private matter.	これ=this|は=(topic)|*プライベート=private|な=(links)|こと=matter|です=is|。
+1454	Please pull out the plug.	*プラグ=plug|を=(object)|抜いてください=ぬいてください=please pull out (抜く)|。
+1455	This experience will be a plus.	この=this|経験=けいけん=experience|は=(topic)|*プラス=plus|に=(into)|なります=becomes (なる)|。
+1456	I'll give a presentation at the meeting.	会議=かいぎ=meeting|で=at|*プレゼンテーション=presentation|を=(object)|します=do|。
+1457	He is a professional soccer player.	彼=かれ=he|は=(topic)|*プロ=professional|の=(links)|サッカー=soccer|選手=せんしゅ=player|です=is|。
+1458	Please turn on the projector.	*プロジェクター=projector|を=(object)|つけてください=please turn on (つける)|。
+1459	A new project has started.	新しい=あたらしい=new|*プロジェクト=project|が=(subject)|始まりました=はじまりました=started (始まる)|。
+1460	I listen to music with headphones.	*ヘッドホン=headphones|で=with|音楽=おんがく=music|を=(object)|聞きます=ききます=listen (聞く)|。
+1461	I hang laundry on the balcony.	*ベランダ=balcony|に=on|洗濯物=せんたくもの=laundry|を=(object)|干します=ほします=hang to dry (干す)|。
+1462	Please fasten your seat belt.	シート=seat|*ベルト=belt|を=(object)|締めてください=しめてください=please fasten (締める)|。
+1463	I sat on a bench in the park.	公園=こうえん=park|の=(of)|*ベンチ=bench|に=on|座りました=すわりました=sat (座る)|。
+1464	The train arrived at platform 3.	電車=でんしゃ=train|が=(subject)|三番=さんばん=number 3|*ホーム=platform|に=at|着きました=つきました=arrived (着く)|。
+1465	I did a homestay in Japan.	日本=にほん=Japan|で=in|*ホームステイ=homestay|を=(object)|しました=did (する)|。
+1466	Please check our homepage.	*ホームページ=homepage|を=(object)|見てください=みてください=please look (見る)|。
+1467	Let's go bowling.	*ボウリング=bowling|に=to|行きましょう=いきましょう=let's go (行く)|。
+1468	Put the eggs in a bowl.	卵=たまご=eggs|を=(object)|*ボウル=bowl|に=in|入れます=いれます=put (入れる)|。
+1469	We rode a boat on the lake.	湖=みずうみ=lake|で=on|*ボート=boat|に=on|乗りました=のりました=rode (乗る)|。
+1470	The child is throwing a ball.	子ども=こども=child|が=(subject)|*ボール=ball|を=(object)|投げています=なげています=is throwing (投げる)|。
+1471	I'm wearing a mask.	*マスク=mask|を=(object)|しています=am wearing (する)|。
+1472	Mama, I'm hungry.	*ママ=mama|、|お腹=おなか=stomach|すいた=is empty (すく)|。
+1473	I live in an apartment.	*マンション=apartment|に=in|住んでいます=すんでいます=live (住む)|。
+1474	We bought vegetables at the market.	*マーケット=market|で=at|野菜=やさい=vegetables|を=(object)|買いました=かいました=bought (買う)|。
+1475	I put milk in my tea.	紅茶=こうちゃ=tea|に=in|*ミルク=milk|を=(object)|入れます=いれます=put (入れる)|。
+1476	He won a gold medal.	彼=かれ=he|は=(topic)|金=きん=gold|*メダル=medal|を=(object)|取りました=とりました=got (取る)|。
+1477	What are the merits of this plan?	この=this|計画=けいかく=plan|の=(of)|*メリット=merit|は=(topic)|何=なん=what|です=is|か=?|。
+1478	He is a member of our team.	彼=かれ=he|は=(topic)|チーム=team|の=(of)|*メンバー=member|です=is|。
+1479	She works as a model.	彼女=かのじょ=she|は=(topic)|*モデル=model|を=(object)|しています=is doing (する)|。
+1480	The players wore uniforms.	選手=せんしゅ=players|は=(topic)|*ユニフォーム=uniforms|を=(object)|着ました=きました=wore (着る)|。
+1481	He has a sense of humor.	彼=かれ=he|は=(topic)|*ユーモア=humor|が=(subject)|あります=there is|。
+1482	A yacht is floating on the sea.	海=うみ=sea|に=on|*ヨット=yacht|が=(subject)|浮かんでいます=うかんでいます=is floating (浮かぶ)|。
+1483	I eat yogurt for breakfast.	朝ご飯=あさごはん=breakfast|に=for|*ヨーグルト=yogurt|を=(object)|食べます=たべます=eat (食べる)|。
+1484	Do you have a lighter?	*ライター=lighter|を=(object)|持っています=もっています=have (持つ)|か=?|。
+1485	He is my rival.	彼=かれ=he|は=(topic)|私=わたし=my|の=('s)|*ライバル=rival|です=is|。
+1486	I bought a new tennis racket.	新しい=あたらしい=new|テニス=tennis|の=(of)|*ラケット=racket|を=(object)|買いました=かいました=bought (買う)|。
+1487	I go running every morning.	毎朝=まいあさ=every morning|*ランニング=running|を=(object)|しています=am doing (する)|。
+1488	I drink one liter of water a day.	一日=いちにち=one day|に=per|一=いち=one|*リットル=liter|の=(of)|水=みず=water|を=(object)|飲みます=のみます=drink (飲む)|。
+1489	I rented a car.	車=くるま=car|を=(object)|*レンタル=rental|しました=did (する)|。
+1490	A rocket was launched.	*ロケット=rocket|が=(subject)|打ち上げられました=うちあげられました=was launched (打ち上げる)|。
+1491	I like red wine.	赤=あか=red|*ワイン=wine|が=(subject)|好き=すき=like|です=is|。
+1492	Each person's opinion is important.	*一人一人=ひとりひとり=each person|の=('s)|意見=いけん=opinion|が=(subject)|大切=たいせつ=important|です=is|。
+1493	I stayed one night at a hotel.	ホテル=hotel|に=at|*一晩=ひとばん=one night|泊まりました=とまりました=stayed (泊まる)|。
+1494	He drank the beer in one gulp.	彼=かれ=he|は=(topic)|ビール=beer|を=(object)|*一気に=いっきに=in one go|飲みました=のみました=drank (飲む)|。
+1495	My boss is strict.	*上司=じょうし=boss|は=(topic)|厳しい=きびしい=strict|です=is|。
+1496	That lifestyle is unhealthy.	その=that|生活=せいかつ=lifestyle|は=(topic)|*不健康=ふけんこう=unhealthy|です=is|。
+1497	Nothing is impossible.	*不可能な=ふかのうな=impossible|こと=thing|は=(topic)|ない=there isn't|。
+1498	A reservation is unnecessary.	予約=よやく=reservation|は=(topic)|*不要=ふよう=unnecessary|です=is|。
+1499	What are the contents of the box?	箱=はこ=box|の=(of)|*中身=なかみ=contents|は=(topic)|何=なん=what|です=is|か=?|。
+1500	I have something to tell you.	話したい=はなしたい=want to tell (話す)|*事=こと=thing|が=(subject)|あります=there is|。

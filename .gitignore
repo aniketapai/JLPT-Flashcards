@@ -1,0 +1,11 @@
+node_modules
+dist
+
+# local database (your progress)
+userdata/
+
+# third-party Anki source decks (the built data/deck.json is committed)
+*.apkg
+
+*.log
+.claude/

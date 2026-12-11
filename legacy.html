@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>N3 Flashcards</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">N3 <span>Flashcards</span></div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="study" role="tab">Study</button>
+      <button class="tab" data-view="dict" role="tab">Dictionary <kbd>/</kbd></button>
+    </nav>
+    <button class="ghost icon" id="helpBtn" title="Keyboard shortcuts (?)">?</button>
+  </header>
+
+  <!-- ===== STUDY ===== -->
+  <main id="study" class="view">
+    <section class="controls">
+      <div class="seg" id="dirSeg" title="Direction (D)">
+        <button data-dir="jp">JP → EN</button>
+        <button data-dir="en">EN → JP</button>
+        <button data-dir="mix">Mixed</button>
+      </div>
+
+      <div class="range" id="rangeBox">
+        <div class="range-head">
+          <span>Cards</span>
+          <input type="number" id="fromNum" min="1" /> <span class="muted">to</span>
+          <input type="number" id="toNum" min="1" />
+          <span class="muted" id="rangeCount"></span>
+        </div>
+        <div class="dual" id="dual">
+          <div class="dual-track"><div class="dual-fill" id="dualFill"></div></div>
+          <input type="range" id="fromRange" min="1" step="1" aria-label="From card" />
+          <input type="range" id="toRange" min="1" step="1" aria-label="To card" />
+        </div>
+      </div>
+
+      <div class="opts">
+        <label class="chk"><input type="checkbox" id="shuffleChk" /> Shuffle</label>
+        <select id="filterSel" title="Which cards in the range">
+          <option value="all">All cards</option>
+          <option value="missed">Last marked bad</option>
+          <option value="new">Not studied yet</option>
+        </select>
+        <button class="primary" id="startBtn" title="Start new session (N)">Start <kbd>N</kbd></button>
+      </div>
+    </section>
+
+    <section class="progress">
+      <div class="bar"><div id="barFill"></div></div>
+      <div class="pstats">
+        <span id="pLeft"></span>
+        <span><span class="dot good"></span><span id="pGood">0</span></span>
+        <span><span class="dot bad"></span><span id="pBad">0</span></span>
+      </div>
+    </section>
+
+    <section class="stage">
+      <article class="card" id="card" tabindex="0" aria-live="polite"></article>
+    </section>
+
+    <section class="actions" id="actions">
+      <button class="ghost" id="undoBtn" title="Undo last answer (Z / Backspace)">↶ Undo <kbd>Z</kbd></button>
+      <button class="bad" id="badBtn" title="Bad: show again later (← / 1)">Bad <kbd>←</kbd></button>
+      <button class="ghost" id="flipBtn" title="Flip (Space)">Flip <kbd>Space</kbd></button>
+      <button class="good" id="goodBtn" title="Good (→ / 2)">Good <kbd>→</kbd></button>
+      <button class="ghost" id="speakBtn" title="Pronounce (P)">🔊 <kbd>P</kbd></button>
+    </section>
+  </main>
+
+  <!-- ===== DICTIONARY ===== -->
+  <main id="dict" class="view hidden">
+    <div class="search">
+      <input id="q" type="search" placeholder="Search kanji, kana, romaji or English…  (e.g. 事件, じけん, jiken, incident)" autocomplete="off" />
+      <span class="muted" id="qCount"></span>
+    </div>
+    <div class="dict-body">
+      <ul id="results" class="results"></ul>
+      <aside id="entry" class="entry"></aside>
+    </div>
+  </main>
+
+  <!-- ===== HELP ===== -->
+  <dialog id="help">
+    <h3>Keyboard</h3>
+    <table>
+      <tr><td><kbd>Space</kbd> <kbd>Enter</kbd></td><td>Flip card</td></tr>
+      <tr><td><kbd>→</kbd> <kbd>2</kbd> <kbd>L</kbd></td><td>Good</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>1</kbd> <kbd>H</kbd></td><td>Bad (card comes back later)</td></tr>
+      <tr><td><kbd>Z</kbd> <kbd>Backspace</kbd></td><td>Undo: go back to previous card</td></tr>
+      <tr><td><kbd>P</kbd></td><td>Pronounce word (Shift+P: sentence)</td></tr>
+      <tr><td><kbd>F</kbd> / <kbd>R</kbd></td><td>Toggle furigana / romaji in sentence</td></tr>
+      <tr><td><kbd>D</kbd></td><td>Switch direction JP→EN / EN→JP / Mixed</td></tr>
+      <tr><td><kbd>N</kbd></td><td>New session with current range</td></tr>
+      <tr><td><kbd>M</kbd></td><td>Practice cards missed this session</td></tr>
+      <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Range start −/+ 1 (Shift: end)</td></tr>
+      <tr><td><kbd>/</kbd></td><td>Dictionary search</td></tr>
+      <tr><td><kbd>Esc</kbd></td><td>Back to study / close</td></tr>
+    </table>
+    <p class="muted">Grading before flipping just flips the card, so you always see the answer first. Mouse wheel over the range bar moves the nearest handle.</p>
+    <form method="dialog"><button class="primary">Close</button></form>
+  </dialog>
+
+  <script src="js/kana.js"></script>
+  <script src="data/deck.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // Kotobako in Chrome, with a Chrome profile kept between runs so saved progress is still there
+      "name": "Kotobako (Chrome, keeps progress)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "kotobako",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "args": ["--web-port", "5180", "--web-browser-flag=--user-data-dir=${env:LOCALAPPDATA}\\Kotobako\\chrome-profile"]
+    },
+    {
+      "name": "Kotobako (Android device)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "kotobako",
+      "program": "lib/main.dart"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+116	I gave my mother a present.	母=はは=mother|に=to|*プレゼント=present|を=(object)|あげました=gave (あげる)|。
+117	The bell rang, so class is over.	*ベル=bell|が=(subject)|鳴った=なった=rang (鳴る)|から=because|授業=じゅぎょう=class|は=(topic)|終わりです=おわりです=is over|。
+118	Most of the students have gone home.	学生=がくせい=students|は=(topic)|*ほとんど=most|帰りました=かえりました=went home (帰る)|。
+119	First, wash your hands.	*まず=first|手=て=hands|を=(object)|洗いましょう=あらいましょう=let's wash (洗う)|。
+120	Summer vacation will be here soon.	*もうすぐ=soon|夏休み=なつやすみ=summer vacation|です=is|。
+121	If it rains, I won't go.	*もし=if|雨=あめ=rain|が=(subject)|降ったら=ふったら=if it falls (降る)|、|行きません=いきません=won't go (行く)|。
+122	I received a letter from my friend.	友達=ともだち=friend|から=from|手紙=てがみ=letter|を=(object)|*もらいました=received (もらう)|。
+123	I finally finished my homework.	*やっと=finally|宿題=しゅくだい=homework|が=(subject)|終わりました=おわりました=finished (終わる)|。
+124	As I thought, he didn't come.	*やっぱり=as expected|彼=かれ=he|は=(topic)|来ませんでした=きませんでした=didn't come (来る)|。
+125	As expected, Japanese is difficult.	*やはり=as expected|日本語=にほんご=Japanese|は=(topic)|難しい=むずかしい=difficult|です=is|。
+126	Please pay at the register.	*レジ=register|で=at|払ってください=はらってください=please pay (払う)|。
+127	I have to write a report by tomorrow.	明日=あした=tomorrow|まで=by|に=(by)|*レポート=report|を=(object)|書かなければなりません=かかなければなりません=must write (書く)|。
+128	My father still uses a word processor.	父=ちち=father|は=(topic)|まだ=still|*ワープロ=word processor|を=(object)|使っています=つかっています=uses (使う)|。
+129	I want to visit Kyoto once.	*一度=いちど=once|京都=きょうと=Kyoto|に=to|行ってみたい=いってみたい=want to try going (行く)|です=(polite)|。
+130	I studied as hard as I could.	*一生懸命=いっしょうけんめい=as hard as possible|勉強しました=べんきょうしました=studied (勉強する)|。
+131	The shop clerk was very polite.	店員=てんいん=clerk|は=(topic)|とても=very|*丁寧=ていねい=polite|でした=was|。
+132	Prices have gone up.	値段=ねだん=prices|が=(subject)|*上がりました=あがりました=went up (上がる)|。
+133	The temperature dropped in the evening.	夜=よる=evening|に=in|なって=becoming (なる)|気温=きおん=temperature|が=(subject)|*下がりました=さがりました=dropped (下がる)|。
+134	Please turn down the volume.	音=おと=volume|を=(object)|*下げてください=さげてください=please lower (下げる)|。
+135	The teacher gave me a dictionary.	先生=せんせい=teacher|が=(subject)|辞書=じしょ=dictionary|を=(object)|*下さいました=くださいました=gave (me) (下さる)|。
+136	We came down the mountain in the evening.	夕方=ゆうがた=evening|に=in|山=やま=mountain|を=(object)|*下りました=おりました=went down (下りる)|。
+137	Let's go down this slope.	この=this|坂=さか=slope|を=(object)|*下りましょう=くだりましょう=let's go down (下る)|。
+138	I lived in a boarding house when I was a student.	学生=がくせい=student|の=('s)|時=とき=time|、|*下宿=げしゅく=boarding house|に=in|住んでいました=すんでいました=lived (住む)|。
+139	I bought new underwear.	新しい=あたらしい=new|*下着=したぎ=underwear|を=(object)|買いました=かいました=bought (買う)|。
+140	The countryside is inconvenient without a car.	田舎=いなか=countryside|は=(topic)|車=くるま=car|が=(subject)|ない=not have|と=if|*不便=ふべん=inconvenient|です=is|。
+141	I want to travel around the world.	*世界=せかい=world|中=じゅう=throughout|を=(object)|旅行したい=りょこうしたい=want to travel (旅行する)|です=(polite)|。
+142	I look after my younger brother.	弟=おとうと=younger brother|の=('s)|*世話=せわ=looking after|を=(object)|します=do (する)|。
+143	I like both.	*両方=りょうほう=both|好き=すき=like|です=(polite)|。
+144	My younger sister is a middle school student.	妹=いもうと=younger sister|は=(topic)|*中学校=ちゅうがっこう=middle school|に=at|通っています=かよっています=attends (通う)|。
+145	Long time no see.	*久しぶり=ひさしぶり=it's been a while|です=is|ね=(isn't it)|。
+146	Please change trains at Shinjuku.	新宿=しんじゅく=Shinjuku|で=at|*乗り換えてください=のりかえてください=please transfer (乗り換える)|。
+147	What vehicle do you like?	どんな=what kind of|*乗り物=のりもの=vehicle|が=(subject)|好き=すき=like|です=(polite)|か=(question)|。
+148	The laundry has dried.	洗濯物=せんたくもの=laundry|が=(subject)|*乾きました=かわきました=dried (乾く)|。
+149	What are your plans for the weekend?	週末=しゅうまつ=weekend|の=('s)|*予定=よてい=plans|は=(topic)|何=なん=what|です=is|か=(question)|。
+150	I made a reservation at the restaurant.	レストラン=restaurant|を=(object)|*予約しました=よやくしました=reserved (予約する)|。
+151	Please prepare for tomorrow's class.	明日=あした=tomorrow|の=('s)|授業=じゅぎょう=class|の=('s)|*予習=よしゅう=preparation|を=(object)|してください=please do (する)|。
+152	The office is on the third floor.	*事務所=じむしょ=office|は=(topic)|三階=さんがい=third floor|に=on|あります=is (ある)|。
+153	There was a traffic accident this morning.	今朝=けさ=this morning|交通=こうつう=traffic|*事故=じこ=accident|が=(subject)|ありました=there was (ある)|。
+154	My grandfather passed away last year.	祖父=そふ=grandfather|は=(topic)|去年=きょねん=last year|*亡くなりました=なくなりました=passed away (亡くなる)|。
+155	Transportation in this town is convenient.	この=this|町=まち=town|は=(topic)|*交通=こうつう=transportation|が=(subject)|便利=べんり=convenient|です=is|。
+156	The population of this city is increasing.	この=this|市=し=city|の=('s)|*人口=じんこう=population|は=(topic)|増えています=ふえています=is increasing (増える)|。
+157	My younger sister collects dolls.	妹=いもうと=younger sister|は=(topic)|*人形=にんぎょう=dolls|を=(object)|集めています=あつめています=collects (集める)|。
+158	Are you free tonight?	*今夜=こんや=tonight|は=(topic)|暇=ひま=free|です=are|か=(question)|。
+159	Let's go together next time.	*今度=こんど=next time|一緒に=いっしょに=together|行きましょう=いきましょう=let's go (行く)|。
+160	It can't be helped.	*仕方=しかた=way|が=(subject)|ありません=there isn't (ある)|。
+161	There is a stain on my shirt.	シャツ=shirt|に=on|汚れ=よごれ=stain|が=(subject)|*付いています=ついています=is attached (付く)|。
+162	I went to the meeting in place of my father.	父=ちち=father|の=('s)|*代わり=かわり=substitute|に=as|会議=かいぎ=meeting|に=to|出ました=でました=attended (出る)|。
+163	I walk more than thirty minutes every day.	毎日=まいにち=every day|三十分=さんじゅっぷん=thirty minutes|*以上=いじょう=or more|歩きます=あるきます=walk (歩く)|。
+164	Children under six are free.	六歳=ろくさい=six years old|*以下=いか=or under|の=('s)|子供=こども=children|は=(topic)|無料=むりょう=free|です=is|。
+165	Please write it within 800 characters.	八百字=はっぴゃくじ=800 characters|*以内=いない=within|で=in|書いてください=かいてください=please write (書く)|。
+166	I don't eat anything other than vegetables.	野菜=やさい=vegetables|*以外=いがい=other than|は=(topic)|食べません=たべません=don't eat (食べる)|。
+167	The venue was full of people.	*会場=かいじょう=venue|は=(topic)|人=ひと=people|で=with|いっぱい=full|でした=was|。
+168	My father is a company employee.	父=ちち=father|は=(topic)|*会社員=かいしゃいん=company employee|です=is|。
+169	I practice Japanese conversation every day.	毎日=まいにち=every day|日本語=にほんご=Japanese|の=('s)|*会話=かいわ=conversation|を=(object)|練習します=れんしゅうします=practice (練習する)|。
+170	There is a meeting at ten tomorrow.	明日=あした=tomorrow|十時=じゅうじ=ten o'clock|から=from|*会議=かいぎ=meeting|が=(subject)|あります=there is (ある)|。
+171	Let's use the conference room on the second floor.	二階=にかい=second floor|の=('s)|*会議室=かいぎしつ=conference room|を=(object)|使いましょう=つかいましょう=let's use (使う)|。
+172	Please tell Mr. Tanaka that I'll be late.	田中さん=たなかさん=Mr. Tanaka|に=to|遅れる=おくれる=will be late (遅れる)|と=(quote)|*伝えてください=つたえてください=please tell (伝える)|。
+173	She looks like her mother.	彼女=かのじょ=she|は=(topic)|お母さん=おかあさん=mother|に=to|*似ています=にています=resembles (似る)|。
+174	Please write your address and name.	*住所=じゅうしょ=address|と=and|名前=なまえ=name|を=(object)|書いてください=かいてください=please write (書く)|。
+175	I like Japanese food, for example sushi and tempura.	*例えば=たとえば=for example|寿司=すし=sushi|や=and|天ぷら=てんぷら=tempura|が=(subject)|好き=すき=like|です=(polite)|。
+176	A tree fell over in the typhoon.	台風=たいふう=typhoon|で=because of|木=き=tree|が=(subject)|*倒れました=たおれました=fell over (倒れる)|。
+177	What is the price of this?	これ=this|の=('s)|*値段=ねだん=price|は=(topic)|いくら=how much|です=is|か=(question)|。
+178	I am a student.	*僕=ぼく=I|は=(topic)|学生=がくせい=student|です=am|。
+179	That building cost one hundred million yen.	その=that|建物=たてもの=building|は=(topic)|一=いち=one|*億=おく=hundred million|円=えん=yen|かかりました=cost (かかる)|。
+180	My grandmother is very kind.	祖母=そぼ=grandmother|は=(topic)|とても=very|*優しい=やさしい=kind|です=is|。
+181	My senior at school helped me.	学校=がっこう=school|の=('s)|*先輩=せんぱい=senior|が=(subject)|手伝ってくれました=てつだってくれました=helped me (手伝う)|。
+182	A light could be seen in the window.	窓=まど=window|に=in|*光=ひかり=light|が=(subject)|見えました=みえました=was visible (見える)|。
+183	The stars are shining.	星=ほし=stars|が=(subject)|*光っています=ひかっています=are shining (光る)|。
+184	I'll enter university in April.	四月=しがつ=April|に=in|大学=だいがく=university|に=(into)|*入学します=にゅうがくします=will enter (入学する)|。
+185	My father was hospitalized last week.	父=ちち=father|は=(topic)|先週=せんしゅう=last week|*入院しました=にゅういんしました=was hospitalized (入院する)|。
+186	I didn't understand it at all.	*全然=ぜんぜん=at all|分かりませんでした=わかりませんでした=didn't understand (分かる)|。
+187	My older brother is a civil servant.	兄=あに=older brother|は=(topic)|*公務員=こうむいん=civil servant|です=is|。
+188	How are you feeling?	お=(polite)|体=からだ=body|の=('s)|*具合=ぐあい=condition|は=(topic)|どう=how|です=is|か=(question)|。
+189	This is five hundred yen.	これ=this|は=(topic)|五百=ごひゃく=five hundred|*円=えん=yen|です=is|。
+190	I'll move the month after next.	*再来月=さらいげつ=month after next|引っ越します=ひっこします=will move (引っ越す)|。
+191	The exam is the week after next.	試験=しけん=exam|は=(topic)|*再来週=さらいしゅう=week after next|です=is|。
+192	Please copy the words on the blackboard into your notebook.	黒板=こくばん=blackboard|の=('s)|字=じ=letters|を=(object)|ノート=notebook|に=into|*写してください=うつしてください=please copy (写す)|。
+193	The beer is chilled.	ビール=beer|が=(subject)|*冷えています=ひえています=is chilled (冷える)|。
+194	It's hot, so please turn on the air conditioner.	暑い=あつい=hot|ので=because|*冷房=れいぼう=air conditioner|を=(object)|つけてください=please turn on (つける)|。
+195	I'll attend tomorrow's meeting.	明日=あした=tomorrow|の=('s)|会議=かいぎ=meeting|に=to|*出席します=しゅっせきします=will attend (出席する)|。
+196	Please come as early as possible.	*出来るだけ=できるだけ=as much as possible|早く=はやく=early (早い)|来てください=きてください=please come (来る)|。
+197	We will depart at eight o'clock.	八時=はちじ=eight o'clock|に=at|*出発します=しゅっぱつします=will depart (出発する)|。
+198	Please show me a different color.	*別=べつ=different|の=('s)|色=いろ=color|を=(object)|見せてください=みせてください=please show (見せる)|。
+199	I said goodbye to my friend at the station.	駅=えき=station|で=at|友達=ともだち=friend|と=with|*別れました=わかれました=parted (別れる)|。
+200	I often use the library.	よく=often|図書館=としょかん=library|を=(object)|*利用します=りようします=use (利用する)|。
+201	The glass fell and broke.	コップ=glass|が=(subject)|落ちて=おちて=fell (落ちる)|*割れました=われました=broke (割れる)|。
+202	The ratio of women in this class is high.	この=this|クラス=class|は=(topic)|女性=じょせい=women|の=('s)|*割合=わりあい=ratio|が=(subject)|高い=たかい=high|です=is|。
+203	He is very strong.	彼=かれ=he|は=(topic)|*力=ちから=strength|が=(subject)|強い=つよい=strong|です=is|。
+204	Please don't move.	*動かないでください=うごかないでください=please don't move (動く)|。
+205	I went to the zoo with my children.	子供=こども=children|と=with|*動物園=どうぶつえん=zoo|に=to|行きました=いきました=went (行く)|。
+206	Our team won the match.	私たち=わたしたち=our|の=('s)|チーム=team|が=(subject)|試合=しあい=match|に=(in)|*勝ちました=かちました=won (勝つ)|。
+207	Something smells good.	いい=good|*匂い=におい=smell|が=(subject)|します=there is (する)|ね=(isn't there)|。
+208	Shall I gift-wrap it?	プレゼント=gift|用=よう=for|に=(as)|*包みましょう=つつみましょう=shall I wrap (包む)|か=(question)|。
+209	My older brother studies medicine at university.	兄=あに=older brother|は=(topic)|大学=だいがく=university|で=at|*医学=いがく=medicine|を=(object)|勉強しています=べんきょうしています=is studying (勉強する)|。
+210	That's enough.	もう=already|*十分=じゅうぶん=enough|です=is|。
+211	I'll graduate from university next year.	来年=らいねん=next year|大学=だいがく=university|を=(object)|*卒業します=そつぎょうします=will graduate (卒業する)|。
+212	Swimming in this river is dangerous.	この=this|川=かわ=river|で=in|泳ぐ=およぐ=swimming (泳ぐ)|の=(nominalizer)|は=(topic)|*危険=きけん=dangerous|です=is|。
+213	The cause of the accident is not known.	事故=じこ=accident|の=('s)|*原因=げんいん=cause|は=(topic)|分かりません=わかりません=is not known (分かる)|。
+214	My father is very strict.	父=ちち=father|は=(topic)|とても=very|*厳しい=きびしい=strict|です=is|。
+215	I'll go tomorrow.	明日=あした=tomorrow|*参ります=まいります=will go (humble) (参る)|。
+216	Please write in pen or pencil.	ペン=pen|*又は=または=or|鉛筆=えんぴつ=pencil|で=with|書いてください=かいてください=please write (書く)|。
+217	My parents are against my plan.	両親=りょうしん=parents|は=(topic)|私=わたし=my|の=('s)|計画=けいかく=plan|に=to|*反対=はんたい=opposition|です=is|。
+218	I'd like to exchange this shirt.	この=this|シャツ=shirt|を=(object)|*取り替えて=とりかえて=exchanging (取り替える)|ください=please|。
+219	I'll take the exam next month.	来月=らいげつ=next month|試験=しけん=exam|を=(object)|*受けます=うけます=will take (受ける)|。
+220	Please ask at the reception desk.	*受付=うけつけ=reception|で=at|聞いてください=きいてください=please ask (聞く)|。
+221	Please, go ahead and eat.	どうぞ=please|*召し上がってください=めしあがってください=please eat (召し上がる)|。
+222	A typhoon is coming tomorrow.	明日=あした=tomorrow|*台風=たいふう=typhoon|が=(subject)|来ます=きます=will come (来る)|。
+223	I was scolded by my mother.	母=はは=mother|に=by|*叱られました=しかられました=was scolded (叱る)|。
+224	The bank is on the right side of the road.	銀行=ぎんこう=bank|は=(topic)|道=みち=road|の=('s)|*右側=みぎがわ=right side|に=on|あります=is (ある)|。
+225	This dress suits you well.	この=this|服=ふく=dress|は=(topic)|あなた=you|に=(to)|よく=well|*合います=あいます=suits (合う)|。
+226	Let's head to the station.	駅=えき=station|に=to|*向かいましょう=むかいましょう=let's head (向う)|。
+227	Are you a student?	*君=きみ=you|は=(topic)|学生=がくせい=student|です=are|か=(question)|。
+228	There are many shops around the station.	駅=えき=station|の=('s)|*周り=まわり=surroundings|に=in|は=(topic)|店=みせ=shops|が=(subject)|多い=おおい=many|です=are|。
+229	This soup has a weak flavor.	この=this|スープ=soup|は=(topic)|*味=あじ=flavor|が=(subject)|薄い=うすい=weak|です=is|。

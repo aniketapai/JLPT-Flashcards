@@ -1,0 +1,115 @@
+116	Where do you live?	*どこ=where|に=in|住んでいます=すんでいます=are living (住む)|か=(question)|。
+117	Which do you like, tea or coffee?	お茶=おちゃ=tea|と=and|コーヒー=coffee|と=and|*どちら=which one|が=(subject)|好き=すき=like|です=(polite)|か=(question)|。
+118	Which one is bigger?	*どっち=which one|が=(subject)|大きい=おおきい=big|です=is|か=(question)|。
+119	This cake is very delicious.	この=this|ケーキ=cake|は=(topic)|*とても=very|美味しい=おいしい=delicious|です=is|。
+120	Who is that person?	あの=that|方=かた=person|は=(topic)|*どなた=who|です=is|か=(question)|。
+121	Which bus goes to the station?	*どの=which|バス=bus|が=(subject)|駅=えき=station|へ=to|行きます=いきます=goes (行く)|か=(question)|。
+122	Which is your umbrella?	あなた=you|の=('s)|傘=かさ=umbrella|は=(topic)|*どれ=which|です=is|か=(question)|。
+123	What kind of music do you listen to?	*どんな=what kind of|音楽=おんがく=music|を=(object)|聞きます=ききます=listen to (聞く)|か=(question)|。
+124	Please cut the meat with a knife.	*ナイフ=knife|で=with|肉=にく=meat|を=(object)|切ってください=きってください=please cut (切る)|。
+125	Why didn't you come yesterday?	*なぜ=why|昨日=きのう=yesterday|来なかった=こなかった=didn't come (来る)|の=(explanation)|です=(polite)|か=(question)|。
+126	I bought apples, bananas and so on.	りんご=apples|や=and|バナナ=bananas|*など=and so on|を=(object)|買いました=かいました=bought (買う)|。
+127	I want to become a doctor.	医者=いしゃ=doctor|に=(into)|*なりたい=want to become (なる)|です=(polite)|。
+128	I watched the news this morning.	今朝=けさ=this morning|*ニュース=news|を=(object)|見ました=みました=watched (見る)|。
+129	Father wears a tie to work.	父=ちち=father|は=(topic)|*ネクタイ=tie|を=(object)|締めて=しめて=wearing (締める)|会社=かいしゃ=company|へ=to|行きます=いきます=goes (行く)|。
+130	Please write your name in the notebook.	*ノート=notebook|に=in|名前=なまえ=name|を=(object)|書いてください=かいてください=please write (書く)|。
+131	There is a party at my house tomorrow.	明日=あした=tomorrow|私=わたし=my|の=('s)|家=いえ=house|で=at|*パーティー=party|が=(subject)|あります=there is (ある)|。
+132	"Mr. Tanaka?" "Yes."	田中さん=たなかさん=Mr. Tanaka|。|「|*はい=yes|」|。
+133	I go to school by bus.	*バス=bus|で=by|学校=がっこう=school|へ=to|行きます=いきます=go (行く)|。
+134	I put butter on bread.	パン=bread|に=on|*バター=butter|を=(object)|塗ります=ぬります=spread (塗る)|。
+135	I eat bread in the morning.	朝=あさ=morning|は=(topic)|*パン=bread|を=(object)|食べます=たべます=eat (食べる)|。
+136	I lost my handkerchief.	*ハンカチ=handkerchief|を=(object)|無くしました=なくしました=lost (無くす)|。
+137	I bought film for my camera.	カメラ=camera|の=('s)|*フィルム=film|を=(object)|買いました=かいました=bought (買う)|。
+138	In summer I swim in the pool.	夏=なつ=summer|は=(topic)|*プール=pool|で=in|泳ぎます=およぎます=swim (泳ぐ)|。
+139	Please give me a fork.	*フォーク=fork|を=(object)|ください=please give|。
+140	Please open your book to page ten.	本=ほん=book|の=('s)|十=じゅう=ten|*ページ=page|を=(object)|開けてください=あけてください=please open (開ける)|。
+141	The cat is sleeping on the bed.	猫=ねこ=cat|が=(subject)|*ベッド=bed|の=('s)|上=うえ=on top|で=at|寝ています=ねています=is sleeping (寝る)|。
+142	Do you have a pet?	*ペット=pet|を=(object)|飼っています=かっています=are keeping (飼う)|か=(question)|。
+143	Can I borrow your pen?	*ペン=pen|を=(object)|貸してください=かしてください=please lend (貸す)|。
+144	Please write with a ballpoint pen.	*ボールペン=ballpoint pen|で=with|書いてください=かいてください=please write (書く)|。
+145	I put the key in my pocket.	鍵=かぎ=key|を=(object)|*ポケット=pocket|に=in|入れました=いれました=put (入れる)|。
+146	I put the letter in the postbox.	手紙=てがみ=letter|を=(object)|*ポスト=postbox|に=into|入れました=いれました=put (入れる)|。
+147	Please press this button.	この=this|*ボタン=button|を=(object)|押してください=おしてください=please press (押す)|。
+148	I stayed at a hotel near the station.	駅=えき=station|の=('s)|近く=ちかく=near|の=('s)|*ホテル=hotel|に=at|泊まりました=とまりました=stayed (泊まる)|。
+149	The food at this restaurant is bad.	この=this|店=みせ=shop|の=('s)|料理=りょうり=food|は=(topic)|*まずい=tastes bad|です=(polite)|。
+150	Please come again.	*また=again|来てください=きてください=please come (来る)|。
+151	It is still raining.	*まだ=still|雨=あめ=rain|が=(subject)|降っています=ふっています=is falling (降る)|。
+152	Please go straight along this road.	この=this|道=みち=road|を=(along)|*まっすぐ=straight|行ってください=いってください=please go (行く)|。
+153	The white shirt goes well with the blue tie.	白い=しろい=white|シャツ=shirt|と=and|青い=あおい=blue|ネクタイ=tie|が=(subject)|よく=well|*マッチしています=match (マッチする)|。
+154	The tower is 300 meters tall.	あの=that|塔=とう=tower|は=(topic)|高さ=たかさ=height|三百=さんびゃく=three hundred|*メートル=meters|です=is|。
+155	I already ate lunch.	*もう=already|昼御飯=ひるごはん=lunch|を=(object)|食べました=たべました=ate (食べる)|。
+156	Please say it once more.	*もう一度=もういちど=once more|言ってください=いってください=please say (言う)|。
+157	Hello, this is Tanaka.	*もしもし=hello (phone)|、|田中=たなか=Tanaka|です=is|。
+158	Of course I'll come too.	*もちろん=of course|私=わたし=I|も=also|行きます=いきます=will go (行く)|。
+159	Please speak more slowly.	*もっと=more|ゆっくり=slowly|話してください=はなしてください=please speak (話す)|。
+160	I'll do my homework now.	今=いま=now|から=from|宿題=しゅくだい=homework|を=(object)|*やります=will do (やる)|。
+161	Please speak slowly.	*ゆっくりと=slowly|話してください=はなしてください=please speak (話す)|。
+162	My father often reads the newspaper.	父=ちち=father|は=(topic)|*よく=often|新聞=しんぶん=newspaper|を=(object)|読みます=よみます=reads (読む)|。
+163	I listen to the radio in the car.	車=くるま=car|の=('s)|中=なか=inside|で=in|*ラジオ=radio|を=(object)|聞きます=ききます=listen to (聞く)|。
+164	My grandfather has many old records.	祖父=そふ=grandfather|は=(topic)|古い=ふるい=old|*レコード=records|を=(object)|沢山=たくさん=many|持っています=もっています=has (持つ)|。
+165	Let's eat at that restaurant.	あの=that|*レストラン=restaurant|で=at|食べましょう=たべましょう=let's eat (食べる)|。
+166	I iron my dress shirt.	*ワイシャツ=dress shirt|に=to|アイロン=iron|を=(object)|掛けます=かけます=apply (掛ける)|。
+167	One plus one is two.	*一=いち=one|足す=たす=plus (足す)|一=いち=one|は=(topic)|二=に=two|です=is|。
+168	Please give me one apple.	りんご=apple|を=(object)|*一つ=ひとつ=one|ください=please give|。
+169	I live alone.	*一人=ひとり=one person|で=(by)|住んでいます=すんでいます=am living (住む)|。
+170	The test is on the first of next month.	テスト=test|は=(topic)|来月=らいげつ=next month|の=('s)|*一日=ついたち=first day|です=is|。
+171	I went to Korea the year before last.	*一昨年=おととし=year before last|韓国=かんこく=Korea|へ=to|行きました=いきました=went (行く)|。
+172	The day before yesterday I met a friend.	*一昨日=おととい=day before yesterday|友達=ともだち=friend|に=(with)|会いました=あいました=met (会う)|。
+173	It snows a lot in January.	*一月=いちがつ=January|は=(topic)|雪=ゆき=snow|が=(subject)|よく=often|降ります=ふります=falls (降る)|。
+174	Which season do you like best?	どの=which|季節=きせつ=season|が=(subject)|*一番=いちばん=most|好き=すき=like|です=(polite)|か=(question)|。
+175	Let's go together.	*一緒に=いっしょに=together|行きましょう=いきましょう=let's go (行く)|。
+176	Seven times seven is forty-nine.	*七=しち=seven|かける=times|七=しち=seven|は=(topic)|四十九=よんじゅうきゅう=forty-nine|です=is|。
+177	There are seven candies in the box.	箱=はこ=box|に=in|飴=あめ=candies|が=(subject)|*七つ=ななつ=seven|あります=there are (ある)|。
+178	I'll go back to my country on the seventh.	*七日=なのか=the seventh|に=on|国=くに=country|へ=to|帰ります=かえります=will return (帰る)|。
+179	This bag is ten thousand yen.	この=this|鞄=かばん=bag|は=(topic)|一=いち=one|*万=まん=ten thousand|円=えん=yen|です=is|。
+180	My grandfather is still healthy.	祖父=そふ=grandfather|は=(topic)|まだ=still|*丈夫=じょうぶ=healthy|です=is|。
+181	I have three children.	子供=こども=children|が=(subject)|*三=さん=three|人=にん=people|います=there are (いる)|。
+182	Please give me three oranges.	みかん=oranges|を=(object)|*三つ=みっつ=three|ください=please give|。
+183	The party is on the third.	パーティー=party|は=(topic)|*三日=みっか=the third|です=is|。
+184	The cat is on top of the desk.	猫=ねこ=cat|は=(topic)|机=つくえ=desk|の=('s)|*上=うえ=on top|に=at|います=is (いる)|。
+185	If you have a question, please raise your hand.	質問=しつもん=question|が=(subject)|あったら=if there is (ある)|手=て=hand|を=(object)|*上げてください=あげてください=please raise (上げる)|。
+186	My mother is good at cooking.	母=はは=mother|は=(topic)|料理=りょうり=cooking|が=(subject)|*上手=じょうず=good at|です=is|。
+187	Please take off your jacket.	*上着=うわぎ=jacket|を=(object)|脱いでください=ぬいでください=please take off (脱ぐ)|。
+188	There is a cat under the table.	テーブル=table|の=('s)|*下=した=under|に=at|猫=ねこ=cat|が=(subject)|います=there is (いる)|。
+189	I am bad at singing.	私=わたし=I|は=(topic)|歌=うた=singing|が=(subject)|*下手=へた=bad at|です=am|。
+190	My parents live in the countryside.	*両親=りょうしん=parents|は=(topic)|田舎=いなか=countryside|に=in|住んでいます=すんでいます=are living (住む)|。
+191	Many people are lining up in front of the shop.	店=みせ=shop|の=('s)|前=まえ=in front|に=at|人=ひと=people|が=(subject)|沢山=たくさん=many|*並んでいます=ならんでいます=are lined up (並ぶ)|。
+192	Please line up the chairs.	椅子=いす=chairs|を=(object)|*並べてください=ならべてください=please line up (並べる)|。
+193	What is in the box?	箱=はこ=box|の=('s)|*中=なか=inside|に=in|何=なに=what|が=(subject)|あります=there is (ある)|か=(question)|。
+194	The moon is round.	月=つき=moon|は=(topic)|*丸い=まるい=round|です=is|。
+195	I get on the train at seven.	七時=しちじ=seven o'clock|に=at|電車=でんしゃ=train|に=onto|*乗ります=のります=get on (乗る)|。
+196	Lessons end at nine.	授業=じゅぎょう=lessons|は=(topic)|*九=く=nine|時=じ=o'clock|に=at|終わります=おわります=end (終わる)|。
+197	There are nine eggs.	卵=たまご=eggs|が=(subject)|*九つ=ここのつ=nine|あります=there are (ある)|。
+198	The ninth is Sunday.	*九日=ここのか=the ninth|は=(topic)|日曜日=にちようび=Sunday|です=is|。
+199	The answer is two.	答え=こたえ=answer|は=(topic)|*二=に=two|です=is|。
+200	I have two questions.	質問=しつもん=questions|が=(subject)|*二つ=ふたつ=two|あります=there are (ある)|。
+201	The two of us went to the movies.	*二人=ふたり=two people|で=(together)|映画=えいが=movie|を=(object)|見に=みに=to see (見る)|行きました=いきました=went (行く)|。
+202	My birthday is the twentieth.	誕生日=たんじょうび=birthday|は=(topic)|*二十日=はつか=the twentieth|です=is|。
+203	In Japan you become an adult at twenty.	日本=にほん=Japan|で=in|は=(topic)|*二十歳=はたち=twenty years old|で=at|大人=おとな=adult|に=(into)|なります=become (なる)|。
+204	The test is on the second.	試験=しけん=test|は=(topic)|*二日=ふつか=the second|です=is|。
+205	The store opens at five.	店=みせ=store|は=(topic)|*五=ご=five|時=じ=o'clock|に=at|開きます=あきます=opens (開く)|。
+206	Please give me five of those.	それ=that|を=(object)|*五つ=いつつ=five|ください=please give|。
+207	I'm going home on the fifth of May.	五月=ごがつ=May|*五日=いつか=the fifth|に=on|帰ります=かえります=will go home (帰る)|。
+208	Please turn right at that intersection.	あの=that|*交差点=こうさてん=intersection|を=(at)|右=みぎ=right|へ=to|曲がってください=まがってください=please turn (曲がる)|。
+209	I asked for directions at the police box.	*交番=こうばん=police box|で=at|道=みち=way|を=(object)|聞きました=ききました=asked (聞く)|。
+210	That person is my teacher.	あの=that|*人=ひと=person|は=(topic)|私=わたし=my|の=('s)|先生=せんせい=teacher|です=is|。
+211	What time is it now?	*今=いま=now|何時=なんじ=what time|です=is|か=(question)|。
+212	I'm going to Japan this year.	*今年=ことし=this year|日本=にほん=Japan|へ=to|行きます=いきます=will go (行く)|。
+213	It's hot today.	*今日=きょう=today|は=(topic)|暑い=あつい=hot|です=is|。
+214	What will you do tonight?	*今晩=こんばん=tonight|何=なに=what|を=(object)|します=will do (する)|か=(question)|。
+215	I'm busy this month.	*今月=こんげつ=this month|は=(topic)|忙しい=いそがしい=busy|です=am|。
+216	I got up at six this morning.	*今朝=けさ=this morning|六時=ろくじ=six o'clock|に=at|起きました=おきました=got up (起きる)|。
+217	There is a test this week.	*今週=こんしゅう=this week|テスト=test|が=(subject)|あります=there is (ある)|。
+218	My work ends at five.	*仕事=しごと=work|は=(topic)|五時=ごじ=five o'clock|に=at|終わります=おわります=ends (終わる)|。
+219	Do you have any other colors?	*他=ほか=other|の=('s)|色=いろ=colors|は=(topic)|あります=are there (ある)|か=(question)|。
+220	Tomorrow is a holiday.	明日=あした=tomorrow|は=(topic)|*休み=やすみ=holiday|です=is|。
+221	I had a cold, so I took the day off school.	風邪=かぜ=cold|で=because of|学校=がっこう=school|を=(object)|*休みました=やすみました=took off (休む)|。
+222	I'll meet a friend at the station.	駅=えき=station|で=at|友達=ともだち=friend|に=(with)|*会います=あいます=will meet (会う)|。
+223	My father works at a car company.	父=ちち=father|は=(topic)|車=くるま=car|の=('s)|*会社=かいしゃ=company|で=at|働いています=はたらいています=is working (働く)|。
+224	This chair is low.	この=this|椅子=いす=chair|は=(topic)|*低い=ひくい=low|です=is|。
+225	I live in Osaka.	大阪=おおさか=Osaka|に=in|*住んでいます=すんでいます=am living (住む)|。
+226	Please take care of your health.	*体=からだ=body|に=to|気をつけてください=きをつけてください=please take care (気をつける)|。
+227	What do you want to eat?	*何=なに=what|が=(subject)|食べたい=たべたい=want to eat (食べる)|です=(polite)|か=(question)|。
+228	Mother made a cake.	母=はは=mother|が=(subject)|ケーキ=cake|を=(object)|*作りました=つくりました=made (作る)|。
+229	I wrote a composition about my family.	家族=かぞく=family|について=about|*作文=さくぶん=composition|を=(object)|書きました=かきました=wrote (書く)|。
+230	May I use this computer?	この=this|パソコン=computer|を=(object)|*使っても=つかっても=even if (I) use (使う)|いい=OK|です=is|か=(question)|。

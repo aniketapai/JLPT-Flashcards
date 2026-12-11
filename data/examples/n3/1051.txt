@@ -1,0 +1,150 @@
+1051	I'm looking for a job.	*職=しょく=job|を=(object)|探しています=さがしています=am looking for (探す)|。
+1052	My workplace is near the station.	*職場=しょくば=workplace|は=(topic)|駅=えき=station|の=(of)|近く=ちかく=near|です=is|。
+1053	What is your occupation?	ご=(honorific)|*職業=しょくぎょう=occupation|は=(topic)|何=なん=what|です=is|か=?|。
+1054	My shoulders are stiff.	*肩=かた=shoulders|が=(subject)|こっています=are stiff (こる)|。
+1055	I grew up in Hokkaido.	私=わたし=I|は=(topic)|北海道=ほっかいどう=Hokkaido|で=in|*育ちました=そだちました=grew up (育つ)|。
+1056	My chest hurts.	*胸=むね=chest|が=(subject)|痛い=いたい=hurts|です=is|。
+1057	He has the ability to do this job.	彼=かれ=he|に=(for)|は=(topic)|この=this|仕事=しごと=job|を=(object)|する=do|*能力=のうりょく=ability|が=(subject)|ある=there is|。
+1058	I held my bag under my arm.	かばん=bag|を=(object)|*脇=わき=side; armpit|に=under|抱えました=かかえました=held (抱える)|。
+1059	The milk went bad.	牛乳=ぎゅうにゅう=milk|が=(subject)|*腐りました=くさりました=went bad (腐る)|。
+1060	I'm hungry.	*腹=はら=stomach|が=(subject)|減った=へった=got empty (減る)|。
+1061	I hurt my knee.	*膝=ひざ=knee|を=(object)|けがしました=injured (けがする)|。
+1062	I have confidence in my Japanese.	日本語=にほんご=Japanese|に=in|*自信=じしん=confidence|が=(subject)|あります=there is|。
+1063	The door opens automatically.	ドア=door|は=(topic)|*自動=じどう=automatic|で=(by)|開きます=あきます=opens (開く)|。
+1064	He boasts about his car.	彼=かれ=he|は=(topic)|車=くるま=car|を=(object)|*自慢しています=じまんしています=is boasting (自慢する)|。
+1065	The number of suicides is decreasing.	*自殺=じさつ=suicide|の=(of)|数=かず=number|が=(subject)|減っています=へっています=is decreasing (減る)|。
+1066	Please think for yourself.	あなた=you|*自身=じしん=yourself|で=by|考えてください=かんがえてください=please think (考える)|。
+1067	We reached a conclusion.	結論=けつろん=conclusion|に=to|*至りました=いたりました=reached (至る)|。
+1068	I burned my tongue.	*舌=した=tongue|を=(object)|やけどしました=burned (やけどする)|。
+1069	I came on a Japanese airline.	日本=にほん=Japan|の=('s)|*航空=こうくう=aviation|会社=がいしゃ=company|で=by|来ました=きました=came (来る)|。
+1070	I saw a play at the theater.	劇場=げきじょう=theater|で=at|*芝居=しばい=play|を=(object)|見ました=みました=watched (見る)|。
+1071	Don't enter the lawn.	*芝生=しばふ=lawn|に=into|入らないで=はいらないで=don't enter (入る)|ください=please|。
+1072	I'm interested in art.	*芸術=げいじゅつ=art|に=in|興味=きょうみ=interest|が=(subject)|あります=there is|。
+1073	Sprouts came out in spring.	春=はる=spring|に=in|*芽=め=sprouts|が=(subject)|出ました=でました=came out (出る)|。
+1074	This shop is popular with young people.	この=this|店=みせ=shop|は=(topic)|*若者=わかもの=young people|に=with|人気=にんき=popular|です=is|。
+1075	Life is hard now.	今=いま=now|は=(topic)|生活=せいかつ=life|が=(subject)|*苦しい=くるしい=hard|です=is|。
+1076	Many people suffer from illness.	多く=おおく=many|の=(of)|人=ひと=people|が=(subject)|病気=びょうき=illness|に=from|*苦しんでいます=くるしんでいます=are suffering (苦しむ)|。
+1077	My parents went through a lot of hardship.	両親=りょうしん=parents|は=(topic)|たくさん=a lot|*苦労しました=くろうしました=had hardship (苦労する)|。
+1078	I'm not good at math.	数学=すうがく=math|が=(subject)|*苦手=にがて=weak point|です=is|。
+1079	Work became a pain to him.	彼=かれ=he|に=for|とって=to; for (とる)|仕事=しごと=work|は=(topic)|*苦痛=くつう=agony|でした=was|。
+1080	The project cost an enormous amount of money.	その=that|計画=けいかく=project|に=for|*莫大な=ばくだいな=enormous|お金=おかね=money|が=(subject)|かかりました=cost (かかる)|。
+1081	The author of this book is Japanese.	この=this|本=ほん=book|の=('s)|*著者=ちょしゃ=author|は=(topic)|日本人=にほんじん=Japanese person|です=is|。
+1082	The tiger is sleeping.	*虎=とら=tiger|が=(subject)|寝ています=ねています=is sleeping (寝る)|。
+1083	I have a cavity.	*虫歯=むしば=cavity|が=(subject)|あります=there is|。
+1084	This is a train bound for Tokyo.	これ=this|は=(topic)|東京=とうきょう=Tokyo|*行き=ゆき=bound for|の=(links)|電車=でんしゃ=train|です=is|。
+1085	On the way there I went by bus.	*行き=いき=the way there|は=(topic)|バス=bus|で=by|行きました=いきました=went (行く)|。
+1086	The child has good manners.	その=that|子=こ=child|は=(topic)|*行儀=ぎょうぎ=manners|が=(subject)|いい=good|です=is|。
+1087	Let's act quickly.	早く=はやく=quickly|*行動しましょう=こうどうしましょう=let's act (行動する)|。
+1088	A satellite was launched.	*衛星=えいせい=satellite|が=(subject)|打ち上げられました=うちあげられました=was launched (打ち上げる)|。
+1089	Clothes are on the second floor.	*衣服=いふく=clothes|は=(topic)|二階=にかい=second floor|に=on|あります=are|。
+1090	It's difficult to express in words.	言葉=ことば=words|で=with|*表す=あらわす=express|の=(nominalizer)|は=(topic)|難しい=むずかしい=difficult|です=is|。
+1091	He had a sad expression.	彼=かれ=he|は=(topic)|悲しい=かなしい=sad|*表情=ひょうじょう=expression|を=(object)|していました=had (する)|。
+1092	This expression is often used.	この=this|*表現=ひょうげん=expression|は=(topic)|よく=often|使います=つかいます=use (使う)|。
+1093	The surface of the table is smooth.	テーブル=table|の=(of)|*表面=ひょうめん=surface|は=(topic)|滑らか=なめらか=smooth|です=is|。
+1094	Do you need a bag?	*袋=ふくろ=bag|は=(topic)|要りますか=いりますか=do you need (要る)|?
+1095	The sleeves of this shirt are long.	この=this|シャツ=shirt|は=(topic)|*袖=そで=sleeves|が=(subject)|長い=ながい=long|です=is|。
+1096	This device is safe.	この=this|*装置=そうち=device|は=(topic)|安全=あんぜん=safe|です=is|。
+1097	He betrayed his friend.	彼=かれ=he|は=(topic)|友達=ともだち=friend|を=(object)|*裏切りました=うらぎりました=betrayed (裏切る)|。
+1098	The child is running around naked.	子ども=こども=child|が=(subject)|*裸=はだか=naked|で=(in the state of)|走っています=はしっています=is running (走る)|。
+1099	This factory manufactures cars.	この=this|工場=こうじょう=factory|は=(topic)|車=くるま=cars|を=(object)|*製造しています=せいぞうしています=manufactures (製造する)|。
+1100	Please tell me the main points.	*要点=ようてん=main points|を=(object)|教えてください=おしえてください=please tell (教える)|。
+1101	Luck is also a factor of success.	運=うん=luck|も=also|成功=せいこう=success|の=(of)|*要素=ようそ=factor|です=is|。
+1102	Snow covered the mountains.	雪=ゆき=snow|が=(subject)|山=やま=mountains|を=(object)|*覆いました=おおいました=covered (覆う)|。
+1103	It was a splendid performance.	*見事な=みごとな=splendid|演技=えんぎ=performance|でした=was|。
+1104	I have no idea what he means.	彼=かれ=he|の=('s)|言う=いう=say|こと=thing|は=(topic)|*見当=けんとう=guess|が=(subject)|つきません=can't make (つく)|。
+1105	I have a different opinion.	私=わたし=I|は=(topic)|違う=ちがう=different|*見解=けんかい=view|です=is|。
+1106	My friend came to see me off.	友達=ともだち=friend|が=(subject)|*見送り=みおくり=seeing off|に=for|来てくれました=きてくれました=came for me (来る)|。
+1107	I was woken up by the noise.	音=おと=noise|で=by|目=め=eyes|を=(object)|*覚ましました=さましました=woke up (覚ます)|。
+1108	I woke up at six.	六時=ろくじ=six o'clock|に=at|目=め=eyes|が=(subject)|*覚めました=さめました=woke (覚める)|。
+1109	I'm prepared for anything.	何=なに=what|が=(subject)|あっても=even if there is|*覚悟=かくご=readiness|は=(topic)|できています=is ready (できる)|。
+1110	He is a close friend.	彼=かれ=he|は=(topic)|*親しい=したしい=close|友人=ゆうじん=friend|です=is|。
+1111	Relatives gather at New Year.	正月=しょうがつ=New Year|に=at|*親戚=しんせき=relatives|が=(subject)|集まります=あつまります=gather (集まる)|。
+1112	I went sightseeing in Kyoto.	京都=きょうと=Kyoto|へ=to|*観光=かんこう=sightseeing|に=for|行きました=いきました=went (行く)|。
+1113	The children observed the insects.	子ども=こども=children|たち=(plural)|は=(topic)|虫=むし=insects|を=(object)|*観察しました=かんさつしました=observed (観察する)|。
+1114	The problem was solved.	問題=もんだい=problem|が=(subject)|*解決しました=かいけつしました=was solved (解決する)|。
+1115	That interpretation is wrong.	その=that|*解釈=かいしゃく=interpretation|は=(topic)|間違っています=まちがっています=is wrong (間違う)|。
+1116	Please don't touch the paintings.	絵=え=paintings|に=(to)|*触れないで=ふれないで=don't touch (触れる)|ください=please|。
+1117	He is, so to speak, a walking dictionary.	彼=かれ=he|は=(topic)|*言わば=いわば=so to speak|生き字引=いきじびき=walking dictionary|です=is|。
+1118	He can speak four languages.	彼=かれ=he|は=(topic)|四つ=よっつ=four|の=(of)|*言語=げんご=languages|を=(object)|話せます=はなせます=can speak (話す)|。
+1119	I measured the time.	時間=じかん=time|を=(object)|*計りました=はかりました=measured (計る)|。
+1120	I'm bad at calculation.	*計算=けいさん=calculation|が=(subject)|苦手=にがて=weak point|です=is|。
+1121	We had a fire drill.	火事=かじ=fire|の=(of)|*訓練=くんれん=drill|を=(object)|しました=did (する)|。
+1122	I read a newspaper article.	新聞=しんぶん=newspaper|の=(of)|*記事=きじ=article|を=(object)|読みました=よみました=read (読む)|。
+1123	Please fill in your name.	名前=なまえ=name|を=(object)|*記入してください=きにゅうしてください=please fill in (記入する)|。
+1124	Let's take a commemorative photo.	*記念=きねん=commemoration|に=as|写真=しゃしん=photo|を=(object)|撮りましょう=とりましょう=let's take (撮る)|。
+1125	I have no memory of that.	その=that|*記憶=きおく=memory|は=(topic)|ありません=there isn't|。
+1126	He is a newspaper reporter.	彼=かれ=he|は=(topic)|新聞=しんぶん=newspaper|*記者=きしゃ=reporter|です=is|。
+1127	He set a new record.	彼=かれ=he|は=(topic)|新しい=あたらしい=new|*記録=きろく=record|を=(object)|出しました=だしました=set (出す)|。
+1128	I visited my teacher's house.	先生=せんせい=teacher|の=('s)|家=いえ=house|を=(object)|*訪問しました=ほうもんしました=visited (訪問する)|。
+1129	He designed this house.	彼=かれ=he|が=(subject)|この=this|家=いえ=house|を=(object)|*設計しました=せっけいしました=designed (設計する)|。
+1130	You need permission to enter.	入る=はいる=to enter|に=for|は=(topic)|*許可=きょか=permission|が=(subject)|必要=ひつよう=necessary|です=is|。
+1131	Please tell me the reason.	*訳=わけ=reason|を=(object)|話してください=はなしてください=please tell (話す)|。
+1132	He complained of pain.	彼=かれ=he|は=(topic)|痛み=いたみ=pain|を=(object)|*訴えました=うったえました=complained of (訴える)|。
+1133	I had a medical examination.	*診察=しんさつ=medical examination|を=(object)|受けました=うけました=received (受ける)|。
+1134	His work was highly evaluated.	彼=かれ=he|の=('s)|作品=さくひん=work|は=(topic)|高く=たかく=highly|*評価されました=ひょうかされました=was evaluated (評価する)|。
+1135	Try it as a test.	お=(polite)|*試し=ためし=trial|に=as|やってみてください=please try doing|。
+1136	He wrote a poem.	彼=かれ=he|は=(topic)|*詩=し=poem|を=(object)|書きました=かきました=wrote (書く)|。
+1137	He is a famous poet.	彼=かれ=he|は=(topic)|有名な=ゆうめいな=famous|*詩人=しじん=poet|です=is|。
+1138	I packed clothes into my suitcase.	スーツケース=suitcase|に=into|服=ふく=clothes|を=(object)|*詰めました=つめました=packed (詰める)|。
+1139	Let's discuss it together.	みんな=everyone|で=together|*話し合いましょう=はなしあいましょう=let's discuss (話し合う)|。
+1140	That news is a hot topic.	その=that|ニュース=news|が=(subject)|*話題=わだい=topic|に=(into)|なっています=has become (なる)|。
+1141	Please explain in more detail.	もっと=more|*詳しく=くわしく=in detail (詳しい)|説明してください=せつめいしてください=please explain (説明する)|。
+1142	I'm proud of my work.	自分=じぶん=own|の=('s)|仕事=しごと=work|に=in|*誇り=ほこり=pride|を=(object)|持っています=もっています=have (持つ)|。
+1143	He admitted his mistake.	彼=かれ=he|は=(topic)|自分=じぶん=own|の=('s)|ミス=mistake|を=(object)|*認めました=みとめました=admitted (認める)|。
+1144	Happy birthday!	お=(polite)|*誕生=たんじょう=birth|日=び=day|おめでとう=congratulations|！
+1145	I invited a friend to the movies.	友達=ともだち=friend|を=(object)|映画=えいが=movie|に=to|*誘いました=さそいました=invited (誘う)|。
+1146	I'm studying the French language.	フランス=France|*語=ご=language|を=(object)|勉強しています=べんきょうしています=am studying (勉強する)|。
+1147	My sister is good at languages.	姉=あね=(my) older sister|は=(topic)|*語学=ごがく=language study|が=(subject)|得意=とくい=strong point|です=is|。
+1148	Please correct the errors.	*誤り=あやまり=errors|を=(object)|直してください=なおしてください=please fix (直す)|。
+1149	There are various theories.	いろいろな=various|*説=せつ=theories|が=(subject)|あります=there are|。
+1150	What is the reading of this kanji?	この=this|漢字=かんじ=kanji|の=(of)|*読み=よみ=reading|は=(topic)|何=なん=what|です=is|か=?|。
+1151	I'm feeling well today.	今日=きょう=today|は=(topic)|*調子=ちょうし=condition|が=(subject)|いい=good|です=is|。
+1152	The bill arrived.	*請求=せいきゅう=billing|書=しょ=document|が=(subject)|届きました=とどきました=arrived (届く)|。
+1153	We discussed the problem.	その=that|問題=もんだい=problem|に=about|ついて=concerning|*論じました=ろんじました=discussed (論じる)|。
+1154	A heated dispute arose.	激しい=はげしい=fierce|*論争=ろんそう=dispute|が=(subject)|起きました=おきました=arose (起きる)|。
+1155	Don't give up on your dream.	夢=ゆめ=dream|を=(object)|*諦めないで=あきらめないで=don't give up (諦める)|ください=please|。
+1156	Do you know this proverb?	この=this|*諺=ことわざ=proverb|を=(object)|知っています=しっています=know (知る)|か=?|。
+1157	It's still a mystery.	それ=that|は=(topic)|まだ=still|*謎=なぞ=mystery|です=is|。
+1158	I listened to the professor's lecture.	教授=きょうじゅ=professor|の=('s)|*講演=こうえん=lecture|を=(object)|聞きました=ききました=listened to (聞く)|。
+1159	The doctor gave a warning.	医者=いしゃ=doctor|が=(subject)|*警告しました=けいこくしました=warned (警告する)|。
+1160	The bill was passed in the assembly.	*議会=ぎかい=assembly|で=in|法案=ほうあん=bill|が=(subject)|通りました=とおりました=passed (通る)|。
+1161	He was elected as a Diet member.	彼=かれ=he|は=(topic)|*議員=ぎいん=Diet member|に=as|選ばれました=えらばれました=was elected (選ぶ)|。
+1162	There was a long discussion.	長い=ながい=long|*議論=ぎろん=discussion|が=(subject)|ありました=there was|。
+1163	The chairman opened the meeting.	*議長=ぎちょう=chairman|が=(subject)|会議=かいぎ=meeting|を=(object)|始めました=はじめました=started (始める)|。
+1164	I gave up my seat to an elderly person.	お年寄り=おとしより=elderly person|に=to|席=せき=seat|を=(object)|*譲りました=ゆずりました=gave up (譲る)|。
+1165	A river flows in the valley.	*谷=たに=valley|に=in|川=かわ=river|が=(subject)|流れています=ながれています=is flowing (流れる)|。
+1166	Tofu is made from beans.	豆腐=とうふ=tofu|は=(topic)|*豆=まめ=beans|から=from|作ります=つくります=make (作る)|。
+1167	This country is rich in nature.	この=this|国=くに=country|は=(topic)|自然=しぜん=nature|が=(subject)|*豊か=ゆたか=abundant|です=is|。
+1168	This shop has a wide variety of products.	この=this|店=みせ=shop|は=(topic)|品物=しなもの=goods|が=(subject)|*豊富=ほうふ=abundant|です=is|。
+1169	I admit defeat.	私=わたし=my|の=('s)|*負け=まけ=loss|です=is|。
+1170	He left his property to his children.	彼=かれ=he|は=(topic)|*財産=ざいさん=property|を=(object)|子ども=こども=children|に=to|残しました=のこしました=left (残す)|。
+1171	He contributed to society.	彼=かれ=he|は=(topic)|社会=しゃかい=society|に=to|*貢献しました=こうけんしました=contributed (貢献する)|。
+1172	He grew up in a poor family.	彼=かれ=he|は=(topic)|*貧しい=まずしい=poor|家=いえ=house|で=in|育ちました=そだちました=grew up (育つ)|。
+1173	This store sells cars.	この=this|店=みせ=store|は=(topic)|車=くるま=cars|を=(object)|*販売しています=はんばいしています=sells (販売する)|。
+1174	Don't blame yourself.	自分=じぶん=yourself|を=(object)|*責めないで=せめないで=don't blame (責める)|ください=please|。
+1175	It's my responsibility.	それ=that|は=(topic)|私=わたし=my|の=('s)|*責任=せきにん=responsibility|です=is|。
+1176	I'm saving money for a trip.	旅行=りょこう=trip|の=(of)|ため=for|に=(for)|*貯金しています=ちょきんしています=am saving (貯金する)|。
+1177	It was a valuable experience.	*貴重な=きちょうな=valuable|経験=けいけん=experience|でした=was|。
+1178	How much is the cost of the trip?	旅行=りょこう=trip|の=(of)|*費用=ひよう=cost|は=(topic)|いくら=how much|です=is|か=?|。
+1179	Capital is needed to start a company.	会社=かいしゃ=company|を=(object)|作る=つくる=make|に=for|は=(topic)|*資本=しほん=capital|が=(subject)|必要=ひつよう=necessary|です=is|。
+1180	Japan has few natural resources.	日本=にほん=Japan|は=(topic)|天然=てんねん=natural|*資源=しげん=resources|が=(subject)|少ない=すくない=few|です=is|。
+1181	I agree with your opinion.	あなた=you|の=('s)|意見=いけん=opinion|に=with|*賛成です=さんせいです=agree|。
+1182	He won first prize.	彼=かれ=he|は=(topic)|一等=いっとう=first class|*賞=しょう=prize|を=(object)|取りました=とりました=got (取る)|。
+1183	That dog is very smart.	あの=that|犬=いぬ=dog|は=(topic)|とても=very|*賢い=かしこい=smart|です=is|。
+1184	Quality is more important than quantity.	量=りょう=quantity|より=than|*質=しつ=quality|が=(subject)|大切=たいせつ=important|です=is|。
+1185	Sometimes I want to splurge.	たまに=occasionally|は=(topic)|*贅沢=ぜいたく=luxury|を=(object)|したい=want to do (する)|です=is|。
+1186	An accident happened.	事故=じこ=accident|が=(subject)|*起こりました=おこりました=happened (起こる)|。
+1187	The temperature exceeded 35 degrees.	気温=きおん=temperature|が=(subject)|三十五度=さんじゅうごど=35 degrees|を=(object)|*越えました=こえました=exceeded (越える)|。
+1188	We crossed the mountain.	山=やま=mountain|を=(object)|*越しました=こしました=crossed (越す)|。
+1189	Watch your step.	*足元=あしもと=at one's feet|に=to|気をつけてください=きをつけてください=please be careful (気をつける)|。
+1190	There were animal tracks in the snow.	雪=ゆき=snow|に=in|動物=どうぶつ=animal|の=('s)|足=あし=foot|*跡=あと=tracks|が=(subject)|ありました=there were|。
+1191	Do it for your own sake.	自分=じぶん=own|の=('s)|*身=み=body; self|の=(of)|ため=sake|です=is|。
+1192	How tall are you?	*身長=しんちょう=height|は=(topic)|何=なん=how many|センチ=centimeters|です=is|か=?|。
+1193	The army entered the city.	*軍=ぐん=army|が=(subject)|町=まち=town|に=into|入りました=はいりました=entered (入る)|。
+1194	My grandfather was in the military.	祖父=そふ=grandfather|は=(topic)|*軍隊=ぐんたい=military|に=in|いました=was (いる)|。
+1195	The stars are shining.	星=ほし=stars|が=(subject)|*輝いています=かがやいています=are shining (輝く)|。
+1196	We made a circle and danced.	みんな=everyone|で=together|*輪=わ=circle|に=(into)|なって=becoming (なる)|踊りました=おどりました=danced (踊る)|。
+1197	He quit his job.	彼=かれ=he|は=(topic)|会社=かいしゃ=company|を=(object)|*辞めました=やめました=quit (辞める)|。
+1198	Agriculture is important in this region.	この=this|地域=ちいき=region|で=in|は=(topic)|*農業=のうぎょう=agriculture|が=(subject)|大切=たいせつ=important|です=is|。
+1199	The farmers are harvesting rice.	*農民=のうみん=farmers|が=(subject)|米=こめ=rice|を=(object)|収穫しています=しゅうかくしています=are harvesting (収穫する)|。
+1200	Is there a bank around here?	この=this|*辺り=あたり=vicinity|に=in|銀行=ぎんこう=bank|は=(topic)|あります=there is|か=?|。

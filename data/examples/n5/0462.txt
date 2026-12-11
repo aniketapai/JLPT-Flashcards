@@ -1,0 +1,226 @@
+462	I like Japanese songs.	日本=にほん=Japan|の=('s)|*歌=うた=songs|が=(subject)|好き=すき=like|です=(polite)|。
+463	Let's sing together.	一緒に=いっしょに=together|*歌いましょう=うたいましょう=let's sing (歌う)|。
+464	The bus stopped in front of the school.	バス=bus|が=(subject)|学校=がっこう=school|の=('s)|前=まえ=front|に=at|*止まりました=とまりました=stopped (止まる)|。
+465	I walk to the station.	駅=えき=station|まで=to|*歩きます=あるきます=walk (歩く)|。
+466	Brush your teeth before going to bed.	寝る=ねる=going to bed (寝る)|前=まえ=before|に=(time)|*歯=は=teeth|を=(object)|磨きます=みがきます=brush (磨く)|。
+467	My dog died last year.	去年=きょねん=last year|犬=いぬ=dog|が=(subject)|*死にました=しにました=died (死ぬ)|。
+468	My mother is a teacher.	*母=はは=mother|は=(topic)|先生=せんせい=teacher|です=is|。
+469	I go to Hokkaido every year.	*毎年=まいとし=every year|北海道=ほっかいどう=Hokkaido|へ=to|行きます=いきます=go (行く)|。
+470	I study Japanese every day.	*毎日=まいにち=every day|日本語=にほんご=Japanese|を=(object)|勉強します=べんきょうします=study (勉強する)|。
+471	I take a bath every night.	*毎晩=まいばん=every night|お風呂=おふろ=bath|に=into|入ります=はいります=get (入る)|。
+472	I send money to my parents every month.	*毎月=まいつき=every month|両親=りょうしん=parents|に=to|お金=おかね=money|を=(object)|送ります=おくります=send (送る)|。
+473	I drink milk every morning.	*毎朝=まいあさ=every morning|牛乳=ぎゅうにゅう=milk|を=(object)|飲みます=のみます=drink (飲む)|。
+474	I play tennis every week.	*毎週=まいしゅう=every week|テニス=tennis|を=(object)|します=play (する)|。
+475	Please give me some water.	*水=みず=water|を=(object)|ください=please give|。
+476	There is a meeting on Wednesday.	*水曜日=すいようび=Wednesday|に=on|会議=かいぎ=meeting|が=(subject)|あります=there is (ある)|。
+477	My room is dirty.	私=わたし=my|の=('s)|部屋=へや=room|は=(topic)|*汚い=きたない=dirty|です=is|。
+478	There are fish in the pond.	*池=いけ=pond|に=in|魚=さかな=fish|が=(subject)|います=there are (いる)|。
+479	There are a lot of books in the library.	図書館=としょかん=library|に=in|は=(topic)|本=ほん=books|が=(subject)|*沢山=たくさん=a lot|あります=there are (ある)|。
+480	The baby is crying.	赤ちゃん=あかちゃん=baby|が=(subject)|*泣いています=ないています=is crying (泣く)|。
+481	I swim in the sea in summer.	夏=なつ=summer|は=(topic)|海=うみ=sea|で=in|*泳ぎます=およぎます=swim (泳ぐ)|。
+482	I bought Western clothes at the department store.	デパート=department store|で=at|*洋服=ようふく=Western clothes|を=(object)|買いました=かいました=bought (買う)|。
+483	Please wash your hands before eating.	食べる=たべる=eating (食べる)|前=まえ=before|に=(time)|手=て=hands|を=(object)|*洗ってください=あらってください=please wash (洗う)|。
+484	I do the laundry on Sunday.	日曜日=にちようび=Sunday|に=on|*洗濯=せんたく=laundry|を=(object)|します=do (する)|。
+485	I take a shower every morning.	毎朝=まいあさ=every morning|シャワー=shower|を=(object)|*浴びます=あびます=take (浴びる)|。
+486	Let's go to the sea this summer.	今年=ことし=this year|の=('s)|夏=なつ=summer|は=(topic)|*海=うみ=sea|へ=to|行きましょう=いきましょう=let's go (行く)|。
+487	The light suddenly went out.	急に=きゅうに=suddenly|電気=でんき=light|が=(subject)|*消えました=きえました=went out (消える)|。
+488	Please turn off the TV.	テレビ=TV|を=(object)|*消してください=けしてください=please turn off (消す)|。
+489	It's cool in autumn.	秋=あき=autumn|は=(topic)|*涼しい=すずしい=cool|です=is|。
+490	Please give this letter to your mother.	この=this|手紙=てがみ=letter|を=(object)|お母さん=おかあさん=mother|に=to|*渡してください=わたしてください=please hand (渡す)|。
+491	Let's cross the road.	道=みち=road|を=(object)|*渡りましょう=わたりましょう=let's cross (渡る)|。
+492	This tea is lukewarm.	この=this|お茶=おちゃ=tea|は=(topic)|*温い=ぬるい=lukewarm|です=is|。
+493	Kanji is difficult.	*漢字=かんじ=kanji|は=(topic)|難しい=むずかしい=difficult|です=is|。
+494	There is a test on Tuesday.	*火曜日=かようび=Tuesday|に=on|テスト=test|が=(subject)|あります=there is (ある)|。
+495	Is there an ashtray?	*灰皿=はいざら=ashtray|は=(topic)|あります=is there (ある)|か=(question)|。
+496	I lost my wallet.	財布=さいふ=wallet|を=(object)|*無くしました=なくしました=lost (無くす)|。
+497	The TV is noisy.	テレビ=TV|の=('s)|音=おと=sound|が=(subject)|*煩い=うるさい=noisy|です=is|。
+498	This soup is hot.	この=this|スープ=soup|は=(topic)|*熱い=あつい=hot|です=is|。
+499	My father works at a bank.	*父=ちち=father|は=(topic)|銀行=ぎんこう=bank|で=at|働いています=はたらいています=works (働く)|。
+500	Please write it in katakana.	*片仮名=かたかな=katakana|で=in|書いてください=かいてください=please write (書く)|。
+501	I drink milk every day.	毎日=まいにち=every day|*牛乳=ぎゅうにゅう=milk|を=(object)|飲みます=のみます=drink (飲む)|。
+502	I bought beef at the supermarket.	スーパー=supermarket|で=at|*牛肉=ぎゅうにく=beef|を=(object)|買いました=かいました=bought (買う)|。
+503	What is that thing?	あの=that|*物=もの=thing|は=(topic)|何=なん=what|です=is|か=(question)|。
+504	My dog is white.	私=わたし=my|の=('s)|*犬=いぬ=dog|は=(topic)|白い=しろい=white|です=is|。
+505	My room is narrow.	私=わたし=my|の=('s)|部屋=へや=room|は=(topic)|*狭い=せまい=narrow|です=is|。
+506	The cat is sleeping.	*猫=ねこ=cat|が=(subject)|寝ています=ねています=is sleeping (寝る)|。
+507	Please take off your shoes at the entrance.	*玄関=げんかん=entrance|で=at|靴=くつ=shoes|を=(object)|脱いでください=ぬいでください=please take off (脱ぐ)|。
+508	This cake is very sweet.	この=this|ケーキ=cake|は=(topic)|とても=very|*甘い=あまい=sweet|です=is|。
+509	I was born in Osaka.	私=わたし=I|は=(topic)|大阪=おおさか=Osaka|で=in|*生まれました=うまれました=was born (生まれる)|。
+510	There are forty students in this school.	この=this|クラス=class|に=in|は=(topic)|*生徒=せいと=students|が=(subject)|四十人=よんじゅうにん=forty people|います=there are (いる)|。
+511	Who is that man?	あの=that|*男=おとこ=man|の=('s)|人=ひと=person|は=(topic)|誰=だれ=who|です=is|か=(question)|。
+512	The boy is playing soccer.	*男の子=おとこのこ=boy|が=(subject)|サッカー=soccer|を=(object)|しています=is doing (する)|。
+513	My town is quiet.	私=わたし=my|の=('s)|*町=まち=town|は=(topic)|静か=しずか=quiet|です=is|。
+514	There are many exchange students at this university.	この=this|大学=だいがく=university|に=at|は=(topic)|*留学生=りゅうがくせい=exchange students|が=(subject)|多い=おおい=many|です=are|。
+515	Please tell me your phone number.	電話=でんわ=phone|*番号=ばんごう=number|を=(object)|教えてください=おしえてください=please tell (教える)|。
+516	I'm tired today.	今日=きょう=today|は=(topic)|*疲れました=つかれました=got tired (疲れる)|。
+517	My grandmother is ill.	祖母=そぼ=grandmother|は=(topic)|*病気=びょうき=ill|です=is|。
+518	I went to the hospital yesterday.	昨日=きのう=yesterday|*病院=びょういん=hospital|へ=to|行きました=いきました=went (行く)|。
+519	My head hurts.	頭=あたま=head|が=(subject)|*痛い=いたい=painful|です=is|。
+520	I climbed Mt. Fuji last summer.	去年=きょねん=last year|の=('s)|夏=なつ=summer|富士山=ふじさん=Mt. Fuji|に=(onto)|*登りました=のぼりました=climbed (登る)|。
+521	I like white.	私=わたし=I|は=(topic)|*白=しろ=white|が=(subject)|好き=すき=like|です=(polite)|。
+522	I have a white cat.	*白い=しろい=white|猫=ねこ=cat|を=(object)|飼っています=かっています=keep (飼う)|。
+523	This is one hundred yen.	これ=this|は=(topic)|*百=ひゃく=hundred|円=えん=yen|です=is|。
+524	Everyone came to the party.	パーティー=party|に=to|*皆=みんな=everyone|来ました=きました=came (来る)|。
+525	Good morning, everyone.	*皆さん=みなさん=everyone|、|おはようございます=good morning|。
+526	Please wash the dishes.	*皿=さら=dishes|を=(object)|洗ってください=あらってください=please wash (洗う)|。
+527	The cat has blue eyes.	その=that|猫=ねこ=cat|は=(topic)|*目=め=eyes|が=(subject)|青い=あおい=blue|です=is|。
+528	I can't read without glasses.	*眼鏡=めがね=glasses|が=(subject)|ない=not have|と=if|読めません=よめません=can't read (読む)|。
+529	The train arrived at Tokyo at ten.	電車=でんしゃ=train|は=(topic)|十時=じゅうじ=ten o'clock|に=at|東京=とうきょう=Tokyo|に=at|*着きました=つきました=arrived (着く)|。
+530	It's cold, so I'll put on a sweater.	寒い=さむい=cold|から=because|セーター=sweater|を=(object)|*着ます=きます=will put on (着る)|。
+531	Do you know that person?	あの=that|人=ひと=person|を=(object)|*知っています=しっています=know (知る)|か=(question)|。
+532	Summer vacation is short.	夏休み=なつやすみ=summer vacation|は=(topic)|*短い=みじかい=short|です=is|。
+533	Wash your hands with soap.	*石けん=せっけん=soap|で=with|手=て=hands|を=(object)|洗いましょう=あらいましょう=let's wash (洗う)|。
+534	I don't put sugar in my coffee.	コーヒー=coffee|に=into|*砂糖=さとう=sugar|を=(object)|入れません=いれません=don't put (入れる)|。
+535	I brush my teeth three times a day.	一日=いちにち=a day|に=per|三回=さんかい=three times|歯=は=teeth|を=(object)|*磨きます=みがきます=brush (磨く)|。
+536	I am Tanaka.	*私=わたし=I|は=(topic)|田中=たなか=Tanaka|です=am|。
+537	The leaves turn red in autumn.	*秋=あき=autumn|に=in|葉=は=leaves|が=(subject)|赤く=あかく=red (赤い)|なります=become (なる)|。
+538	The sky is blue.	*空=そら=sky|が=(subject)|青い=あおい=blue|です=is|。
+539	Please open the window.	*窓=まど=window|を=(object)|開けてください=あけてください=please open (開ける)|。
+540	Please stand up.	*立ってください=たってください=please stand (立つ)|。
+541	That is a splendid building.	あれ=that|は=(topic)|*立派=りっぱ=splendid|な=(adjective)|建物=たてもの=building|です=is|。
+542	Please answer the question.	質問=しつもん=question|に=to|*答えてください=こたえてください=please answer (答える)|。
+543	What is in this box?	この=this|*箱=はこ=box|の=('s)|中=なか=inside|に=in|何=なに=what|が=(subject)|あります=there is (ある)|か=(question)|。
+544	I eat with chopsticks.	*箸=はし=chopsticks|で=with|食べます=たべます=eat (食べる)|。
+545	I drink black tea with milk.	ミルク=milk|を=(object)|入れて=いれて=putting in (入れる)|*紅茶=こうちゃ=black tea|を=(object)|飲みます=のみます=drink (飲む)|。
+546	Please write it on this paper.	この=this|*紙=かみ=paper|に=on|書いてください=かいてください=please write (書く)|。
+547	She has slender legs.	彼女=かのじょ=she|は=(topic)|足=あし=legs|が=(subject)|*細い=ほそい=slender|です=is|。
+548	The movie ended at nine.	映画=えいが=movie|は=(topic)|九時=くじ=nine o'clock|に=at|*終わりました=おわりました=ended (終わる)|。
+549	My older sister got married last year.	姉=あね=older sister|は=(topic)|去年=きょねん=last year|*結婚しました=けっこんしました=got married (結婚する)|。
+550	"Would you like more?" "No, I'm fine, thanks."	もっと=more|いかが=how about|です=is|か=(question)|。|「|いいえ=no|、|*結構=けっこう=fine (no thanks)|です=is|」|。
+551	My younger brother is good at drawing pictures.	弟=おとうと=younger brother|は=(topic)|*絵=え=pictures|が=(subject)|上手=じょうず=good at|です=is|。
+552	This flower is pretty.	この=this|花=はな=flower|は=(topic)|*綺麗=きれい=pretty|です=is|。
+553	The mountains are green.	山=やま=mountains|は=(topic)|*緑=みどり=green|です=are|。
+554	Please fasten your seat belt.	シートベルト=seat belt|を=(object)|*締めてください=しめてください=please fasten (締める)|。
+555	I practice the piano every day.	毎日=まいにち=every day|ピアノ=piano|を=(object)|*練習します=れんしゅうします=practice (練習する)|。
+556	Please write it vertically.	*縦=たて=vertical|に=(adverbial)|書いてください=かいてください=please write (書く)|。
+557	Please put the bag here.	鞄=かばん=bag|を=(object)|ここ=here|に=at|*置いてください=おいてください=please put (置く)|。
+558	This ramen is delicious.	この=this|ラーメン=ramen|は=(topic)|*美味しい=おいしい=delicious|です=is|。
+559	I'm learning Japanese.	日本語=にほんご=Japanese|を=(object)|*習っています=ならっています=am learning (習う)|。
+560	Rabbits have long ears.	うさぎ=rabbit|は=(topic)|*耳=みみ=ears|が=(subject)|長い=ながい=long|です=are|。
+561	I listen to music every night.	毎晩=まいばん=every night|音楽=おんがく=music|を=(object)|*聞きます=ききます=listen to (聞く)|。
+562	I don't eat meat.	私=わたし=I|は=(topic)|*肉=にく=meat|を=(object)|食べません=たべません=don't eat (食べる)|。
+563	My father is tall.	父=ちち=father|は=(topic)|*背=せい=height|が=(subject)|高い=たかい=high|です=is|。
+564	Please take off your shoes here.	ここ=here|で=at|靴=くつ=shoes|を=(object)|*脱いでください=ぬいでください=please take off (脱ぐ)|。
+565	I made this myself.	これ=this|は=(topic)|*自分=じぶん=myself|で=(by)|作りました=つくりました=made (作る)|。
+566	My father works at an automobile company.	父=ちち=father|は=(topic)|*自動車=じどうしゃ=automobile|の=('s)|会社=かいしゃ=company|で=at|働いています=はたらいています=works (働く)|。
+567	I go to school by bicycle.	*自転車=じてんしゃ=bicycle|で=by|学校=がっこう=school|へ=to|行きます=いきます=go (行く)|。
+568	The weather is good today.	今日=きょう=today|は=(topic)|天気=てんき=weather|が=(subject)|*良い=いい=good|です=is|。
+569	What color do you like?	何=なに=what|*色=いろ=color|が=(subject)|好き=すき=like|です=(polite)|か=(question)|。
+570	There are various flowers in the garden.	庭=にわ=garden|に=in|*色々=いろいろ=various|な=(adjective)|花=はな=flowers|が=(subject)|あります=there are (ある)|。
+571	I bought flowers for my mother.	母=はは=mother|に=for|*花=はな=flowers|を=(object)|買いました=かいました=bought (買う)|。
+572	I put flowers in the vase.	*花瓶=かびん=vase|に=into|花=はな=flowers|を=(object)|入れました=いれました=put (入れる)|。
+573	My teacher is young.	私=わたし=my|の=('s)|先生=せんせい=teacher|は=(topic)|*若い=わかい=young|です=is|。
+574	Can you speak English?	*英語=えいご=English|が=(subject)|話せます=はなせます=can speak (話す)|か=(question)|。
+575	Please put rice in the bowl.	*茶わん=ちゃわん=rice bowl|に=into|御飯=ごはん=rice|を=(object)|入れてください=いれてください=please put (入れる)|。
+576	I have a brown bag.	*茶色=ちゃいろ=brown|の=('s)|鞄=かばん=bag|を=(object)|持っています=もっています=have (持つ)|。
+577	My luggage is heavy.	*荷物=にもつ=luggage|が=(subject)|重い=おもい=heavy|です=is|。
+578	I sent a postcard to my friend.	友達=ともだち=friend|に=to|*葉書=はがき=postcard|を=(object)|出しました=だしました=sent (出す)|。
+579	This book is thin.	この=this|本=ほん=book|は=(topic)|*薄い=うすい=thin|です=is|。
+580	Please take this medicine after meals.	食事=しょくじ=meals|の=('s)|後=あと=after|で=(at)|この=this|*薬=くすり=medicine|を=(object)|飲んでください=のんでください=please take (飲む)|。
+581	I'll go to the bank tomorrow.	明日=あした=tomorrow|銀行=ぎんこう=bank|へ=to|*行きます=いきます=will go (行く)|。
+582	It's sunny, so wear a hat.	晴れて=はれて=sunny (晴れる)|いる=is|ので=because|帽子=ぼうし=hat|を=(object)|*被ってください=かぶってください=please wear (被る)|。
+583	The sun sets in the west.	太陽=たいよう=sun|は=(topic)|*西=にし=west|に=in|沈みます=しずみます=sets (沈む)|。
+584	I need money.	お金=おかね=money|が=(subject)|*要ります=いります=is needed (要る)|。
+585	Please show me your passport.	パスポート=passport|を=(object)|*見せてください=みせてください=please show (見せる)|。
+586	I watch TV every night.	毎晩=まいばん=every night|テレビ=TV|を=(object)|*見ます=みます=watch (見る)|。
+587	I memorized twenty kanji.	漢字=かんじ=kanji|を=(object)|二十=にじゅう=twenty|*覚えました=おぼえました=memorized (覚える)|。
+588	There is a bank on the corner.	*角=かど=corner|に=at|銀行=ぎんこう=bank|が=(subject)|あります=there is (ある)|。
+589	What did you say?	何=なん=what|と=(quote)|*言いました=いいました=said (言う)|か=(question)|。
+590	I don't know this word.	この=this|*言葉=ことば=word|を=(object)|知りません=しりません=don't know (知る)|。
+591	That movie was boring.	その=that|映画=えいが=movie|は=(topic)|*つまらなかった=was boring (つまらない)|です=(polite)|。
+592	Grandfather's stories are interesting.	祖父=そふ=grandfather|の=('s)|*話=はなし=stories|は=(topic)|面白い=おもしろい=interesting|です=are|。
+593	I talked with a friend on the phone.	友達=ともだち=friend|と=with|電話=でんわ=phone|で=on|*話しました=はなしました=talked (話す)|。
+594	Happy birthday.	お=(polite)|*誕生日=たんじょうび=birthday|おめでとう=congratulations|。
+595	I read a book every night.	毎晩=まいばん=every night|本=ほん=book|を=(object)|*読みます=よみます=read (読む)|。
+596	Who is that person?	あの=that|人=ひと=person|は=(topic)|*誰=だれ=who|です=is|か=(question)|。
+597	Someone is at the door.	玄関=げんかん=front door|に=at|*誰か=だれか=someone|が=(subject)|います=is (いる)|。
+598	A police officer is standing in front of the station.	駅=えき=station|の=('s)|前=まえ=front|に=at|*警官=けいかん=police officer|が=(subject)|立っています=たっています=is standing (立つ)|。
+599	I made curry with pork.	*豚肉=ぶたにく=pork|で=with|カレー=curry|を=(object)|作りました=つくりました=made (作る)|。
+600	I left my wallet at home.	*財布=さいふ=wallet|を=(object)|家=いえ=home|に=at|忘れました=わすれました=forgot (忘れる)|。
+601	I went shopping with my mother.	母=はは=mother|と=with|*買い物=かいもの=shopping|に=for|行きました=いきました=went (行く)|。
+602	I bought a new dictionary.	新しい=あたらしい=new|辞書=じしょ=dictionary|を=(object)|*買いました=かいました=bought (買う)|。
+603	Can you lend me your umbrella?	傘=かさ=umbrella|を=(object)|*貸してください=かしてください=please lend (貸す)|。
+604	I stuck a stamp on the envelope.	封筒=ふうとう=envelope|に=on|切手=きって=stamp|を=(object)|*貼りました=はりました=stuck (貼る)|。
+605	This street is lively.	この=this|通り=とおり=street|は=(topic)|*賑やか=にぎやか=lively|です=is|。
+606	Do you have any questions?	*質問=しつもん=questions|が=(subject)|あります=there are (ある)|か=(question)|。
+607	Stop at the red light.	信号=しんごう=traffic light|が=(subject)|*赤=あか=red|の=('s)|とき=when|は=(topic)|止まります=とまります=stop (止まる)|。
+608	I bought a red bag.	*赤い=あかい=red|鞄=かばん=bag|を=(object)|買いました=かいました=bought (買う)|。
+609	Please don't run in the room.	部屋=へや=room|の=('s)|中=なか=inside|で=in|*走らないでください=はしらないでください=please don't run (走る)|。
+610	I get up at six every morning.	毎朝=まいあさ=every morning|六時=ろくじ=six o'clock|に=at|*起きます=おきます=get up (起きる)|。
+611	My leg hurts.	*足=あし=leg|が=(subject)|痛い=いたい=painful|です=is|。
+612	I came by car.	*車=くるま=car|で=by|来ました=きました=came (来る)|。
+613	This bag is light.	この=this|鞄=かばん=bag|は=(topic)|*軽い=かるい=light|です=is|。
+614	This curry is very spicy.	この=this|カレー=curry|は=(topic)|とても=very|*辛い=からい=spicy|です=is|。
+615	Please look it up in the dictionary.	*辞書=じしょ=dictionary|で=in|調べてください=しらべてください=please look up (調べる)|。
+616	Is there a bank around here?	この=this|*辺=へん=area|に=in|銀行=ぎんこう=bank|は=(topic)|あります=is there (ある)|か=(question)|。
+617	My house is close to the station.	家=いえ=house|は=(topic)|駅=えき=station|から=from|*近い=ちかい=close|です=is|。
+618	There is a supermarket near my house.	家=いえ=house|の=('s)|*近く=ちかく=near|に=at|スーパー=supermarket|が=(subject)|あります=there is (ある)|。
+619	I returned the book to the library.	図書館=としょかん=library|に=to|本=ほん=book|を=(object)|*返しました=かえしました=returned (返す)|。
+620	He runs fast.	彼=かれ=he|は=(topic)|走る=はしる=running (走る)|の=(nominalizer)|が=(subject)|*速い=はやい=fast|です=is|。
+621	It's late, so let's go home.	もう=already|*遅い=おそい=late|から=because|帰りましょう=かえりましょう=let's go home (帰る)|。
+622	The children are playing in the park.	子供=こども=children|が=(subject)|公園=こうえん=park|で=in|*遊んでいます=あそんでいます=are playing (遊ぶ)|。
+623	Please tell me the way to the station.	駅=えき=station|へ=to|の=('s)|*道=みち=way|を=(object)|教えてください=おしえてください=please tell (教える)|。
+624	This is different from my bag.	これ=this|は=(topic)|私=わたし=my|の=('s)|鞄=かばん=bag|と=from|*違います=ちがいます=is different (違う)|。
+625	My school is far from my house.	学校=がっこう=school|は=(topic)|家=いえ=house|から=from|*遠い=とおい=far|です=is|。
+626	My room is on the second floor.	私=わたし=my|の=('s)|*部屋=へや=room|は=(topic)|二階=にかい=second floor|です=is|。
+627	I sent a parcel at the post office.	*郵便局=ゆうびんきょく=post office|で=at|荷物=にもつ=parcel|を=(object)|送りました=おくりました=sent (送る)|。
+628	My father drinks sake every night.	父=ちち=father|は=(topic)|毎晩=まいばん=every night|*酒=さけ=sake|を=(object)|飲みます=のみます=drinks (飲む)|。
+629	I put soy sauce on the fish.	魚=さかな=fish|に=on|*醤油=しょうゆ=soy sauce|を=(object)|かけます=pour (かける)|。
+630	This box is heavy.	この=this|箱=はこ=box|は=(topic)|*重い=おもい=heavy|です=is|。
+631	Please eat your vegetables.	*野菜=やさい=vegetables|を=(object)|食べてください=たべてください=please eat (食べる)|。
+632	Let's go out to eat on Friday.	*金曜日=きんようび=Friday|に=on|食事=しょくじ=meal|に=for|行きましょう=いきましょう=let's go (行く)|。
+633	Please write with a pencil.	*鉛筆=えんぴつ=pencil|で=with|書いてください=かいてください=please write (書く)|。
+634	The bank closes at three.	*銀行=ぎんこう=bank|は=(topic)|三時=さんじ=three o'clock|に=at|閉まります=しまります=closes (閉まる)|。
+635	I can't find my key.	*鍵=かぎ=key|が=(subject)|見つかりません=みつかりません=can't be found (見つかる)|。
+636	She has long hair.	彼女=かのじょ=she|は=(topic)|髪=かみ=hair|が=(subject)|*長い=ながい=long|です=is|。
+637	Let's meet in front of the school gate.	学校=がっこう=school|の=('s)|*門=もん=gate|の=('s)|前=まえ=front|で=at|会いましょう=あいましょう=let's meet (会う)|。
+638	The door closed.	ドア=door|が=(subject)|*閉まりました=しまりました=closed (閉まる)|。
+639	Please close the window.	窓=まど=window|を=(object)|*閉めてください=しめてください=please close (閉める)|。
+640	The door opened.	ドア=door|が=(subject)|*開きました=あきました=opened (開く)|。
+641	Please open the window.	窓=まど=window|を=(object)|*開けてください=あけてください=please open (開ける)|。
+642	I get off the train at the next station.	次=つぎ=next|の=('s)|駅=えき=station|で=at|電車=でんしゃ=train|を=(object)|*降ります=おります=get off (降りる)|。
+643	It's raining.	雨=あめ=rain|が=(subject)|*降っています=ふっています=is falling (降る)|。
+644	Let's go up the stairs.	*階段=かいだん=stairs|で=by|上がりましょう=あがりましょう=let's go up (上がる)|。
+645	Who lives next door?	*隣=となり=next door|に=in|誰=だれ=who|が=(subject)|住んでいます=すんでいます=lives (住む)|か=(question)|。
+646	I read a magazine on the train.	電車=でんしゃ=train|で=on|*雑誌=ざっし=magazine|を=(object)|読みました=よみました=read (読む)|。
+647	This question is difficult.	この=this|問題=もんだい=question|は=(topic)|*難しい=むずかしい=difficult|です=is|。
+648	It rained yesterday.	昨日=きのう=yesterday|は=(topic)|*雨=あめ=rain|でした=was|。
+649	A lot of snow fell.	*雪=ゆき=snow|が=(subject)|沢山=たくさん=a lot|降りました=ふりました=fell (降る)|。
+650	The temperature is zero degrees.	気温=きおん=temperature|は=(topic)|*零=れい=zero|度=ど=degrees|です=is|。
+651	Please turn off the light.	*電気=でんき=light|を=(object)|消してください=けしてください=please turn off (消す)|。
+652	It's cold, so turn on the electric heater.	寒い=さむい=cold|から=because|*電気ストーブ=でんきストーブ=electric heater|を=(object)|つけて=turn on (つける)|。
+653	There was a phone call from my mother.	母=はは=mother|から=from|*電話=でんわ=phone call|が=(subject)|ありました=there was (ある)|。
+654	I go to the office by train.	*電車=でんしゃ=train|で=by|会社=かいしゃ=office|へ=to|行きます=いきます=go (行く)|。
+655	Please cross when the light is green.	信号=しんごう=traffic light|が=(subject)|*青=あお=green|に=(into)|なったら=when it becomes (なる)|渡ってください=わたってください=please cross (渡る)|。
+656	The sea is blue.	海=うみ=sea|が=(subject)|*青い=あおい=blue|です=is|。
+657	The library is quiet.	図書館=としょかん=library|は=(topic)|*静か=しずか=quiet|です=is|。
+658	This book is interesting.	この=this|本=ほん=book|は=(topic)|*面白い=おもしろい=interesting|です=is|。
+659	I bought new shoes.	新しい=あたらしい=new|*靴=くつ=shoes|を=(object)|買いました=かいました=bought (買う)|。
+660	Please take off your socks.	*靴下=くつした=socks|を=(object)|脱いでください=ぬいでください=please take off (脱ぐ)|。
+661	I put the book in my bag.	本=ほん=book|を=(object)|*鞄=かばん=bag|に=into|入れました=いれました=put (入れる)|。
+662	I like listening to music.	*音楽=おんがく=music|を=(object)|聞く=きく=listening (聞く)|の=(nominalizer)|が=(subject)|好き=すき=like|です=(polite)|。
+663	He is smart.	彼=かれ=he|は=(topic)|*頭=あたま=head|が=(subject)|いい=good|です=is|。
+664	I asked my friend for help.	友達=ともだち=friend|に=to|手伝い=てつだい=help|を=(object)|*頼みました=たのみました=asked (頼む)|。
+665	Please wash your face.	*顔=かお=face|を=(object)|洗ってください=あらってください=please wash (洗う)|。
+666	The wind is cold today.	今日=きょう=today|は=(topic)|*風=かぜ=wind|が=(subject)|冷たい=つめたい=cold|です=is|。
+667	I take a bath every night.	毎晩=まいばん=every night|*風呂=ふろ=bath|に=into|入ります=はいります=get (入る)|。
+668	I caught a cold.	*風邪=かぜ=cold|を=(object)|引きました=ひきました=caught (引く)|。
+669	Birds are flying in the sky.	鳥=とり=birds|が=(subject)|空=そら=sky|を=(through)|*飛んでいます=とんでいます=are flying (飛ぶ)|。
+670	I went to Hokkaido by plane.	*飛行機=ひこうき=plane|で=by|北海道=ほっかいどう=Hokkaido|へ=to|行きました=いきました=went (行く)|。
+671	I eat bread every morning.	毎朝=まいあさ=every morning|パン=bread|を=(object)|*食べます=たべます=eat (食べる)|。
+672	What food do you like?	どんな=what kind of|*食べ物=たべもの=food|が=(subject)|好き=すき=like|です=(polite)|か=(question)|。
+673	I eat lunch in the cafeteria.	*食堂=しょくどう=cafeteria|で=in|昼御飯=ひるごはん=lunch|を=(object)|食べます=たべます=eat (食べる)|。
+674	Would you like a drink?	お=(polite)|*飲み物=のみもの=drink|は=(topic)|いかが=how about|です=is|か=(question)|。
+675	I drink tea every morning.	毎朝=まいあさ=every morning|お茶=おちゃ=tea|を=(object)|*飲みます=のみます=drink (飲む)|。
+676	The child is eating candy.	子供=こども=child|が=(subject)|*飴=あめ=candy|を=(object)|食べています=たべています=is eating (食べる)|。
+677	I'll wait at the station.	*駅=えき=station|で=at|待っています=まっています=will be waiting (待つ)|。
+678	This watch is expensive.	この=this|時計=とけい=watch|は=(topic)|*高い=たかい=expensive|です=is|。
+679	I don't like fish.	私=わたし=I|は=(topic)|*魚=さかな=fish|が=(subject)|好き=すき=like|じゃありません=is not|。
+680	A bird is singing in the tree.	木=き=tree|の=('s)|上=うえ=on top|で=at|*鳥=とり=bird|が=(subject)|鳴いています=ないています=is singing (鳴く)|。
+681	The dog is barking.	犬=いぬ=dog|が=(subject)|*鳴いています=ないています=is barking (鳴く)|。
+682	Let's grill chicken.	*鶏肉=とりにく=chicken|を=(object)|焼きましょう=やきましょう=let's grill (焼く)|。
+683	Yellow is my favorite color.	*黄色=きいろ=yellow|は=(topic)|私=わたし=my|の=('s)|好き=すき=favorite|な=(adjective)|色=いろ=color|です=is|。
+684	She is wearing a yellow skirt.	彼女=かのじょ=she|は=(topic)|*黄色い=きいろい=yellow|スカート=skirt|を=(object)|履いています=はいています=is wearing (履く)|。
+685	My father often wears black.	父=ちち=father|は=(topic)|よく=often|*黒=くろ=black|の=('s)|服=ふく=clothes|を=(object)|着ます=きます=wears (着る)|。
+686	I have a black cat.	*黒い=くろい=black|猫=ねこ=cat|を=(object)|飼っています=かっています=keep (飼う)|。
+687	Elephants have long noses.	象=ぞう=elephant|は=(topic)|*鼻=はな=nose|が=(subject)|長い=ながい=long|です=is|。

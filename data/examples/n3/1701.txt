@@ -1,0 +1,193 @@
+1701	Gargle when you get home.	家=いえ=home|に=to|帰ったら=かえったら=when (you) return (帰る)|*うがい=gargling|を=(object)|しましょう=let's do (する)|。
+1702	I ate udon for lunch.	昼=ひる=lunch|に=at|*うどん=udon|を=(object)|食べました=たべました=ate (食べる)|。
+1703	Eel is eaten in summer in Japan.	日本=にほん=Japan|で=in|は=(topic)|夏=なつ=summer|に=in|*うなぎ=eel|を=(object)|食べます=たべます=eat (食べる)|。
+1704	It will probably rain tomorrow.	明日=あした=tomorrow|は=(topic)|*おそらく=probably|雨=あめ=rain|でしょう=probably is|。
+1705	Congratulations on your wedding.	ご結婚=ごけっこん=marriage (hon)|*おめでとうございます=congratulations|。
+1706	Congratulations on passing!	合格=ごうかく=passing|*おめでとう=congratulations|！
+1707	It takes about an hour.	*およそ=about|一時間=いちじかん=one hour|かかります=takes (かかる)|。
+1708	My back is itchy.	背中=せなか=back|が=(subject)|*かゆい=itchy|です=is|。
+1709	That dog is pitiful.	あの=that|犬=いぬ=dog|は=(topic)|*かわいそう=pitiful|です=is|。
+1710	Add salt and pepper.	塩=しお=salt|と=and|*こしょう=pepper|を=(object)|かけます=sprinkle (かける)|。
+1711	These are all mine.	*これら=these|は=(topic)|全部=ぜんぶ=all|私=わたし=my|の=(one)|です=is|。
+1712	Well then, shall we start?	*さて=well then|、|始めましょう=はじめましょう=let's start (始める)|か=?|。
+1713	The rain got even heavier.	雨=あめ=rain|が=(subject)|*さらに=even more|強く=つよく=strong (強い)|なりました=became (なる)|。
+1714	This shop is cheap, and moreover delicious.	この=this|店=みせ=shop|は=(topic)|安くて=やすくて=cheap and (安い)|、|*しかも=moreover|おいしい=delicious|。
+1715	He kept looking at his watch.	彼=かれ=he|は=(topic)|*しきりに=repeatedly|時計=とけい=watch|を=(object)|見ていました=みていました=was looking (見る)|。
+1716	It's raining. Therefore, the game is canceled.	雨=あめ=rain|です=is|。|*したがって=therefore|、|試合=しあい=game|は=(topic)|中止です=ちゅうしです=is canceled|。
+1717	The dog is wagging its tail.	犬=いぬ=dog|が=(subject)|*しっぽ=tail|を=(object)|振っています=ふっています=is wagging (振る)|。
+1718	He is often late.	彼=かれ=he|は=(topic)|*しばしば=often|遅刻します=ちこくします=is late (遅刻する)|。
+1719	Oops! I forgot my wallet.	*しまった=oops|！|財布=さいふ=wallet|を=(object)|忘れた=わすれた=forgot (忘れる)|。
+1720	Don't talk during class.	授業中=じゅぎょうちゅう=during class|に=at|*しゃべらないで=don't chat (しゃべる)|。
+1721	My shirt is wrinkled.	シャツ=shirt|に=on|*しわ=wrinkle|が=(subject)|あります=there is|。
+1722	He is my father's brother, that is, my uncle.	彼=かれ=he|は=(topic)|父=ちち=father|の=('s)|弟=おとうと=younger brother|、|*すなわち=that is|私=わたし=my|の=('s)|おじ=uncle|です=is|。
+1723	Excuse me, where is the station?	*すみません=excuse me|、|駅=えき=station|は=(topic)|どこ=where|です=is|か=?|。
+1724	I had no money. So I borrowed some from a friend.	お金=おかね=money|が=(subject)|なかった=wasn't (ない)|。|*そこで=so|、|友達=ともだち=friend|に=from|借りました=かりました=borrowed (借りる)|。
+1725	He'll come eventually.	*そのうち=eventually|来ます=きます=come (来る)|よ=(emphasis)|。
+1726	Please leave it as it is.	*そのまま=as it is|に=(adverbial)|しておいてください=please leave it (する)|。
+1727	There's a convenience store beside my house.	家=いえ=house|の=(of)|*そば=beside|に=at|コンビニ=convenience store|が=(subject)|あります=there is|。
+1728	Each person has a different opinion.	*それぞれ=each|意見=いけん=opinion|が=(subject)|違います=ちがいます=differs (違う)|。
+1729	It's hard, but even so I'll do my best.	大変=たいへん=hard|です=is|。|*それでも=even so|頑張ります=がんばります=do my best (頑張る)|。
+1730	Coffee or tea?	コーヒー=coffee|に=(choose)|します=do|か=?|*それとも=or|紅茶=こうちゃ=tea|に=(choose)|します=do|か=?|。
+1731	Even if it rains, I'll go.	*たとえ=even if|雨=あめ=rain|が=(subject)|降っても=ふっても=even if it falls (降る)|行きます=いきます=go (行く)|。
+1732	He often comes to this shop.	彼=かれ=he|は=(topic)|*たびたび=often|この=this|店=みせ=shop|に=to|来ます=きます=comes (来る)|。
+1733	It's unbearably hot.	暑くて=あつくて=being hot (暑い)|*たまらない=unbearable|。
+1734	I mostly understand.	*だいたい=mostly|分かります=わかります=understand (分かる)|。
+1735	Give me that, please.	それ=that|を=(object)|*ちょうだい=please give me|。
+1736	In other words, it's impossible.	*つまり=in other words|、|無理=むり=impossible|です=is|。
+1737	Parting is painful.	別れ=わかれ=parting|は=(topic)|*つらい=painful|です=is|。
+1738	I studied hard. However, I failed.	一生懸命=いっしょうけんめい=very hard|勉強した=べんきょうした=studied (勉強する)|。|*ところが=however|、|落ちました=おちました=failed (落ちる)|。
+1739	By the way, how is your work?	*ところで=by the way|、|仕事=しごと=work|は=(topic)|どう=how|です=is|か=?|。
+1740	Anyway, let's go.	*とにかく=anyway|行って=いって=going (行く)|みましょう=let's try|。
+1741	I want to go no matter what.	*どうしても=no matter what|行きたい=いきたい=want to go (行く)|です=is|。
+1742	Let's go somewhere.	*どこか=somewhere|へ=to|行きましょう=いきましょう=let's go (行く)|。
+1743	Furthermore, the meeting will be held on the 3rd floor.	*なお=furthermore|、|会議=かいぎ=meeting|は=(topic)|三階=さんがい=3rd floor|で=at|行います=おこないます=is held (行う)|。
+1744	I'm happy. Because I passed.	うれしい=happy|です=is|。|*なぜなら=because|、|合格した=ごうかくした=passed (合格する)|から=because|です=is|。
+1745	I don't like carrots.	*にんじん=carrots|が=(subject)|嫌い=きらい=dislike|です=is|。
+1746	Please lend me scissors.	*はさみ=scissors|を=(object)|貸してください=かしてください=please lend (貸す)|。
+1747	I put honey on my bread.	パン=bread|に=on|*はちみつ=honey|を=(object)|塗りました=ぬりました=spread (塗る)|。
+1748	There is a crack in the glass.	ガラス=glass|に=in|*ひび=crack|が=(subject)|入っています=はいっています=has gotten (入る)|。
+1749	Please close the lid of the pot.	鍋=なべ=pot|の=(of)|*蓋=ふた=lid|を=(object)|閉めてください=しめてください=please close (閉める)|。
+1750	I suddenly remembered.	*ふと=suddenly|思い出しました=おもいだしました=remembered (思い出す)|。
+1751	The work is almost finished.	仕事=しごと=work|は=(topic)|*ほぼ=almost|終わりました=おわりました=finished (終わる)|。
+1752	That's exactly what I wanted.	それ=that|は=(topic)|*まさに=exactly|私=わたし=I|が=(subject)|欲しかった=ほしかった=wanted (欲しい)|物=もの=thing|です=is|。
+1753	It's getting colder and colder.	*ますます=more and more|寒く=さむく=cold (寒い)|なりました=became (なる)|。
+1754	It looks just like a real one.	*まるで=just like|本物=ほんもの=real thing|の=(of)|よう=like|です=is|。
+1755	If it rains, I won't go.	*もしも=if|雨=あめ=rain|が=(subject)|降ったら=ふったら=if it falls (降る)|行きません=いきません=won't go (行く)|。
+1756	Spring will come before long.	*やがて=before long|春=はる=spring|が=(subject)|来ます=きます=comes (来る)|。
+1757	According to the forecast, it will snow tomorrow.	予報=よほう=forecast|*によると=according to|明日=あした=tomorrow|は=(topic)|雪=ゆき=snow|です=is|。
+1758	Don't be selfish.	*わがまま=selfish|を=(object)|言わないで=いわないで=don't say (言う)|。
+1759	He made the mistake on purpose.	彼=かれ=he|は=(topic)|*わざと=on purpose|間違えました=まちがえました=made a mistake (間違える)|。
+1760	Thank you for coming all this way.	*わざわざ=specially|来てくれて=きてくれて=coming for me (来る)|ありがとう=thank you|。
+1761	I long to live in Japan.	日本=にほん=Japan|の=(of)|生活=せいかつ=life|に=for|*あこがれています=am longing (あこがれる)|。
+1762	I was flustered because I was late.	遅刻しそう=ちこくしそう=about to be late|で=because|*あせりました=was flustered (あせる)|。
+1763	Please write the address.	*宛先=あてさき=addressee|を=(object)|書いてください=かいてください=please write (書く)|。
+1764	Everyone stood up at once.	みんな=everyone|が=(subject)|*いっせいに=all at once|立ちました=たちました=stood (立つ)|。
+1765	The dog growled.	犬=いぬ=dog|が=(subject)|*うなりました=growled (うなる)|。
+1766	I love shrimp tempura.	*エビ=shrimp|の=(of)|天ぷら=てんぷら=tempura|が=(subject)|大好き=だいすき=love|です=is|。
+1767	My uncle lives in Osaka.	*おじ=uncle|は=(topic)|大阪=おおさか=Osaka|に=in|住んでいます=すんでいます=lives (住む)|。
+1768	My aunt is a teacher.	*おば=aunt|は=(topic)|先生=せんせい=teacher|です=is|。
+1769	Are you going too?	*おまえ=you (familiar)|も=also|行く=いく=go|の=(question)|か=?|。
+1770	I'll write an apology letter.	*お詫び=おわび=apology|の=(of)|手紙=てがみ=letter|を=(object)|書きます=かきます=write (書く)|。
+1771	What a lovely child.	*かわいらしい=lovely|子=こ=child|です=is|ね=right?|。
+1772	I'm frustrated that I lost.	負けて=まけて=losing (負ける)|*くやしい=frustrating|です=is|。
+1773	It can't be helped.	*しかたない=can't be helped|です=is|ね=right?|。
+1774	Please sit in your seat.	*席=せき=seat|に=in|座ってください=すわってください=please sit (座る)|。
+1775	I crushed the box.	箱=はこ=box|を=(object)|*潰しました=つぶしました=crushed (潰す)|。
+1776	I didn't eat anything.	*何も=なにも=nothing|食べませんでした=たべませんでした=didn't eat (食べる)|。
+1777	I got stung by a bee.	*蜂=はち=bee|に=by|刺されました=さされました=was stung (刺す)|。
+1778	Wasps are dangerous.	*スズメバチ=すずめばち=wasp|は=(topic)|危ない=あぶない=dangerous|です=is|。
+1779	I didn't know he was that angry.	彼=かれ=he|が=(subject)|*あんなに=that much|怒る=おこる=get angry|とは=(quote: that)|思わなかった=おもわなかった=didn't think (思う)|。
+1780	I had an unpleasant dream.	*嫌な=いやな=unpleasant|夢=ゆめ=dream|を=(object)|見ました=みました=had (見る)|。
+1781	Don't tell lies.	*嘘をつかないで=うそをつかないで=don't tell lies (嘘をつく)|。
+1782	What did you eat for lunch?	*お昼=おひる=lunch|は=(topic)|何=なに=what|を=(object)|食べました=たべました=ate (食べる)|か=?|。
+1783	Sumo wrestlers eat a lot.	*お相撲さん=おすもうさん=sumo wrestler|は=(topic)|たくさん=a lot|食べます=たべます=eat (食べる)|。
+1784	I prayed at the shrine.	神社=じんじゃ=shrine|で=at|*お祈り=おいのり=prayer|を=(object)|しました=did (する)|。
+1785	I was invited to a tea party.	*お茶会=おちゃかい=tea party|に=to|招かれました=まねかれました=was invited (招く)|。
+1786	That car is cool.	あの=that|車=くるま=car|は=(topic)|*かっこいい=cool|です=is|。
+1787	The curry is simmering in the pot.	鍋=なべ=pot|で=in|カレー=curry|が=(subject)|*ぐつぐつ=simmering|煮えています=にえています=is cooking (煮える)|。
+1788	He is stingy.	彼=かれ=he|は=(topic)|*ケチ=けち=stingy|です=is|。
+1789	Is there a post office around here?	*この辺り=このあたり=around here|に=in|郵便局=ゆうびんきょく=post office|は=(topic)|あります=there is|か=?|。
+1790	The names of those who passed were announced.	*合格者=ごうかくしゃ=successful candidates|の=('s)|名前=なまえ=names|が=(subject)|発表されました=はっぴょうされました=were announced (発表する)|。
+1791	I'm sorry I'm late.	遅れて=おくれて=being late (遅れる)|*ごめんなさい=I'm sorry|。
+1792	It can't be helped, so let's give up.	*しょうがない=can't be helped|から=so|諦めよう=あきらめよう=let's give up (諦める)|。
+1793	The cat is staring at me.	猫=ねこ=cat|が=(subject)|私=わたし=me|を=(object)|*じっと=intently|見ています=みています=is looking (見る)|。
+1794	If possible, please come early.	*できれば=if possible|早く=はやく=early|来てください=きてください=please come (来る)|。
+1795	I joined the club.	クラブ=club|に=in|*入会しました=にゅうかいしました=joined (入会する)|。
+1796	I'm thirsty.	*喉が渇きました=のどがかわきました=got thirsty (喉が乾く)|。
+1797	I got angry at his words.	彼=かれ=he|の=('s)|言葉=ことば=words|に=at|*腹が立ちました=はらがたちました=got angry (腹が立つ)|。
+1798	Everyone went home separately.	みんな=everyone|*ばらばら=separately|に=(adverbial)|帰りました=かえりました=went home (帰る)|。
+1799	We're closed today.	*本日=ほんじつ=today|は=(topic)|休み=やすみ=closed|です=is|。
+1800	I got motivated after hearing his words.	彼=かれ=he|の=('s)|話=はなし=talk|を=(object)|聞いて=きいて=hearing (聞く)|*やる気が出ました=やるきがでました=got motivated (やる気が出る)|。
+1801	Please speak slowly.	*ゆっくり=slowly|話してください=はなしてください=please speak (話す)|。
+1802	This restaurant is by reservation only.	この=this|店=みせ=restaurant|は=(topic)|*予約制=よやくせい=reservation system|です=is|。
+1803	Welcome to our company.	*我が=わが=our|社=しゃ=company|へ=to|ようこそ=welcome|。
+1804	I did an internship over the summer.	夏=なつ=summer|に=in|*インターンシップ=internship|を=(object)|しました=did (する)|。
+1805	Please install anti-virus software.	*ウイルスソフト=anti-virus software|を=(object)|入れてください=いれてください=please install (入れる)|。
+1806	There's mold on the bread.	パン=bread|に=on|*カビ=mold|が=(subject)|生えました=はえました=grew (生える)|。
+1807	My hobby is gardening.	趣味=しゅみ=hobby|は=(topic)|*ガーデニング=gardening|です=is|。
+1808	I put cucumber in the salad.	サラダ=salad|に=in|*キュウリ=cucumber|を=(object)|入れました=いれました=put (入れる)|。
+1809	I used a coupon.	*クーポン券=クーポンけん=coupon|を=(object)|使いました=つかいました=used (使う)|。
+1810	There's a group discussion in the interview.	面接=めんせつ=interview|で=in|*グループディスカッション=group discussion|が=(subject)|あります=there is|。
+1811	He scored a goal at the end.	彼=かれ=he|が=(subject)|最後=さいご=end|に=at|*ゴールを決めました=ゴールをきめました=scored a goal (ゴールを決める)|。
+1812	I take vitamin supplements.	ビタミン=vitamin|の=(of)|*サプリ=supplement|を=(object)|飲んでいます=のんでいます=take (飲む)|。
+1813	Supplements alone aren't enough.	*サプリメント=supplements|だけ=only|で=with|は=(topic)|足りません=たりません=isn't enough (足りる)|。
+1814	The company supports its employees.	会社=かいしゃ=company|が=(subject)|社員=しゃいん=employees|を=(object)|*サポートします=supports (サポートする)|。
+1815	I went shopping with friends.	友達=ともだち=friends|と=with|*ショッピング=shopping|に=to|行きました=いきました=went (行く)|。
+1816	Stress builds up from overwork.	仕事=しごと=work|が=(subject)|多くて=おおくて=being a lot (多い)|*ストレスがたまります=stress builds up (ストレスがたまる)|。
+1817	I joined a sports club.	*スポーツクラブ=sports club|に=in|入りました=はいりました=joined (入る)|。
+1818	My dream is to become an athlete.	夢=ゆめ=dream|は=(topic)|*スポーツ選手=スポーツせんしゅ=athlete|に=(into)|なる=become|こと=(nominalizer)|です=is|。
+1819	I took photos with a digital camera.	*デジカメ=digital camera|で=with|写真=しゃしん=photos|を=(object)|撮りました=とりました=took (撮る)|。
+1820	I grilled eggplant.	*なす=eggplant|を=(object)|焼きました=やきました=grilled (焼く)|。
+1821	Online shopping is convenient.	*ネットショッピング=online shopping|は=(topic)|便利=べんり=convenient|です=is|。
+1822	I looked it up on the internet.	*ネット=internet|で=on|調べました=しらべました=looked up (調べる)|。
+1823	There are many pigeons in the park.	公園=こうえん=park|に=in|*はと=pigeons|が=(subject)|たくさん=many|います=there are (animate)|。
+1824	Let's have a barbecue on the weekend.	週末=しゅうまつ=weekend|に=on|*バーベキュー=barbecue|を=(object)|しましょう=let's do (する)|。
+1825	I want to go to Paris.	*パリ=Paris|に=to|行きたい=いきたい=want to go (行く)|です=is|。
+1826	Do you need a plastic bag?	*ビニール袋=ビニールぶくろ=plastic bag|は=(topic)|要りますか=いりますか=do you need (要る)|?
+1827	Finland is a cold country.	*フィンランド=Finland|は=(topic)|寒い=さむい=cold|国=くに=country|です=is|。
+1828	I prepared for my presentation.	*プレゼン=presentation|の=(of)|準備=じゅんび=preparation|を=(object)|しました=did (する)|。
+1829	I traveled around Europe.	*ヨーロッパ=Europe|を=(object)|旅行しました=りょこうしました=traveled (旅行する)|。
+1830	Let's have lunch together.	一緒に=いっしょに=together|*ランチ=lunch|を=(object)|食べましょう=たべましょう=let's eat (食べる)|。
+1831	I cooked following the recipe.	*レシピ=recipe|を=(object)|見て=みて=looking (見る)|料理しました=りょうりしました=cooked (料理する)|。
+1832	We had a lively party with everyone.	みんな=everyone|で=together|*ワイワイ=lively|パーティー=party|を=(object)|しました=did (する)|。
+1833	I live in a one-room apartment.	*ワンルーム=one-room|の=(links)|部屋=へや=apartment|に=in|住んでいます=すんでいます=live (住む)|。
+1834	Please read the text above.	*上記=じょうき=above|の=(links)|文章=ぶんしょう=text|を=(object)|読んでください=よんでください=please read (読む)|。
+1835	Please contact the address below.	*下記=かき=below|の=(links)|連絡先=れんらくさき=contact|に=to|連絡してください=れんらくしてください=please contact (連絡する)|。
+1836	We apologize for the inconvenience.	ご=(honorific)|*不便をおかけして=ふべんをおかけして=causing inconvenience (不便をかける)|すみません=sorry|。
+1837	This is a traffic safety campaign.	これ=this|は=(topic)|*交通安全=こうつうあんぜん=traffic safety|の=(of)|キャンペーン=campaign|です=is|。
+1838	I don't like crowds.	*人混み=ひとごみ=crowds|が=(subject)|苦手=にがて=dislike|です=is|。
+1839	Socializing at work is important.	会社=かいしゃ=company|の=(of)|*付き合い=つきあい=socializing|も=also|大切=たいせつ=important|です=is|。
+1840	Those two get along well.	あの=those|二人=ふたり=two people|は=(topic)|*仲良い=なかいい=get along well|です=is|ね=right?|。
+1841	I'm on good terms with my sister.	姉=あね=older sister|と=with|*仲が良い=なかがいい=on good terms|です=is|。
+1842	Don't ruin your health by working too much.	働き過ぎて=はたらきすぎて=working too much (働き過ぎる)|*体を壊さないで=からだをこわさないで=don't ruin your health (体を壊す)|。
+1843	Please bring your insurance card.	*保険証=ほけんしょう=insurance card|を=(object)|持ってきてください=もってきてください=please bring (持ってくる)|。
+1844	Building a relationship of trust is important.	*信頼関係=しんらいかんけい=relationship of trust|を=(object)|作る=つくる=build|こと=(nominalizer)|が=(subject)|大切=たいせつ=important|です=is|。
+1845	The joining fee is free this month.	今月=こんげつ=this month|は=(topic)|*入会金=にゅうかいきん=joining fee|が=(subject)|無料=むりょう=free|です=is|。
+1846	He is a famous photographer.	彼=かれ=he|は=(topic)|有名な=ゆうめいな=famous|*写真家=しゃしんか=photographer|です=is|。
+1847	His attendance rate is high.	彼=かれ=he|は=(topic)|*出席率=しゅっせきりつ=attendance rate|が=(subject)|高い=たかい=high|です=is|。
+1848	Let's combine our strengths.	みんな=everyone|で=together|*力を合わせましょう=ちからをあわせましょう=let's combine efforts (力を合わせる)|。
+1849	The unemployment rate went down.	失業=しつぎょう=unemployment|*率=りつ=rate|が=(subject)|下がりました=さがりました=went down (下がる)|。
+1850	I bought cosmetics.	*化粧品=けしょうひん=cosmetics|を=(object)|買いました=かいました=bought (買う)|。
+1851	I submitted my graduation thesis.	*卒業論文=そつぎょうろんぶん=graduation thesis|を=(object)|提出しました=ていしゅつしました=submitted (提出する)|。
+1852	Your story was very helpful.	お話=おはなし=talk|は=(topic)|とても=very|*参考になりました=さんこうになりました=was helpful (参考になる)|。
+1853	I retook the photo.	写真=しゃしん=photo|を=(object)|*取り直しました=とりなおしました=retook (取り直す)|。
+1854	I'm going to visit a client.	*取引先=とりひきさき=client|に=to|行きます=いきます=go (行く)|。
+1855	The seasoning of this dish is good.	この=this|料理=りょうり=dish|は=(topic)|*味付け=あじつけ=seasoning|が=(subject)|いい=good|です=is|。
+1856	I shopped at the shopping street.	*商店街=しょうてんがい=shopping street|で=at|買い物しました=かいものしました=shopped (買い物する)|。
+1857	Business hours are from 10 to 7.	*営業時間=えいぎょうじかん=business hours|は=(topic)|十時=じゅうじ=10 o'clock|から=from|七時=しちじ=7 o'clock|まで=to|です=is|。
+1858	I work in the sales department.	*営業部=えいぎょうぶ=sales department|で=in|働いています=はたらいています=work (働く)|。
+1859	A stranger called out to me.	知らない=しらない=unknown (知る)|人=ひと=person|が=(subject)|*声をかけてきました=こえをかけてきました=called out to me (声をかける)|。
+1860	A major accident occurred on the highway.	高速道路=こうそくどうろ=highway|で=on|*大事故=だいじこ=major accident|が=(subject)|起きました=おきました=happened (起きる)|。
+1861	A puppy was born.	*子犬=こいぬ=puppy|が=(subject)|生まれました=うまれました=was born (生まれる)|。
+1862	Raising children is hard work.	*子育て=こそだて=raising children|は=(topic)|大変=たいへん=hard|です=is|。
+1863	I'm sleepy from lack of sleep.	*寝不足=ねぶそく=lack of sleep|で=because of|眠い=ねむい=sleepy|です=is|。
+1864	What is your area of expertise?	*専門分野=せんもんぶんや=area of expertise|は=(topic)|何=なん=what|です=is|か=?|。
+1865	I have a mountain of homework.	宿題=しゅくだい=homework|が=(subject)|*山ほど=やまほど=a mountain of|あります=there is|。
+1866	Those who wish to apply, please raise your hand.	*希望者=きぼうしゃ=applicants|は=(topic)|手=て=hand|を=(object)|挙げてください=あげてください=please raise (挙げる)|。
+1867	I'm getting better at Japanese little by little.	日本語=にほんご=Japanese|が=(subject)|*徐々に=じょじょに=little by little|上手=じょうず=skilled|に=(into)|なっています=is becoming (なる)|。
+1868	I got out of breath running up the stairs.	階段=かいだん=stairs|を=(object)|走って=はしって=running (走る)|*息が切れました=いきがきれました=got out of breath (息が切れる)|。
+1869	I was so surprised I almost stopped breathing.	驚いて=おどろいて=being surprised (驚く)|*息が止まりそう=いきがとまりそう=almost stop breathing (息が止まる)|でした=was|。
+1870	I attended the coming-of-age ceremony in a kimono.	着物=きもの=kimono|で=in|*成人式=せいじんしき=coming-of-age ceremony|に=in|出ました=でました=attended (出る)|。
+1871	The instructor taught me how to swim.	*指導員=しどういん=instructor|が=(subject)|泳ぎ方=およぎかた=how to swim|を=(object)|教えてくれました=おしえてくれました=taught me (教える)|。
+1872	New employees join in April.	*新入社員=しんにゅうしゃいん=new employees|は=(topic)|四月=しがつ=April|に=in|入社します=にゅうしゃします=join the company (入社する)|。
+1873	A new product is on sale.	*新商品=しんしょうひん=new product|が=(subject)|発売されました=はつばいされました=was released (発売する)|。
+1874	The company announced a new product.	会社=かいしゃ=company|が=(subject)|*新製品=しんせいひん=new product|を=(object)|発表しました=はっぴょうしました=announced (発表する)|。
+1875	I became a full-time employee.	*正社員=せいしゃいん=full-time employee|に=(into)|なりました=became (なる)|。
+1876	Rinse off the soap.	石けん=せっけん=soap|を=(object)|*洗い流してください=あらいながしてください=please rinse off (洗い流す)|。
+1877	I'll bring in the laundry.	*洗濯物=せんたくもの=laundry|を=(object)|取り込みます=とりこみます=bring in (取り込む)|。
+1878	I don't particularly have any plans.	*特に=とくに=particularly|予定=よてい=plans|は=(topic)|*ない=there isn't|です=is|。
+1879	I put whipped cream on the cake.	ケーキ=cake|に=on|*生クリーム=なまクリーム=whipped cream|を=(object)|のせました=put (のせる)|。
+1880	I'm so busy my head is spinning.	*目が回る=めがまわる=dizzy|ほど=to the extent|忙しい=いそがしい=busy|です=is|。
+1881	I'm studying economics at university.	大学=だいがく=university|で=at|*経済学=けいざいがく=economics|を=(object)|学んでいます=まなんでいます=am studying (学ぶ)|。
+1882	My son grew taller.	息子=むすこ=son|の=('s)|*背が伸びました=せがのびました=grew taller (背が伸びる)|。
+1883	I gained confidence by practicing.	練習=れんしゅう=practice|して=doing (する)|*自信がつきました=じしんがつきました=gained confidence (自信がつく)|。
+1884	I put my shoes in the storage space.	靴=くつ=shoes|を=(object)|*物入れ=ものいれ=storage space|に=in|しまいました=put away (しまう)|。
+1885	Kyoto is a famous tourist spot.	京都=きょうと=Kyoto|は=(topic)|有名な=ゆうめいな=famous|*観光地=かんこうち=tourist spot|です=is|。
+1886	My computer isn't working well.	パソコン=computer|の=(of)|*調子が悪い=ちょうしがわるい=not working well|です=is|。
+1887	I feel sick, so I'll go home early.	*気分が悪い=きぶんがわるい=feel sick|ので=because|早く=はやく=early|帰ります=かえります=go home (帰る)|。
+1888	I get a lot of spam email.	*迷惑メール=めいわくメール=spam email|が=(subject)|たくさん=a lot|来ます=きます=come (来る)|。
+1889	He is a cheerful person.	彼=かれ=he|は=(topic)|*陽気な=ようきな=cheerful|人=ひと=person|です=is|。
+1890	I want to buy an electric car.	*電気自動車=でんきじどうしゃ=electric car|を=(object)|買いたい=かいたい=want to buy (買う)|です=is|。
+1891	I'm studying Korean.	*韓国語=かんこくご=Korean|を=(object)|勉強しています=べんきょうしています=am studying (勉強する)|。
+1892	I buy fresh ingredients.	新鮮な=しんせんな=fresh|*食材=しょくざい=ingredients|を=(object)|買います=かいます=buy (買う)|。
+1893	I changed my hairstyle.	*髪型=かみがた=hairstyle|を=(object)|変えました=かえました=changed (変える)|。

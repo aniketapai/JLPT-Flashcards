@@ -1,0 +1,116 @@
+# card<TAB>English<TAB>tokens (surface=reading=meaning | ...), * = card word
+1	I came to Japan two months ago.	*二か月=にかげつ=two months|前=まえ=ago|に=(time)|日本=にほん=Japan|に=to|来ました=きました=came (来る)|。
+2	There are five people in my family.	家族=かぞく=family|は=(topic)|*五人=ごにん=five people|です=is|。
+3	I ate three eggs.	卵=たまご=eggs|を=(object)|*三個=さんこ=three (small things)|食べました=たべました=ate (食べる)|。
+4	I bought two books.	本=ほん=books|を=(object)|*二冊=にさつ=two (books)|買いました=かいました=bought (買う)|。
+5	Please wait five minutes.	*五分=ごふん=five minutes|待ってください=まってください=please wait (待つ)|。
+6	There are three cats at my house.	家=いえ=house|に=at|猫=ねこ=cats|が=(subject)|*三匹=さんびき=three (animals)|います=there are (いる)|。
+7	There are two cars in the garage.	車=くるま=cars|が=(subject)|*二台=にだい=two (machines)|あります=there are (ある)|。
+8	I go to the pool twice a week.	一週間=いっしゅうかん=one week|に=per|*二回=にかい=twice|プール=pool|に=to|行きます=いきます=go (行く)|。
+9	I have lived in Tokyo for three years.	東京=とうきょう=Tokyo|に=in|*三年=さんねん=three years|住んでいます=すんでいます=have been living (住む)|。
+10	I have been to Kyoto once.	京都=きょうと=Kyoto|へ=to|*一度=いちど=once|行きました=いきました=went (行く)|。
+11	I will go to Osaka on the fifth.	*五日=いつか=the fifth (day)|に=on|大阪=おおさか=Osaka|へ=to|行きます=いきます=will go (行く)|。
+12	The class starts at nine.	授業=じゅぎょう=class|は=(topic)|*九時=くじ=nine o'clock|から=from|です=is|。
+13	I study for two hours every day.	毎日=まいにち=every day|*二時間=にじかん=two hours|勉強します=べんきょうします=study (勉強する)|。
+14	My birthday is in April.	誕生日=たんじょうび=birthday|は=(topic)|*四月=しがつ=April|です=is|。
+15	Please give me two pens.	ペン=pens|を=(object)|*二本=にほん=two (long things)|ください=please give|。
+16	I drank two cups of coffee.	コーヒー=coffee|を=(object)|*二杯=にはい=two cups|飲みました=のみました=drank (飲む)|。
+17	Please buy three stamps.	切手=きって=stamps|を=(object)|*三枚=さんまい=three (flat things)|買ってください=かってください=please buy (買う)|。
+18	My younger brother is ten years old.	弟=おとうと=younger brother|は=(topic)|*十歳=じゅっさい=ten years old|です=is|。
+19	Please take a number three ticket.	*三番=さんばん=number three|の=('s)|切符=きっぷ=ticket|を=(object)|取ってください=とってください=please take (取る)|。
+20	I traveled for two weeks.	*二週間=にしゅうかん=two weeks|旅行しました=りょこうしました=traveled (旅行する)|。
+21	The restaurant is on the fifth floor.	レストラン=restaurant|は=(topic)|*五階=ごかい=fifth floor|です=is|。
+22	The station is over there.	駅=えき=station|は=(topic)|*あそこ=over there|です=is|。
+23	The exit is that way.	出口=でぐち=exit|は=(topic)|*あちら=that way|です=is|。
+24	Let's go over there.	*あっち=over there|へ=to|行きましょう=いきましょう=let's go (行く)|。
+25	Are you a student?	*あなた=you|は=(topic)|学生=がくせい=student|です=are|か=(question)|。
+26	Who is that person over there?	*あの=that (over there)|人=ひと=person|は=(topic)|誰=だれ=who|です=is|か=(question)|。
+27	My apartment is near the station.	私=わたし=my|の=('s)|*アパート=apartment|は=(topic)|駅=えき=station|の=('s)|近く=ちかく=near|です=is|。
+28	This movie is not very interesting.	この=this|映画=えいが=movie|は=(topic)|*あまり=not very|面白くないです=おもしろくないです=is not interesting (面白い)|。
+29	There is a bank in front of the station.	駅=えき=station|の=('s)|前=まえ=in front|に=at|銀行=ぎんこう=bank|が=(subject)|*あります=there is (ある)|。
+30	What is that thing over there?	*あれ=that thing|は=(topic)|何=なん=what|です=is|か=(question)|。
+31	"Is this yours?" "No, it isn't."	これ=this|は=(topic)|あなた=you|の=('s)|です=is|か=(question)|。|「|*いいえ=no|、|違います=ちがいます=it's wrong (違う)|」|。
+32	How about some tea?	お茶=おちゃ=tea|は=(topic)|*いかが=how about|です=is|か=(question)|。
+33	How old is your child?	お子さん=おこさん=your child|は=(topic)|*いくつ=how old|です=is|か=(question)|。
+34	How much is this bag?	この=this|鞄=かばん=bag|は=(topic)|*いくら=how much|です=is|か=(question)|。
+35	When will you come to Japan?	*いつ=when|日本=にほん=Japan|へ=to|来ます=きます=will come (来る)|か=(question)|。
+36	I always eat breakfast at seven.	*いつも=always|七時=しちじ=seven o'clock|に=at|朝御飯=あさごはん=breakfast|を=(object)|食べます=たべます=eat (食べる)|。
+37	There is a dog in the garden.	庭=にわ=garden|に=in|犬=いぬ=dog|が=(subject)|*います=there is (いる)|。
+38	"Is it cold?" "Yes, it's very cold."	寒い=さむい=cold|です=is|か=(question)|。|「|*ええ=yes|、|とても=very|寒い=さむい=cold|です=is|」|。
+39	Let's go up in the elevator.	*エレベーター=elevator|で=by|上がりましょう=あがりましょう=let's go up (上がる)|。
+40	My grandfather is eighty years old.	*おじいさん=grandfather|は=(topic)|八十歳=はちじゅっさい=eighty years old|です=is|。
+41	Grandmother makes delicious cake.	*おばあさん=grandmother|は=(topic)|美味しい=おいしい=delicious|ケーキ=cake|を=(object)|作ります=つくります=makes (作る)|。
+42	My older brother is tall.	*お兄さん=おにいさん=older brother|は=(topic)|背=せい=height|が=(subject)|高い=たかい=is tall|です=(polite)|。
+43	Your older sister is very kind.	*お姉さん=おねえさん=older sister|は=(topic)|とても=very|優しい=やさしい=kind|です=is|。
+44	Where is the restroom?	*お手洗い=おてあらい=restroom|は=(topic)|どこ=where|です=is|か=(question)|。
+45	Mother is in the kitchen.	*お母さん=おかあさん=mother|は=(topic)|台所=だいどころ=kitchen|に=in|います=is (いる)|。
+46	Father goes to work by car.	*お父さん=おとうさん=father|は=(topic)|車=くるま=car|で=by|会社=かいしゃ=company|へ=to|行きます=いきます=goes (行く)|。
+47	I'm hungry.	*お腹=おなか=stomach|が=(subject)|空きました=すきました=has become empty (空く)|。
+48	Would you like some tea?	*お茶=おちゃ=tea|を=(object)|飲みませんか=のみませんか=won't you drink (飲む)|。
+49	Children like sweets.	子供=こども=children|は=(topic)|*お菓子=おかし=sweets|が=(subject)|好き=すき=like|です=(polite)|。
+50	I don't have any money.	*お金=おかね=money|が=(subject)|ありません=there isn't (ある)|。
+51	It takes thirty minutes to get to the station.	駅=えき=station|まで=to|三十分=さんじゅっぷん=thirty minutes|*かかります=takes (かかる)|。
+52	I bought a new camera.	新しい=あたらしい=new|*カメラ=camera|を=(object)|買いました=かいました=bought (買う)|。
+53	I like spicy curry.	辛い=からい=spicy|*カレー=curry|が=(subject)|好き=すき=like|です=(polite)|。
+54	There is a calendar on the wall.	壁=かべ=wall|に=on|*カレンダー=calendar|が=(subject)|あります=there is (ある)|。
+55	My older brother plays the guitar.	兄=あに=older brother|は=(topic)|*ギター=guitar|を=(object)|弾きます=ひきます=plays (弾く)|。
+56	This bag weighs five kilograms.	この=this|鞄=かばん=bag|は=(topic)|五=ご=five|*キログラム=kilograms|です=is|。
+57	I walk two kilometers every day.	毎日=まいにち=every day|二=に=two|*キロメートル=kilometers|歩きます=あるきます=walk (歩く)|。
+58	There are thirty students in our class.	私たち=わたしたち=our|の=('s)|*クラス=class|に=in|は=(topic)|学生=がくせい=students|が=(subject)|三十人=さんじゅうにん=thirty people|います=there are (いる)|。
+59	Please give me 200 grams of meat.	肉=にく=meat|を=(object)|二百=にひゃく=two hundred|*グラム=grams|ください=please give|。
+60	It's cold, so I'll wear a coat.	寒い=さむい=cold|から=because|*コート=coat|を=(object)|着ます=きます=will wear (着る)|。
+61	I drink coffee every morning.	毎朝=まいあさ=every morning|*コーヒー=coffee|を=(object)|飲みます=のみます=drink (飲む)|。
+62	Please sit here.	*ここ=here|に=at|座ってください=すわってください=please sit (座る)|。
+63	Please come this way.	*こちら=this way|へ=to|どうぞ=please|。
+64	Come this way!	*こっち=this way|に=to|来て=きて=come (来る)|。
+65	Please give me a glass of water.	*コップ=glass|に=into|水=みず=water|を=(object)|入れてください=いれてください=please put (入れる)|。
+66	This book is interesting.	*この=this|本=ほん=book|は=(topic)|面白い=おもしろい=interesting|です=is|。
+67	I copied the document.	書類=しょるい=document|を=(object)|*コピーしました=copied (コピーする)|。
+68	What is this?	*これ=this|は=(topic)|何=なん=what|です=is|か=(question)|。
+69	I've never seen a big fish like this.	*こんな=like this|大きな=おおきな=big|魚=さかな=fish|は=(topic)|見た=みた=saw (見る)|こと=(experience)|が=(subject)|ありません=there isn't (ある)|。
+70	Is your husband at home?	*ご主人=ごしゅじん=your husband|は=(topic)|いらっしゃいます=is here (いらっしゃる)|か=(question)|。
+71	Well then, let's start.	*さあ=well then|、|始めましょう=はじめましょう=let's start (始める)|。
+72	I studied. However, the test was difficult.	勉強しました=べんきょうしました=studied (勉強する)|。|*しかし=however|、|テスト=test|は=(topic)|難しかった=むずかしかった=was difficult (難しい)|です=(polite)|。
+73	Well then, see you tomorrow.	*じゃあ=well then|、|また=again|明日=あした=tomorrow|。
+74	I bought a white shirt.	白い=しろい=white|*シャツ=shirt|を=(object)|買いました=かいました=bought (買う)|。
+75	I take a shower in the morning.	朝=あさ=morning|*シャワー=shower|を=(object)|浴びます=あびます=take (浴びる)|。
+76	My younger sister likes long skirts.	妹=いもうと=younger sister|は=(topic)|長い=ながい=long|*スカート=skirt|が=(subject)|好き=すき=likes|です=(polite)|。
+77	Please come right away.	*すぐに=right away|来てください=きてください=please come (来る)|。
+78	It's cold, so let's turn on the heater.	寒い=さむい=cold|から=because|*ストーブ=heater|を=(object)|つけましょう=let's turn on (つける)|。
+79	I eat curry with a spoon.	カレー=curry|を=(object)|*スプーン=spoon|で=with|食べます=たべます=eat (食べる)|。
+80	What sports do you like?	どんな=what kind of|*スポーツ=sports|が=(subject)|好き=すき=like|です=(polite)|か=(question)|。
+81	These trousers are a little long.	この=these|*ズボン=trousers|は=(topic)|少し=すこし=a little|長い=ながい=long|です=are|。
+82	Please wear the slippers.	*スリッパ=slippers|を=(object)|履いてください=はいてください=please put on (履く)|。
+83	What will you do on Sunday?	日曜日=にちようび=Sunday|に=on|何=なに=what|を=(object)|*します=will do (する)|か=(question)|。
+84	Mother knitted me a sweater.	母=はは=mother|が=(subject)|*セーター=sweater|を=(object)|編んでくれました=あんでくれました=knitted for me (編む)|。
+85	My score on the test was zero.	テスト=test|は=(topic)|*ゼロ=zero|点=てん=points|でした=was|。
+86	I opened the window, and then cleaned the room.	窓=まど=window|を=(object)|開けました=あけました=opened (開ける)|。|*そうして=and then|、|部屋=へや=room|を=(object)|掃除しました=そうじしました=cleaned (掃除する)|。
+87	"Are you a teacher?" "Yes, that's right."	先生=せんせい=teacher|です=are|か=(question)|。|「|はい=yes|、|*そうです=that's right|」|。
+88	Please put the bag there.	鞄=かばん=bag|を=(object)|*そこ=there|に=at|置いてください=おいてください=please put (置く)|。
+89	I ate dinner, and then took a bath.	晩御飯=ばんごはん=dinner|を=(object)|食べました=たべました=ate (食べる)|。|*そして=and then|、|お風呂=おふろ=bath|に=into|入りました=はいりました=entered (入る)|。
+90	The weather over there is nice, isn't it?	*そちら=over there (your side)|は=(topic)|いい=good|天気=てんき=weather|です=is|ね=(isn't it)|。
+91	I'll go over to you now.	今=いま=now|*そっち=your side|へ=to|行きます=いきます=will go (行く)|。
+92	Is that pen yours?	*その=that|ペン=pen|は=(topic)|あなた=you|の=('s)|です=is|か=(question)|。
+93	Please show me that.	*それ=that|を=(object)|見せてください=みせてください=please show (見せる)|。
+94	I went to the bank, and after that, to the post office.	銀行=ぎんこう=bank|へ=to|行きました=いきました=went (行く)|。|*それから=after that|、|郵便局=ゆうびんきょく=post office|へ=to|行きました=いきました=went (行く)|。
+95	Well then, let's begin the class.	*それでは=well then|、|授業=じゅぎょう=class|を=(object)|始めます=はじめます=begin (始める)|。
+96	I usually go to bed at eleven.	*たいてい=usually|十一時=じゅういちじ=eleven o'clock|に=at|寝ます=ねます=go to bed (寝る)|。
+97	I took a taxi to the hotel.	*タクシー=taxi|で=by|ホテル=hotel|まで=to|行きました=いきました=went (行く)|。
+98	Please don't smoke cigarettes here.	ここ=here|で=at|*タバコ=cigarettes|を=(object)|吸わないでください=すわないでください=please don't smoke (吸う)|。
+99	It is getting warmer and warmer.	*だんだん=more and more|暖かく=あたたかく=warm (暖かい)|なりました=has become (なる)|。
+100	It's exactly three o'clock now.	今=いま=now|*ちょうど=exactly|三時=さんじ=three o'clock|です=is|。
+101	Please wait just a moment.	*ちょっと=just a little|待ってください=まってください=please wait (待つ)|。
+102	It's dark, so please turn on the light.	暗い=くらい=dark|から=because|電気=でんき=light|を=(object)|*つけてください=please turn on (つける)|。
+103	I listen to English tapes.	英語=えいご=English|の=('s)|*テープ=tape|を=(object)|聞きます=ききます=listen to (聞く)|。
+104	There are flowers on the table.	*テーブル=table|の=('s)|上=うえ=on top|に=at|花=はな=flowers|が=(subject)|あります=there are (ある)|。
+105	There is a kanji test tomorrow.	明日=あした=tomorrow|漢字=かんじ=kanji|の=('s)|*テスト=test|が=(subject)|あります=there is (ある)|。
+106	Well then, let's go.	*では=well then|、|行きましょう=いきましょう=let's go (行く)|。
+107	I bought a hat at the department store.	*デパート=department store|で=at|帽子=ぼうし=hat|を=(object)|買いました=かいました=bought (買う)|。
+108	I want to go, but I don't have time.	行きたい=いきたい=want to go (行く)|です=(polite)|。|*でも=but|、|時間=じかん=time|が=(subject)|ありません=there isn't (ある)|。
+109	I watch the news on TV.	*テレビ=TV|で=on|ニュース=news|を=(object)|見ます=みます=watch (見る)|。
+110	Please close the door.	*ドア=door|を=(object)|閉めてください=しめてください=please close (閉める)|。
+111	Where is the toilet?	*トイレ=toilet|は=(topic)|どこ=where|です=is|か=(question)|。
+112	How was the trip?	旅行=りょこう=trip|は=(topic)|*どう=how|でした=was|か=(question)|。
+113	Why are you late?	*どうして=why|遅れました=おくれました=were late (遅れる)|か=(question)|。
+114	Please, come in.	*どうぞ=please|、|入ってください=はいってください=come in (入る)|。
+115	Thanks.	*どうも=thanks|ありがとう=thank you|。

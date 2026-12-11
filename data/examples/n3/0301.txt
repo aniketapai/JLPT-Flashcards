@@ -1,0 +1,150 @@
+301	There is a church on the hill.	*丘=おか=hill|の=(of)|上=うえ=top|に=on|教会=きょうかい=church|が=(subject)|あります=there is|。
+302	I exchanged yen for dollars.	円=えん=yen|を=(object)|ドル=dollar|に=into|*両替しました=りょうがえしました=exchanged (両替する)|。
+303	I bought a used car.	*中古=ちゅうこ=used|の=(links)|車=くるま=car|を=(object)|買いました=かいました=bought (買う)|。
+304	There is a fountain in the center of the park.	公園=こうえん=park|の=(of)|*中央=ちゅうおう=center|に=in|噴水=ふんすい=fountain|が=(subject)|あります=there is|。
+305	My younger brother is a middle-school student.	弟=おとうと=younger brother|は=(topic)|*中学=ちゅうがく=middle school|の=(of)|生徒=せいと=student|です=is|。
+306	The station is in the center of town.	駅=えき=station|は=(topic)|町=まち=town|の=(of)|*中心=ちゅうしん=center|に=in|あります=is located|。
+307	The game was canceled because of rain.	雨=あめ=rain|で=because of|試合=しあい=game|は=(topic)|*中止=ちゅうし=cancellation|に=(into)|なりました=became (なる)|。
+308	Please circle the correct answer.	正しい=ただしい=correct|答え=こたえ=answer|に=on|*丸=まる=circle|を=(object)|つけてください=please attach (つける)|。
+309	I mainly study on weekends.	週末=しゅうまつ=weekends|に=on|*主に=おもに=mainly|勉強します=べんきょうします=study (勉強する)|。
+310	My mother is a housewife.	母=はは=(my) mother|は=(topic)|*主婦=しゅふ=housewife|です=is|。
+311	He insisted on his opinion.	彼=かれ=he|は=(topic)|自分=じぶん=own|の=('s)|意見=いけん=opinion|を=(object)|*主張しました=しゅちょうしました=asserted (主張する)|。
+312	He is a vegetarian.	彼=かれ=he|は=(topic)|菜食=さいしょく=vegetarian diet|*主義=しゅぎ=principle; -ism|です=is|。
+313	Tokyo is one of the major cities.	東京=とうきょう=Tokyo|は=(topic)|*主要な=しゅような=major|都市=とし=city|の=(of)|一つ=ひとつ=one|です=is|。
+314	He put the child on his shoulders.	彼=かれ=he|は=(topic)|子ども=こども=child|を=(object)|肩=かた=shoulders|に=on|*乗せました=のせました=placed on (乗せる)|。
+315	The bus had many passengers.	バス=bus|に=on|は=(topic)|*乗客=じょうきゃく=passengers|が=(subject)|多かった=おおかった=were many (多い)|。
+316	The weather forecast said it would rain.	天気=てんき=weather|*予報=よほう=forecast|で=in|は=(topic)|雨=あめ=rain|です=is|。
+317	An unexpected thing happened.	*予期=よき=expectation|しない=not doing (する)|こと=thing|が=(subject)|起きました=おきました=happened (起きる)|。
+318	The future is hard to predict.	将来=しょうらい=future|を=(object)|*予測する=よそくする=predict|の=(nominalizer)|は=(topic)|難しい=むずかしい=difficult|。
+319	I washed my hands to prevent a cold.	風邪=かぜ=cold|の=(of)|*予防=よぼう=prevention|に=for|手=て=hands|を=(object)|洗いました=あらいました=washed (洗う)|。
+320	My sister does office work.	姉=あね=(my) older sister|は=(topic)|*事務=じむ=office work|の=(of)|仕事=しごと=job|を=(object)|しています=is doing (する)|。
+321	This story is a fact.	この=this|話=はなし=story|は=(topic)|*事実=じじつ=fact|です=is|。
+322	He quit his job for family reasons.	彼=かれ=he|は=(topic)|家庭=かてい=family|の=(of)|*事情=じじょう=circumstances|で=because of|仕事=しごと=job|を=(object)|辞めました=やめました=quit (辞める)|。
+323	The situation got worse.	*事態=じたい=situation|は=(topic)|悪く=わるく=worse (悪い)|なりました=became (なる)|。
+324	Let's help each other.	*お互い=おたがい=each other|に=(adverbial)|助け合いましょう=たすけあいましょう=let's help each other (助け合う)|。
+325	We exchanged phone numbers.	電話番号=でんわばんごう=phone number|を=(object)|*交換しました=こうかんしました=exchanged (交換する)|。
+326	The two of them are dating.	二人=ふたり=the two|は=(topic)|*交際しています=こうさいしています=are dating (交際する)|。
+327	This lake is man-made.	この=this|湖=みずうみ=lake|は=(topic)|*人工=じんこう=man-made|の=(links)|もの=thing|です=is|。
+328	This game is popular among children.	この=this|ゲーム=game|は=(topic)|子ども=こども=children|に=among|*人気=にんき=popularity|が=(subject)|あります=there is|。
+329	He is an important person.	彼=かれ=he|は=(topic)|重要な=じゅうような=important|*人物=じんぶつ=person|です=is|。
+330	People of various races live in this city.	この=this|町=まち=town|に=in|は=(topic)|いろいろな=various|*人種=じんしゅ=races|の=(of)|人=ひと=people|が=(subject)|住んでいます=すんでいます=live (住む)|。
+331	You'll understand before long.	*今に=いまに=before long|分かります=わかります=will understand (分かる)|よ=(emphasis)|。
+332	It looks like it could rain at any moment.	*今にも=いまにも=at any moment|雨=あめ=rain|が=(subject)|降りそう=ふりそう=looks like falling (降る)|です=is|。
+333	I'll forgive you this time.	*今回=こんかい=this time|は=(topic)|許します=ゆるします=forgive (許す)|。
+334	I'll be careful from now on.	*今後=こんご=from now on|気をつけます=きをつけます=will be careful (気をつける)|。
+335	Don't rely on other people.	*他人=たにん=others|に=on|頼らないで=たよらないで=don't rely (頼る)|ください=please|。
+336	I came as my father's proxy.	父=ちち=(my) father|の=('s)|*代理=だいり=proxy|で=as|来ました=きました=came (来る)|。
+337	He is the class representative.	彼=かれ=he|は=(topic)|クラス=class|の=(of)|*代表=だいひょう=representative|です=is|。
+338	I paid the fee.	*代金=だいきん=charge; price|を=(object)|払いました=はらいました=paid (払う)|。
+339	I haven't seen him since then.	あれ=that (time)|*以来=いらい=since|彼=かれ=him|に=(to)|会っていません=あっていません=haven't met (会う)|。
+340	I went camping with my friends.	*仲間=なかま=companions|と=with|キャンプ=camping|に=to|行きました=いきました=went (行く)|。
+341	I'll leave this job to you.	この=this|仕事=しごと=job|は=(topic)|あなた=you|に=to|*任せます=まかせます=entrust (任せる)|。
+342	He works for a large corporation.	彼=かれ=he|は=(topic)|大=だい=large|*企業=きぎょう=corporation|で=at|働いています=はたらいています=works (働く)|。
+343	There is a gathering tomorrow.	明日=あした=tomorrow|*会合=かいごう=gathering|が=(subject)|あります=there is|。
+344	Check, please.	お=(polite)|*会計=かいけい=bill; accounting|お願いします=おねがいします=please|。
+345	I'm growing my hair out.	髪=かみ=hair|を=(object)|*伸ばしています=のばしています=am growing (伸ばす)|。
+346	May I ask you something?	ちょっと=a little|*伺っても=うかがっても=even if I ask (hum) (伺う)|いいです=is OK|か=?|。
+347	It takes about ten minutes to the station.	駅=えき=station|まで=to|十分=じゅっぷん=ten minutes|*位=くらい=about|かかります=takes (かかる)|。
+348	Please tell me the location of the store.	店=みせ=store|の=(of)|*位置=いち=position|を=(object)|教えてください=おしえてください=please tell (教える)|。
+349	This is a residential area.	ここ=here|は=(topic)|*住宅=じゅうたく=residential|地=ち=area|です=is|。
+350	I measured my body temperature.	*体温=たいおん=body temperature|を=(object)|測りました=はかりました=measured (測る)|。
+351	We have PE class today.	今日=きょう=today|は=(topic)|*体育=たいいく=PE|の=(of)|授業=じゅぎょう=class|が=(subject)|あります=there is|。
+352	I don't have any extra money.	*余分な=よぶんな=extra|お金=おかね=money|は=(topic)|ありません=there isn't|。
+353	I don't have time to spare.	時間=じかん=time|の=(of)|*余裕=よゆう=leeway; spare|が=(subject)|ありません=there isn't|。
+354	I want to become an author.	*作家=さっか=author|に=(into)|なりたい=want to become (なる)|です=is|。
+355	He composed this song.	この=this|曲=きょく=song|は=(topic)|彼=かれ=he|が=(subject)|*作曲しました=さっきょくしました=composed (作曲する)|。
+356	I'm learning tea ceremony manners.	茶道=さどう=tea ceremony|の=(of)|*作法=さほう=manners; etiquette|を=(object)|習っています=ならっています=am learning (習う)|。
+357	The crops grew well this year.	今年=ことし=this year|は=(topic)|*作物=さくもつ=crops|が=(subject)|よく=well|育ちました=そだちました=grew (育つ)|。
+358	Using phones here is prohibited.	ここ=here|で=in|携帯=けいたい=mobile phone|の=(of)|*使用=しよう=use|は=(topic)|禁止です=きんしです=is prohibited|。
+359	Please give an example.	*例=れい=example|を=(object)|挙げてください=あげてください=please give (挙げる)|。
+360	Supply can't keep up with demand.	需要=じゅよう=demand|に=to|*供給=きょうきゅう=supply|が=(subject)|追いつきません=おいつきません=can't keep up (追いつく)|。
+361	I requested work from a friend.	友人=ゆうじん=friend|に=to|仕事=しごと=work|を=(object)|*依頼しました=いらいしました=requested (依頼する)|。
+362	This book is worth reading.	この=this|本=ほん=book|は=(topic)|読む=よむ=read|*価値=かち=value; worth|が=(subject)|あります=there is|。
+363	Vegetable prices went up.	野菜=やさい=vegetables|の=(of)|*価格=かかく=price|が=(subject)|上がりました=あがりました=went up (上がる)|。
+364	I'll take the first flight.	朝=あさ=morning|一番=いちばん=first|の=(links)|*便=びん=flight|に=on|乗ります=のります=ride (乗る)|。
+365	I received a letter from an old friend.	昔=むかし=old days|の=(of)|友達=ともだち=friend|から=from|*便り=たより=letter; news|が=(subject)|届きました=とどきました=arrived (届く)|。
+366	Please ask the person in charge.	*係=かかり=person in charge|の=(links)|人=ひと=person|に=to|聞いてください=きいてください=please ask (聞く)|。
+367	This TV has a one-year warranty.	この=this|テレビ=TV|は=(topic)|一年間=いちねんかん=one year|の=(of)|*保証=ほしょう=warranty|が=(subject)|あります=there is|。
+368	I believe you.	私=わたし=I|は=(topic)|あなた=you|を=(object)|*信じています=しんじています=believe (信じる)|。
+369	She has a deep religious faith.	彼女=かのじょ=she|は=(topic)|*信仰=しんこう=faith|が=(subject)|深い=ふかい=deep|です=is|。
+370	Turn right at the traffic light.	*信号=しんごう=traffic light|を=(object)|右=みぎ=right|に=to|曲がってください=まがってください=please turn (曲がる)|。
+371	I can't trust him.	彼=かれ=he|は=(topic)|*信用=しんよう=trust|できません=can't do|。
+372	Please correct the mistakes.	間違い=まちがい=mistakes|を=(object)|*修正して=しゅうせいして=correct (修正する)|ください=please|。
+373	I sent my bicycle for repair.	自転車=じてんしゃ=bicycle|を=(object)|*修理=しゅうり=repair|に=for|出しました=だしました=sent (出す)|。
+374	This is my personal opinion.	これ=this|は=(topic)|私=わたし=my|*個人=こじん=personal|の=(links)|意見=いけん=opinion|です=is|。
+375	The wind knocked down the tree.	風=かぜ=wind|が=(subject)|木=き=tree|を=(object)|*倒しました=たおしました=knocked down (倒す)|。
+376	He is a candidate for president.	彼=かれ=he|は=(topic)|社長=しゃちょう=company president|*候補=こうほ=candidate|です=is|。
+377	He has a lot of debt.	彼=かれ=he|は=(topic)|*借金=しゃっきん=debt|が=(subject)|たくさん=a lot|あります=there is|。
+378	He was a great scientist.	彼=かれ=he|は=(topic)|*偉大な=いだいな=great|科学者=かがくしゃ=scientist|でした=was|。
+379	Health is the most important thing.	*健康=けんこう=health|が=(subject)|一番=いちばん=most|大切=たいせつ=important|です=is|。
+380	I happened to meet a friend at the station.	駅=えき=station|で=at|*たまたま=by chance|友達=ともだち=friend|に=(to)|会いました=あいました=met (会う)|。
+381	I met him by coincidence.	*偶然=ぐうぜん=by chance|彼=かれ=him|に=(to)|会いました=あいました=met (会う)|。
+382	Let's prepare for earthquakes.	地震=じしん=earthquake|に=for|*備えましょう=そなえましょう=let's prepare (備える)|。
+383	The wound has healed.	*傷=きず=wound|が=(subject)|治りました=なおりました=healed (治る)|。
+384	Young people tend not to read books.	若者=わかもの=young people|は=(topic)|本=ほん=books|を=(object)|読まない=よまない=don't read (読む)|*傾向=けいこう=tendency|が=(subject)|あります=there is|。
+385	There is only a little money left.	お金=おかね=money|は=(topic)|*わずか=only a little|しか=only|残っていません=のこっていません=remains (残る)|。
+386	The liver has an important function.	肝臓=かんぞう=liver|は=(topic)|大切な=たいせつな=important|*働き=はたらき=function; work|を=(object)|します=does|。
+387	He excels at music.	彼=かれ=he|は=(topic)|音楽=おんがく=music|に=in|*優れています=すぐれています=excels (優れる)|。
+388	Please put it back in its original place.	*元=もと=original|の=(links)|場所=ばしょ=place|に=to|戻してください=もどしてください=please return (戻す)|。
+389	It was a beautiful scene.	美しい=うつくしい=beautiful|*光景=こうけい=scene|でした=was|。
+390	He overcame his illness.	彼=かれ=he|は=(topic)|病気=びょうき=illness|を=(object)|*克服しました=こくふくしました=overcame (克服する)|。
+391	I got my driver's license.	運転=うんてん=driving|*免許=めんきょ=license|を=(object)|取りました=とりました=got (取る)|。
+392	There's a rabbit in the garden.	庭=にわ=garden|に=in|*うさぎ=rabbit|が=(subject)|います=there is (animate)|。
+393	Which party will you vote for?	どの=which|*党=とう=party|に=for|投票します=とうひょうします=vote (投票する)|か=?|。
+394	Please enter your password.	パスワード=password|を=(object)|*入力して=にゅうりょくして=enter (入力する)|ください=please|。
+395	Admission is 500 yen.	*入場=にゅうじょう=admission|料=りょう=fee|は=(topic)|五百円=ごひゃくえん=500 yen|です=is|。
+396	It will be sunny nationwide tomorrow.	明日=あした=tomorrow|は=(topic)|*全国=ぜんこく=nationwide|で=in|晴れます=はれます=will be sunny (晴れる)|。
+397	The teacher treats students fairly.	先生=せんせい=teacher|は=(topic)|学生=がくせい=students|を=(object)|*公平=こうへい=fair|に=(adverbial)|扱います=あつかいます=treats (扱う)|。
+398	We use the kitchen together.	台所=だいどころ=kitchen|は=(topic)|*共同=きょうどう=shared|で=(adverbial)|使っています=つかっています=use (使う)|。
+399	Please explain more concretely.	もっと=more|*具体的=ぐたいてき=concrete|に=(adverbial)|説明してください=せつめいしてください=please explain (説明する)|。
+400	Let's think of a concrete plan.	*具体=ぐたい=concrete|案=あん=plan|を=(object)|考えましょう=かんがえましょう=let's think (考える)|。
+401	He is a typical Japanese businessman.	彼=かれ=he|は=(topic)|*典型=てんけい=archetype|的な=てきな=-ical|サラリーマン=office worker|です=is|。
+402	I like adventure stories.	*冒険=ぼうけん=adventure|の=(of)|話=はなし=stories|が=(subject)|好き=すき=like|です=is|。
+403	Let's stay calm and think.	*冷静=れいせい=calm|に=(adverbial)|考えましょう=かんがえましょう=let's think (考える)|。
+404	The lake froze.	湖=みずうみ=lake|が=(subject)|*凍りました=こおりました=froze (凍る)|。
+405	How do I dispose of this garbage?	この=this|ゴミ=garbage|は=(topic)|どう=how|*処理します=しょりします=dispose of (処理する)|か=?|。
+406	I'm grateful for this encounter.	この=this|*出会い=であい=encounter|に=for|感謝します=かんしゃします=am grateful (感謝する)|。
+407	I met him at university.	大学=だいがく=university|で=at|彼=かれ=him|と=with|*出会いました=であいました=met (出会う)|。
+408	A strange incident happened today.	今日=きょう=today|不思議な=ふしぎな=strange|*出来事=できごと=incident|が=(subject)|ありました=there was|。
+409	His novel was published.	彼=かれ=he|の=('s)|小説=しょうせつ=novel|が=(subject)|*出版されました=しゅっぱんされました=was published (出版する)|。
+410	Where are you from?	ご=(honorific)|*出身=しゅっしん=origin|は=(topic)|どちら=where|です=is|か=?|。
+411	The samurai drew his sword.	侍=さむらい=samurai|は=(topic)|*刀=かたな=sword|を=(object)|抜きました=ぬきました=drew (抜く)|。
+412	I divided the cake into four.	ケーキ=cake|を=(object)|四つ=よっつ=four (pieces)|に=into|*分けました=わけました=divided (分ける)|。
+413	We analyzed the data.	データ=data|を=(object)|*分析しました=ぶんせきしました=analyzed (分析する)|。
+414	I ate a slice of cake.	ケーキ=cake|を=(object)|一=ひと=one|*切れ=きれ=slice|食べました=たべました=ate (食べる)|。
+415	This knife cuts well.	この=this|ナイフ=knife|は=(topic)|よく=well|*切れます=きれます=cuts (切れる)|。
+416	My father mowed the lawn.	父=ちち=(my) father|が=(subject)|庭=にわ=garden|の=(of)|草=くさ=grass|を=(object)|*刈りました=かりました=mowed (刈る)|。
+417	There's a long line in front of the shop.	店=みせ=shop|の=(of)|前=まえ=front|に=in|長い=ながい=long|*列=れつ=line|が=(subject)|できています=has formed (できる)|。
+418	The train arrived on time.	*列車=れっしゃ=train|は=(topic)|時間=じかん=time|通り=どおり=as per|に=(adverbial)|着きました=つきました=arrived (着く)|。
+419	I trust your judgment.	あなた=you|の=('s)|*判断=はんだん=judgment|を=(object)|信じます=しんじます=trust (信じる)|。
+420	The time to say goodbye has come.	*別れ=わかれ=parting|の=(of)|時=とき=time|が=(subject)|来ました=きました=came (来る)|。
+421	This dog is clever.	この=this|犬=いぬ=dog|は=(topic)|*利口=りこう=clever|です=is|。
+422	The company made a big profit.	会社=かいしゃ=company|は=(topic)|大きな=おおきな=big|*利益=りえき=profit|を=(object)|得ました=えました=gained (得る)|。
+423	The tax system will change.	税金=ぜいきん=tax|の=(of)|*制度=せいど=system|が=(subject)|変わります=かわります=changes (変わる)|。
+424	There is a time limit.	時間=じかん=time|の=(of)|*制限=せいげん=limit|が=(subject)|あります=there is|。
+425	I bought a ticket for the movie.	映画=えいが=movie|の=(of)|*券=けん=ticket|を=(object)|買いました=かいました=bought (買う)|。
+426	Big cities are full of stimulation.	都会=とかい=city|は=(topic)|*刺激=しげき=stimulation|が=(subject)|多い=おおい=a lot|です=is|。
+427	The former is cheaper than the latter.	*前者=ぜんしゃ=the former|は=(topic)|後者=こうしゃ=the latter|より=than|安い=やすい=cheap|です=is|。
+428	The negotiations made great progress.	交渉=こうしょう=negotiation|は=(topic)|大きく=おおきく=greatly|*前進しました=ぜんしんしました=advanced (前進する)|。
+429	I broke a plate.	皿=さら=plate|を=(object)|*割ってしまいました=わってしまいました=broke (accidentally) (割る)|。
+430	I watched a play at the theater.	*劇場=げきじょう=theater|で=at|芝居=しばい=play|を=(object)|見ました=みました=watched (見る)|。
+431	Add salt to the soup.	スープ=soup|に=to|塩=しお=salt|を=(object)|*加えてください=くわえてください=please add (加える)|。
+432	A new member joined the team.	チーム=team|に=to|新しい=あたらしい=new|メンバー=member|が=(subject)|*加わりました=くわわりました=was added (加わる)|。
+433	How's your condition?	お=(polite)|体=からだ=body|の=(of)|*加減=かげん=condition|は=(topic)|いかが=how|です=is|か=?|。
+434	This product isn't inferior to others.	この=this|商品=しょうひん=product|は=(topic)|ほか=others|に=to|*劣りません=おとりません=isn't inferior (劣る)|。
+435	He saved the child.	彼=かれ=he|は=(topic)|子ども=こども=child|を=(object)|*助けました=たすけました=saved (助ける)|。
+436	I work as the professor's assistant.	教授=きょうじゅ=professor|の=('s)|*助手=じょしゅ=assistant|を=(object)|しています=am doing (する)|。
+437	Working hours are long.	*労働=ろうどう=labor|時間=じかん=hours|が=(subject)|長い=ながい=long|です=is|。
+438	This medicine works well.	この=this|薬=くすり=medicine|は=(topic)|よく=well|*効きます=ききます=is effective (効く)|。
+439	I gathered my courage and spoke.	*勇気=ゆうき=courage|を=(object)|出して=だして=bringing out (出す)|話しました=はなしました=spoke (話す)|。
+440	Please move the desk.	机=つくえ=desk|を=(object)|*動かして=うごかして=move (動かす)|ください=please|。
+441	Japanese verbs come at the end of the sentence.	日本語=にほんご=Japanese|の=('s)|*動詞=どうし=verbs|は=(topic)|文=ぶん=sentence|の=(of)|最後=さいご=end|に=at|来ます=きます=come (来る)|。
+442	My intuition is good.	私=わたし=my|は=(topic)|*勘=かん=intuition|が=(subject)|いい=good|です=is|。
+443	Let's split the bill.	*勘定=かんじょう=bill|は=(topic)|割り勘=わりかん=splitting the bill|に=(into)|しましょう=let's make (する)|。
+444	It's our victory.	私たち=わたしたち=our|の=('s)|*勝ち=かち=victory|です=is|。
+445	Do as you please.	どうぞ=go ahead|ご=(honorific)|*勝手=かって=as one pleases|に=(adverbial)|。
+446	Don't use my things without permission.	私=わたし=my|の=('s)|物=もの=things|を=(object)|*勝手に=かってに=without permission|使わないで=つかわないで=don't use (使う)|。
+447	The rain gained momentum.	雨=あめ=rain|の=('s)|*勢い=いきおい=force|が=(subject)|強く=つよく=stronger (強い)|なりました=became (なる)|。
+448	I'm tired after work.	*勤め=つとめ=work; job|の=(of)|後=あと=after|は=(topic)|疲れています=つかれています=am tired (疲れる)|。
+449	The doctor recommended exercise.	医者=いしゃ=doctor|が=(subject)|運動=うんどう=exercise|を=(object)|*勧めました=すすめました=recommended (勧める)|。
+450	I received a package.	*包み=つつみ=package|を=(object)|受け取りました=うけとりました=received (受け取る)|。
