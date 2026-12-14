@@ -181,6 +181,14 @@ dialog p { font-size: 12px; }
 .onkun { display: flex; gap: 16px; font-size: 13px; margin-top: 8px; }
 .onkun .jp { color: var(--fg); }
 .kwords li { cursor: pointer; }
+/* words column beside a kanji card: the grid row stretches it to the card's height,
+   and the absolutely placed inner box scrolls, so the list never makes the card taller */
+.stage.with-kcol { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; }
+.stage.with-kcol .back { grid-template-columns: 1fr; }
+.kcol { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 1px 2px rgba(0,0,0,.03), 0 8px 30px rgba(0,0,0,.04); }
+.kcol-in { position: absolute; inset: 0; overflow-y: auto; padding: 18px 14px; }
+.kcol h4 { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px 8px; font-weight: 500; }
+.kcol .hint { font-size: 12px; padding: 0 8px; }
 .lvtag { font-size: 9px; border: 1px solid var(--line); border-radius: 10px; padding: 0 5px; margin-left: 4px; }
 .dict-kwords { margin-top: 14px; }
 
@@ -292,6 +300,8 @@ button.wide { width: 100%; }
   .search { flex-wrap: wrap; }
   .controls { grid-template-columns: 1fr; gap: 14px; }
   .back { grid-template-columns: 1fr; }
+  .stage.with-kcol { grid-template-columns: 1fr; }
+  .kcol-in { position: static; max-height: 240px; }
   .aside { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 16px; }
   .front .big { font-size: 54px; }
   .card { padding: 32px 20px; }

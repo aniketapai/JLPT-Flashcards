@@ -68,6 +68,8 @@ const kWords = computed(() => (isK.value ? kanjiWords(card.value) : []));
 const keyWord = computed(() => kWords.value[0] || null);
 // example sentence on a kanji card: the first of its words that has one
 const kSentence = computed(() => kWords.value.find((w) => w.ex) || null);
+// the words column stays up on both sides of a card so the card doesn't change width when flipped
+const showCol = computed(() => mode.value === 'front' || mode.value === 'back');
 
 function onCardClick() { if (mode.value === 'front') flip(); }
 
@@ -146,7 +148,7 @@ async function saveMissed() {
       </div>
     </section>
 
-    <section class="stage">
+    <section class="stage" :class="{ 'with-kcol': showCol }">
       <article :key="cardKey" class="card" :class="{ flipped: mode === 'back' }" tabindex="0" aria-live="polite" @click="onCardClick">
         <div v-if="mode === 'empty'" class="front">
           <div class="hint">{{ col && !col.ids.length ? 'This collection is empty. Add words from the Dictionary or the Collections tab.' : 'No cards match. Adjust the range or filter, then press Start.' }}</div>
@@ -226,22 +228,6 @@ async function saveMissed() {
                 </div>
               </div>
             </div>
-
-            <aside class="aside">
-              <h4>Words with {{ card.k }} ({{ kWords.length + card.ex.length }})</h4>
-              <ul class="toks kwords">
-                <li v-for="w in kWords" :key="w.id" :class="['st-' + cardStatus(w.id), { tgt: w === keyWord }]" :title="STATUS_TEXT[cardStatus(w.id)] + ' · click to hear it'" @click.stop="speak(w.word)">
-                  <span class="tok-w"><KanjiText :text="w.word" :mark="card.k" /></span>
-                  <span class="tok-r">{{ w.kana }} · {{ w.romaji }} <span class="lvtag">N{{ w.lv }}</span></span>
-                  <span class="tok-m">{{ w.en }}</span>
-                </li>
-                <li v-for="w in card.ex" :key="w.w" title="Click to hear it" @click.stop="speak(w.w)">
-                  <span class="tok-w"><KanjiText :text="w.w" :mark="card.k" /></span>
-                  <span class="tok-r">{{ w.r }} · {{ w.rm }}</span>
-                  <span class="tok-m">{{ w.m }}</span>
-                </li>
-              </ul>
-            </aside>
           </div>
 
           <div v-else class="back">
@@ -273,25 +259,45 @@ async function saveMissed() {
               </div>
               <div v-else class="sentence"><div class="noex">No example sentence yet.</div></div>
             </div>
-
-            <aside class="aside">
-              <template v-if="card.ex">
-                <h4>Words</h4>
-                <ul class="toks">
-                  <template v-for="(t, i) in card.ex.tokens" :key="i">
-                    <li v-if="!isPunct(t)" :class="{ tgt: t.t, hover: hover === i }" title="Click to hear it"
-                      @mouseenter="hover = i" @mouseleave="hover = -1" @click.stop="speak(t.w)">
-                      <span class="tok-w"><KanjiText :text="t.w" /></span>
-                      <span class="tok-r">{{ t.r !== t.w ? t.r + ' · ' : '' }}{{ t.rm }}</span>
-                      <span class="tok-m">{{ t.m }}</span>
-                    </li>
-                  </template>
-                </ul>
-              </template>
-            </aside>
           </div>
         </template>
       </article>
+
+      <!-- the words live in their own column, as tall as the card and scrolling on its own,
+           so a long list never pushes the Good / Bad buttons down -->
+      <aside v-if="showCol" class="kcol">
+        <div v-if="!isK" class="kcol-in">
+          <h4>Words</h4>
+          <div v-if="mode === 'front'" class="hint muted">Flip to see the words.</div>
+          <div v-else-if="!card.ex" class="hint muted">No example sentence yet.</div>
+          <ul v-else class="toks">
+            <template v-for="(t, i) in card.ex.tokens" :key="i">
+              <li v-if="!isPunct(t)" :class="{ tgt: t.t, hover: hover === i }" title="Click to hear it"
+                @mouseenter="hover = i" @mouseleave="hover = -1" @click.stop="speak(t.w)">
+                <span class="tok-w"><KanjiText :text="t.w" /></span>
+                <span class="tok-r">{{ t.r !== t.w ? t.r + ' · ' : '' }}{{ t.rm }}</span>
+                <span class="tok-m">{{ t.m }}</span>
+              </li>
+            </template>
+          </ul>
+        </div>
+        <div v-else class="kcol-in">
+          <h4>Words with {{ card.k }} ({{ kWords.length + card.ex.length }})</h4>
+          <div v-if="mode === 'front'" class="hint muted">Flip to see the words.</div>
+          <ul v-else class="toks kwords">
+            <li v-for="w in kWords" :key="w.id" :class="['st-' + cardStatus(w.id), { tgt: w === keyWord }]" :title="STATUS_TEXT[cardStatus(w.id)] + ' · click to hear it'" @click.stop="speak(w.word)">
+              <span class="tok-w"><KanjiText :text="w.word" :mark="card.k" /></span>
+              <span class="tok-r">{{ w.kana }} · {{ w.romaji }} <span class="lvtag">N{{ w.lv }}</span></span>
+              <span class="tok-m">{{ w.en }}</span>
+            </li>
+            <li v-for="w in card.ex" :key="w.w" title="Click to hear it" @click.stop="speak(w.w)">
+              <span class="tok-w"><KanjiText :text="w.w" :mark="card.k" /></span>
+              <span class="tok-r">{{ w.r }} · {{ w.rm }}</span>
+              <span class="tok-m">{{ w.m }}</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
     </section>
 
     <section class="actions">

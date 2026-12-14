@@ -499,34 +499,43 @@ class _BackFaceState extends State<_BackFace> {
         Expanded(
           child: LayoutBuilder(builder: (context, c) {
             final wide = c.maxWidth >= 720;
+            // wide: the words get their own column that scrolls on its own, so a long list
+            // never pushes the rest of the card down (same as the site)
+            if (wide && side != null) {
+              return Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Expanded(
+                    child: SingleChildScrollView(
+                      padding: const EdgeInsets.fromLTRB(22, 4, 28, 24),
+                      child: main,
+                    ),
+                  ),
+                  Container(
+                    width: 300,
+                    decoration: BoxDecoration(border: Border(left: BorderSide(color: p.line))),
+                    child: SingleChildScrollView(
+                      padding: const EdgeInsets.fromLTRB(18, 4, 18, 24),
+                      child: side,
+                    ),
+                  ),
+                ],
+              );
+            }
             return SingleChildScrollView(
               padding: const EdgeInsets.fromLTRB(22, 4, 22, 24),
-              child: wide && side != null
-                  ? Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Expanded(child: main),
-                        const SizedBox(width: 28),
-                        Container(
-                          width: 270,
-                          padding: const EdgeInsets.only(left: 22),
-                          decoration: BoxDecoration(border: Border(left: BorderSide(color: p.line))),
-                          child: side,
-                        ),
-                      ],
-                    )
-                  : Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        main,
-                        if (side != null) ...[
-                          const SizedBox(height: 20),
-                          Divider(color: p.line),
-                          const SizedBox(height: 16),
-                          side,
-                        ],
-                      ],
-                    ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  main,
+                  if (side != null) ...[
+                    const SizedBox(height: 20),
+                    Divider(color: p.line),
+                    const SizedBox(height: 16),
+                    side,
+                  ],
+                ],
+              ),
             );
           }),
         ),
