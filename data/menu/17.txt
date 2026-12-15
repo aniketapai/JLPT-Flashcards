@@ -1,0 +1,83 @@
+# Soba & Udon
+1376|そば||buckwheat noodles
+1377|うどん||thick wheat noodles
+1378|手打ち|てうち|hand-made (noodles)
+1379|手打ちそば|てうちそば|hand-made soba
+1380|十割そば|じゅうわりそば|100% buckwheat soba
+1381|二八そば|にはちそば|80% buckwheat soba
+1382|更科そば|さらしなそば|white, delicate soba
+1383|田舎そば|いなかそば|dark, rustic soba
+1384|新そば|しんそば|new-harvest soba (autumn)
+1385|もりそば||cold soba on a tray
+1386|ざるそば||cold soba with seaweed on a basket
+1387|せいろ||cold soba on a steaming tray
+1388|せいろそば||cold soba on a steaming tray
+1389|鴨せいろ|かもせいろ|cold soba with hot duck dipping broth
+1390|天ざる|てんざる|cold soba with tempura
+1391|天せいろ|てんせいろ|cold soba with tempura
+1392|かけそば||soba in hot broth
+1393|天ぷらそば|てんぷらそば|soba with tempura
+1394|かき揚げそば|かきあげそば|soba with a mixed fritter
+1395|きつねそば||soba with sweet fried tofu
+1396|たぬきそば||soba with crunchy batter bits|In Osaka たぬき means soba with fried tofu.
+1397|月見そば|つきみそば|soba with a raw egg|月見: moon-viewing.
+1398|月見うどん|つきみうどん|udon with a raw egg
+1399|山かけそば|やまかけそば|soba with grated yam
+1400|とろろそば||soba with grated yam
+1401|山菜そば|さんさいそば|soba with mountain vegetables
+1402|なめこそば||soba with nameko mushrooms
+1403|おろしそば||cold soba with grated radish
+1404|鴨南蛮|かもなんばん|soba with duck and leek|南蛮 here means leek.
+1405|鰊そば|にしんそば|soba with sweet dried herring (Kyoto)
+1406|カレー南蛮|カレーなんばん|curry soba with leek
+1407|わんこそば||endless small bowls of soba from Iwate
+1408|割子そば|わりごそば|stacked soba from Izumo
+1409|戸隠そば|とがくしそば|soba from Togakushi, Nagano
+1410|信州そば|しんしゅうそば|soba from Nagano
+1411|へぎそば||soba with seaweed from Niigata
+1412|そば湯|そばゆ|hot water the soba was boiled in, to drink
+1413|そばがき||buckwheat dough dumpling
+1414|冷やし|ひやし|chilled
+1415|温|おん|hot (noodles)|Menus put 温 and 冷 next to noodles; pick one.
+1416|冷|れい|cold (noodles)
+1417|かけうどん||udon in hot broth
+1418|ざるうどん||cold udon on a basket
+1419|ぶっかけうどん||udon with a little strong sauce
+1420|釜揚げうどん|かまあげうどん|udon from the pot, with dipping sauce
+1421|釜玉うどん|かまたまうどん|hot udon mixed with raw egg
+1422|きつねうどん||udon with sweet fried tofu
+1423|天ぷらうどん|てんぷらうどん|udon with tempura
+1424|肉うどん|にくうどん|udon with beef
+1425|カレーうどん||curry udon
+1426|力うどん|ちからうどん|udon with rice cake
+1427|鍋焼きうどん|なべやきうどん|udon cooked in its own pot
+1428|味噌煮込みうどん|みそにこみうどん|udon stewed in red miso (Nagoya)
+1429|生醤油うどん|きじょうゆうどん|udon with plain soy sauce|生醤油 read なまじょうゆ is unpasteurised soy.
+1430|ごぼ天うどん|ごぼてんうどん|udon with burdock tempura (Fukuoka)
+1431|丸天うどん|まるてんうどん|udon with a round fish cake (Fukuoka)
+1432|讃岐うどん|さぬきうどん|firm udon from Kagawa
+1433|稲庭うどん|いなにわうどん|thin smooth udon from Akita
+1434|伊勢うどん|いせうどん|very soft udon with dark sauce
+1435|水沢うどん|みずさわうどん|clear, firm udon from Gunma
+1436|五島うどん|ごとううどん|thin udon from the Goto islands
+1437|きしめん||flat noodles from Nagoya
+1438|ほうとう||flat noodles stewed with pumpkin (Yamanashi)
+1439|ひっつみ||hand-torn dough soup from Iwate
+1440|すいとん||dumpling soup
+1441|そうめん||very thin wheat noodles|Also 素麺.
+1442|素麺|そうめん|very thin wheat noodles
+1443|流しそうめん|ながしそうめん|noodles caught from flowing water
+1444|冷麦|ひやむぎ|thin cold wheat noodles
+1445|にゅうめん||thin noodles in hot broth
+1446|沖縄そば|おきなわそば|wheat noodles in pork broth from Okinawa
+1447|ソーキそば||Okinawa noodles with spare ribs
+1448|つゆ||dipping sauce or broth for noodles
+1449|めんつゆ||noodle sauce
+1450|薬味|やくみ|condiments: leek, wasabi, ginger
+1451|天かす|てんかす|crunchy batter bits
+1452|揚げ玉|あげだま|crunchy batter bits
+1453|刻みねぎ|きざみねぎ|chopped leek
+1454|刻み海苔|きざみのり|shredded seaweed
+1455|関東風|かんとうふう|Tokyo style
+1456|関西風|かんさいふう|Osaka and Kyoto style
+1457|立ち食いそば|たちぐいそば|stand-up soba

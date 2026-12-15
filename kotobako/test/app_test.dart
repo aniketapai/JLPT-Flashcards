@@ -36,6 +36,8 @@ void main() {
       SharedPreferences.setMockInitialValues({});
       store = await AppStore.load();
     });
+    // a delayed save must not land in the next test's storage
+    tearDown(() => store.save());
 
     test('loads the deck and builds the dictionary', () {
       expect(store.n, greaterThan(1800));
@@ -57,6 +59,23 @@ void main() {
       expect(store.stats[first], isNull);
     });
 
+    test('menu deck: its own cards, sections, notes and parts', () {
+      store.setLevel(0);
+      expect(store.n, greaterThan(2500));
+      expect(store.deckLabel, 'Menu #1–20');
+      expect(store.sections.first.from, 1);
+      expect(store.sections.last.to, store.n);
+      final sunagimo = store.dict.search('砂肝', lv: 0).first;
+      expect(sunagimo.r, 'すなぎも');
+      final c = store.byId[sunagimo.card]!;
+      expect(c.ex!.tokens.any((t) => t.target && t.w == '砂肝'), isTrue);
+      final shoyu = store.cards.firstWhere((c) => c.word == '豚骨醤油');
+      expect([for (final t in shoyu.parts) t.w], ['豚骨', '醤油']);
+      // the old ます sign has no kanji in it but still has a reading to learn
+      expect(store.canStudy(store.cards.firstWhere((c) => c.word == '〼').id, 'reading'), isTrue);
+      expect(store.dict.entries.any((e) => e.w == '680円'), isFalse);
+    });
+
     test('collections: create, add, practise, delete', () {
       final c = store.createCollection('  Hard verbs ', ids: [5, 9]);
       expect(c.name, 'Hard verbs');
@@ -73,25 +92,79 @@ void main() {
       expect(store.settings.deck, isNull);
     });
 
-    test('levels and kanji: each level and mode has its own cards and range', () {
+    test('levels: each has its own cards and range', () {
       expect(store.levelSize(5), 687);
       expect(store.levelSize(4), 639);
       expect(store.levelSize(3), 1893);
       store.setRange(5, 30);
       store.setLevel(5);
-      expect(store.settings.lv, 5);
       expect([store.settings.from, store.settings.to], [1, 20]);
-      expect(store.current!.lv, 5);
       expect(AppStore.cardLabel(store.current!), 'N5 #1');
-      store.setMode('kanji');
-      final k = store.current!;
-      expect(k.isKanji, isTrue);
-      expect(AppStore.cardLabel(k), 'N5 kanji #1');
-      expect(store.kanjiWords(k), isNotEmpty);
-      expect(store.deckLabel, 'N5 kanji #1–20');
-      store.setLevel(3, 'words');
-      expect([store.settings.from, store.settings.to], [5, 30]); // N3 words range came back
+      store.setLevel(3);
+      expect([store.settings.from, store.settings.to], [5, 30]); // N3 range came back
       expect(store.current!.id, 5); // N3 ids are unchanged, so old progress still applies
+    });
+
+    test('reading mode: kanji words only, always from Japanese, its own progress', () {
+      store.setLevel(5);
+      store.setRange(155, 170); // has both kanji and kana-only words
+      store.setDir('en');
+      store.startSession();
+      store.grade(true);
+      final meaning = store.session!;
+      final graded = store.stats.keys.single;
+
+      store.setMode('reading');
+      expect(store.session!.total, lessThan(16));
+      expect(store.session!.queue.every((id) => hasKanji(store.byId[id]!.word)), isTrue);
+      expect(store.session!.dirs.values.toSet(), {'jp'});
+      final first = store.current!.id;
+      store.grade(true);
+      expect(store.readStats.keys.single, first);
+      expect(store.stats.keys.single, graded); // meaning progress untouched
+      store.undo();
+      expect(store.readStats, isEmpty);
+
+      store.setMode('meaning'); // the session left behind comes back
+      expect(store.session, same(meaning));
+      expect(store.settings.dir, 'en');
+
+      store.setMode('reading');
+      store.studySingle(50161); // ゆっくりと has no kanji
+      expect(store.settings.study, 'meaning');
+    });
+
+    test('kanji in old collections become the word they were studied through', () async {
+      SharedPreferences.setMockInitialValues({
+        PrefsDb.key: '{"settings":{"mode":"kanji","ranges":{"k5":[1,9]}},'
+            '"collections":[{"id":"a","name":"K","ids":[150029,50284,150006]}]}',
+      });
+      final s = await AppStore.load();
+      expect(s.collections.single.ids, [50284, 50376]);
+      expect(s.settings.ranges, isEmpty);
+      expect(s.dict.search('南', cardsOnly: true).any((e) => e.kanji), isFalse);
+    });
+
+    test('collections belong to a mode: adding follows it, practising switches to it', () {
+      store.setLevel(5);
+      store.setMode('reading');
+      final id = store.current!.id;
+      final r = store.quickAdd(id).collection;
+      expect([r.name, r.kind], ['Reading words', 'reading']);
+      store.setMode('meaning');
+      final m = store.quickAdd(store.current!.id).collection;
+      expect([m.name, m.kind], ['Meaning words', 'meaning']);
+      expect(r.ids, [id]);
+      store.practiceCollection(r);
+      expect(store.reading, isTrue);
+      expect(store.session!.queue, [id]);
+      store.setMode('meaning'); // leaves the reading collection
+      expect(store.settings.deck, isNull);
+      store.setDeck(r.id);
+      expect(store.reading, isTrue);
+      expect(store.session!.queue, [id]);
+      expect(store.quickAdd(id).added, isFalse);
+      expect(r.ids, isEmpty);
     });
 
     test('good moves on without flipping', () {
@@ -193,19 +266,14 @@ void main() {
     expect(find.text('EXAMPLE'), findsOneWidget);
     expect(find.text('WORDS · tap to hear'), findsOneWidget);
 
-    // bookmark -> new collection from the card
+    // the bookmark adds to the collection for the current mode, made on first use
     await tester.tap(find.byIcon(Icons.bookmark_add_outlined).first);
     await tester.pumpAndSettle();
-    await tester.tap(find.text('New collection'));
-    await tester.pumpAndSettle();
-    await tester.enterText(find.byType(TextField).last, 'Food words');
-    await tester.pump();
-    await tester.tap(find.text('Save'));
-    await tester.pump();
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Done'));
-    await tester.pumpAndSettle();
     expect(store.collections.single.ids, [store.current!.id]);
+    expect(store.collections.single.name, 'Meaning words');
+    store.renameCollection(store.collections.single, 'Food words');
+    ScaffoldMessenger.of(tester.element(find.byType(NavigationBar))).clearSnackBars();
+    await tester.pumpAndSettle();
 
     // collections tab -> detail -> practise
     await tester.tap(find.text('Collections').last);
@@ -226,20 +294,24 @@ void main() {
     expect(find.textContaining('Start · 1 card'), findsOneWidget);
   });
 
-  testWidgets('phone: kanji card front and back, kanji dictionary entry', (tester) async {
+  testWidgets('phone: reading card, kanji dictionary entry', (tester) async {
     tester.view.physicalSize = const Size(390 * 3, 844 * 3);
     tester.view.devicePixelRatio = 3;
     addTearDown(tester.view.reset);
     SharedPreferences.setMockInitialValues({});
     final store = (await tester.runAsync(() => AppStore.load()))!;
-    store.setLevel(5, 'kanji');
+    store.setLevel(5);
     await tester.pumpWidget(const KotobakoApp());
     await tester.pumpAndSettle();
-    expect(find.textContaining('N5 kanji #1'), findsWidgets);
+    expect(find.text('JP → EN'), findsWidgets);
+    await tester.tap(find.text('Meaning'));
+    await tester.pumpAndSettle();
+    expect(store.reading, isTrue);
+    expect(find.textContaining('How do you read it?'), findsOneWidget);
+    expect(find.text('JP → EN'), findsNothing);
     await tester.tap(find.text('Flip'));
     await tester.pumpAndSettle();
-    expect(find.textContaining('WORDS WITH 一'), findsOneWidget);
-    expect(find.text('Kanji colours'), findsOneWidget);
+    expect(find.text(store.current!.kana), findsOneWidget);
 
     await tester.tap(find.text('Dictionary').last);
     await tester.pumpAndSettle();
@@ -248,6 +320,7 @@ void main() {
     await tester.tap(find.text('N5 kanji #1').first);
     await tester.pumpAndSettle();
     expect(find.textContaining('kun:'), findsOneWidget);
+    expect(find.text('Collection'), findsNothing); // looked up only, not studied
     expect(find.byTooltip('Listen'), findsOneWidget);
   });
 }

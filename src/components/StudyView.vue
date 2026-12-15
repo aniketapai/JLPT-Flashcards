@@ -1,10 +1,10 @@
 <script setup>
 import { computed, ref, watch } from 'vue';
 import {
-  byId, settings, state, history, collections,
+  MENU, lvName, sectionsOf, byId, settings, state, history, collections,
   levelN, setRange, setDir, setDeck, startSession, grade, undo, flip, toggle, practiceMissed, speakCurrent,
-  cardLabel, collectionById, inAnyCollection, openPicker, askName, createCollection, flash, showView,
-  isKanjiCard, kanjiWords, cardStatus, STATUS_TEXT,
+  cardLabel, collectionById, quickCollection, quickAdd, askName, createCollection, flash, showView,
+  canStudy, levelIds, cardStatus, STATUS_TEXT,
 } from '../store.js';
 import { isPunct, sentenceRomaji, speak } from '../lib/text.js';
 import JaSentence from './JaSentence.vue';
@@ -38,6 +38,20 @@ function onWheel(e) {
   wheelT = setTimeout(() => startSession(), 600);
 }
 
+// ---------- what is asked: the meaning, or how the kanji is read ----------
+const reading = computed(() => settings.study === 'reading');
+const inRange = computed(() => levelIds(settings.lv, settings.from, settings.to).filter((id) => canStudy(id)).length);
+
+// ---------- sections (Menu deck): picking one sets the range to it ----------
+const sections = computed(() => sectionsOf(settings.lv));
+const section = computed(() => sections.value.findIndex((x) => x.from === settings.from && x.to === settings.to));
+function pickSection(e) {
+  const x = sections.value[e.target.value];
+  if (!x) return;
+  setRange(x.from, x.to);
+  startSession();
+}
+
 // ---------- deck: level range or a collection ----------
 const col = computed(() => (settings.deck ? collectionById(settings.deck) : null));
 function openCollection() {
@@ -56,18 +70,12 @@ const card = computed(() => (left.value ? byId.get(s.value.queue[0]) : null));
 const dir = computed(() => (card.value ? s.value.dirs[card.value.id] || settings.dir : settings.dir));
 const mode = computed(() => (!s.value || !s.value.total ? 'empty' : !left.value ? 'done' : state.flipped ? 'back' : 'front'));
 // a new key remounts the card, which replays its fade-in
-const cardKey = computed(() => `${mode.value}:${card.value?.id ?? ''}:${dir.value}:${s.value?.seen ?? 0}`);
-const saved = computed(() => !!card.value && inAnyCollection(card.value.id));
+const cardKey = computed(() => `${settings.study}:${mode.value}:${card.value?.id ?? ''}:${dir.value}:${s.value?.seen ?? 0}`);
+const saved = computed(() => !!card.value && !!quickCollection()?.ids.includes(card.value.id));
 
 const hover = ref(-1);
 watch(cardKey, () => (hover.value = -1));
 
-// kanji cards are studied through words: the key word (easiest one) on the front, all of them on the back
-const isK = computed(() => isKanjiCard(card.value));
-const kWords = computed(() => (isK.value ? kanjiWords(card.value) : []));
-const keyWord = computed(() => kWords.value[0] || null);
-// example sentence on a kanji card: the first of its words that has one
-const kSentence = computed(() => kWords.value.find((w) => w.ex) || null);
 // the words column stays up on both sides of a card so the card doesn't change width when flipped
 const showCol = computed(() => mode.value === 'front' || mode.value === 'back');
 
@@ -84,7 +92,8 @@ async function saveMissed() {
 <template>
   <main class="view">
     <section class="controls">
-      <div class="seg" title="Direction (D)">
+      <div v-if="reading" class="seg" title="Reading is always asked from the Japanese"><button class="on" disabled>Kanji → reading</button></div>
+      <div v-else class="seg" title="Direction (D)">
         <button v-for="[d, label] in DIRS" :key="d" :class="{ on: settings.dir === d }" @click="setDir(d)">{{ label }}</button>
       </div>
 
@@ -96,19 +105,23 @@ async function saveMissed() {
         </div>
         <div class="deck-links">
           <button class="link" @click="openCollection">Edit collection</button>
-          <button class="link" @click="setDeck(null)">Back to N{{ settings.lv }} {{ settings.mode === 'kanji' ? 'kanji' : 'words' }}</button>
+          <button class="link" @click="setDeck(null)">Back to {{ lvName(settings.lv) }} words</button>
         </div>
       </div>
       <div v-else class="range">
         <div class="range-head">
-          <span>N{{ settings.lv }} {{ settings.mode === 'kanji' ? 'kanji' : 'cards' }}</span>
+          <span>{{ lvName(settings.lv) }} cards</span>
           <input type="number" min="1" :max="N" :value="settings.from"
             @change="onRange($event, 'from')" @keydown.enter="onNumEnter" />
           <span class="muted">to</span>
           <input type="number" min="1" :max="N" :value="settings.to"
             @change="onRange($event, 'to')" @keydown.enter="onNumEnter" />
-          <span class="muted">· {{ settings.to - settings.from + 1 }} of {{ N }}</span>
+          <span class="muted">· {{ reading ? `${inRange} with kanji` : `${settings.to - settings.from + 1} of ${N}` }}</span>
         </div>
+        <select v-if="sections.length" class="sections" title="Section of the menu deck" :value="section" @change="pickSection">
+          <option :value="-1" disabled>Pick a section…</option>
+          <option v-for="(x, i) in sections" :key="x.from" :value="i">{{ x.name }} (#{{ x.from }}–{{ x.to }})</option>
+        </select>
         <div class="dual" @wheel.prevent="onWheel">
           <div class="dual-track"><div class="dual-fill" :style="fillStyle"></div></div>
           <input type="range" min="1" :max="N" step="1" aria-label="From card" :value="settings.from" :style="{ zIndex: fromZ }"
@@ -120,9 +133,9 @@ async function saveMissed() {
 
       <div class="opts">
         <select title="What to study" :value="settings.deck || ''" @change="setDeck($event.target.value || null)">
-          <option value="">N{{ settings.lv }} {{ settings.mode === 'kanji' ? 'kanji' : 'words' }} range</option>
+          <option value="">{{ lvName(settings.lv) }} words range</option>
           <optgroup v-if="collections.length" label="Collections">
-            <option v-for="c in collections" :key="c.id" :value="c.id">★ {{ c.name }} ({{ c.ids.length }})</option>
+            <option v-for="c in collections" :key="c.id" :value="c.id">★ {{ c.name }} · {{ c.kind }} ({{ c.ids.length }})</option>
           </optgroup>
         </select>
         <label class="chk">
@@ -151,7 +164,7 @@ async function saveMissed() {
     <section class="stage" :class="{ 'with-kcol': showCol }">
       <article :key="cardKey" class="card" :class="{ flipped: mode === 'back' }" tabindex="0" aria-live="polite" @click="onCardClick">
         <div v-if="mode === 'empty'" class="front">
-          <div class="hint">{{ col && !col.ids.length ? 'This collection is empty. Add words from the Dictionary or the Collections tab.' : 'No cards match. Adjust the range or filter, then press Start.' }}</div>
+          <div class="hint">{{ col && !col.ids.length ? 'This collection is empty. Add words from the Dictionary or the Collections tab.' : reading ? 'No words with kanji match. Adjust the range or filter, then press Start.' : 'No cards match. Adjust the range or filter, then press Start.' }}</div>
         </div>
 
         <div v-else-if="mode === 'done'" class="done">
@@ -173,25 +186,15 @@ async function saveMissed() {
           <div class="meta">
             <span>{{ cardLabel(card) }} <span v-if="cardStatus(card.id) !== 'new'" class="st-mark" :class="'st-' + cardStatus(card.id)" :title="STATUS_TEXT[cardStatus(card.id)]">{{ cardStatus(card.id) === 'good' ? '✓' : '✗' }}</span></span>
             <span class="meta-r">
-              {{ dir === 'jp' ? 'JP → EN' : 'EN → JP' }}
-              <button class="bm" :class="{ on: saved }" :title="saved ? 'In a collection (B)' : 'Add to collection (B)'"
-                @click.stop="openPicker(card)">{{ saved ? '★' : '☆' }}</button>
+              {{ reading ? 'Reading' : dir === 'jp' ? 'JP → EN' : 'EN → JP' }}
+              <button class="bm" :class="{ on: saved }" :title="saved ? `In “${quickCollection().name}”: click to remove (B)` : `Add to ${settings.study} collection (B)`"
+                @click.stop="quickAdd(card)">{{ saved ? '★' : '☆' }}</button>
             </span>
           </div>
 
-          <div v-if="mode === 'front' && isK && dir === 'jp'" class="front">
-            <div class="big jp"><KanjiText :text="card.k" /></div>
-            <div v-if="keyWord" class="key-word jp"><KanjiText :text="keyWord.word" :mark="card.k" /></div>
-            <div class="hint">Read the word · meaning? · Space to flip</div>
-          </div>
-          <div v-else-if="mode === 'front' && isK" class="front">
-            <div class="big en">{{ card.en }}</div>
-            <span v-if="keyWord" class="pos">as in “{{ keyWord.en }}”</span>
-            <div class="hint">Which kanji? · Space to flip</div>
-          </div>
-          <div v-else-if="mode === 'front' && dir === 'jp'" class="front">
+          <div v-if="mode === 'front' && dir === 'jp'" class="front">
             <div class="big jp"><KanjiText :text="card.word" /></div>
-            <div class="hint">Meaning? · Space to flip</div>
+            <div class="hint">{{ reading ? 'How do you read it?' : 'Meaning?' }} · Space to flip</div>
           </div>
           <div v-else-if="mode === 'front'" class="front">
             <div class="big en">{{ card.en }}</div>
@@ -199,49 +202,23 @@ async function saveMissed() {
             <div class="hint">Japanese? · Space to flip</div>
           </div>
 
-          <div v-else-if="isK" class="back">
-            <div>
-              <div class="word-head">
-                <span class="w jp kbig"><KanjiText :text="card.k" /></span>
-                <span v-if="keyWord" class="r">
-                  <span class="kana jp"><KanjiText :text="keyWord.word" :mark="card.k" /> · {{ keyWord.kana }}</span>
-                  <span class="romaji">{{ keyWord.romaji }} — {{ keyWord.en }}</span>
-                </span>
-              </div>
-              <div class="meaning">{{ card.en }}</div>
-              <KanjiLegend />
-              <div class="onkun muted">
-                <span v-if="card.on">on: <span class="jp">{{ card.on }}</span></span>
-                <span v-if="card.kun">kun: <span class="jp">{{ card.kun }}</span></span>
-              </div>
-
-              <div v-if="kSentence" class="sentence">
-                <div class="label">Example · {{ kSentence.word }}</div>
-                <div class="ja" :class="{ nofuri: !settings.furi }"><JaSentence :ex="kSentence.ex" :klv="settings.sentKanji" /></div>
-                <div v-if="settings.rom" class="rom">{{ sentenceRomaji(kSentence.ex) }}</div>
-                <div class="tr">{{ kSentence.ex.en }}</div>
-                <div class="toggles">
-                  <button :class="{ on: settings.furi }" @click.stop="toggle('furi')">Furigana <kbd>F</kbd></button>
-                  <button :class="{ on: settings.rom }" @click.stop="toggle('rom')">Romaji <kbd>R</kbd></button>
-                  <button :class="{ on: settings.sentKanji }" @click.stop="toggle('sentKanji')">Kanji colours <kbd>U</kbd></button>
-                  <button @click.stop="speakCurrent(true)">🔊 Sentence <kbd>⇧P</kbd></button>
-                </div>
-              </div>
-            </div>
-          </div>
-
           <div v-else class="back">
             <div>
-              <div class="word-head">
+              <div class="word-head" :class="{ 'ask-reading': reading }">
                 <span class="w jp"><KanjiText :text="card.word" /></span>
                 <span class="r"><span class="kana jp">{{ card.kana }}</span><span class="romaji">{{ card.romaji }}</span></span>
               </div>
               <div class="meaning">{{ card.en }}</div>
               <span class="pos">{{ card.pos }}</span>
+              <p v-if="card.note" class="note">{{ card.note }}</p>
+              <div v-if="card.parts" class="parts" title="What the word is made of">
+                <template v-for="(t, i) in card.parts" :key="i"><span v-if="i" class="muted">+</span>
+                  <button class="part" title="Click to hear it" @click.stop="speak(t.w)"><span class="jp"><KanjiText :text="t.w" /></span><span class="muted">{{ t.r !== t.w ? t.r + ' · ' : '' }}{{ t.m }}</span></button></template>
+              </div>
               <KanjiLegend />
 
               <div v-if="card.ex" class="sentence">
-                <div class="label">Example</div>
+                <div class="label">{{ card.lv === MENU ? 'On a menu' : 'Example' }}</div>
                 <div class="ja" :class="{ nofuri: !settings.furi }"><JaSentence :ex="card.ex" :hover="hover" :klv="settings.sentKanji" @hover="hover = $event" /></div>
                 <div v-if="settings.rom" class="rom">{{ sentenceRomaji(card.ex) }}</div>
                 <div class="tr">{{ card.ex.en }}</div>
@@ -257,7 +234,7 @@ async function saveMissed() {
                 <div class="ja">{{ card.src.ja }}</div>
                 <div class="tr">{{ card.src.en }}</div>
               </div>
-              <div v-else class="sentence"><div class="noex">No example sentence yet.</div></div>
+              <div v-else-if="card.lv !== MENU" class="sentence"><div class="noex">No example sentence yet.</div></div>
             </div>
           </div>
         </template>
@@ -266,10 +243,10 @@ async function saveMissed() {
       <!-- the words live in their own column, as tall as the card and scrolling on its own,
            so a long list never pushes the Good / Bad buttons down -->
       <aside v-if="showCol" class="kcol">
-        <div v-if="!isK" class="kcol-in">
+        <div class="kcol-in">
           <h4>Words</h4>
           <div v-if="mode === 'front'" class="hint muted">Flip to see the words.</div>
-          <div v-else-if="!card.ex" class="hint muted">No example sentence yet.</div>
+          <div v-else-if="!card.ex" class="hint muted">{{ card.lv === MENU ? 'No sample menu line for this one.' : 'No example sentence yet.' }}</div>
           <ul v-else class="toks">
             <template v-for="(t, i) in card.ex.tokens" :key="i">
               <li v-if="!isPunct(t)" :class="{ tgt: t.t, hover: hover === i }" title="Click to hear it"
@@ -279,22 +256,6 @@ async function saveMissed() {
                 <span class="tok-m">{{ t.m }}</span>
               </li>
             </template>
-          </ul>
-        </div>
-        <div v-else class="kcol-in">
-          <h4>Words with {{ card.k }} ({{ kWords.length + card.ex.length }})</h4>
-          <div v-if="mode === 'front'" class="hint muted">Flip to see the words.</div>
-          <ul v-else class="toks kwords">
-            <li v-for="w in kWords" :key="w.id" :class="['st-' + cardStatus(w.id), { tgt: w === keyWord }]" :title="STATUS_TEXT[cardStatus(w.id)] + ' · click to hear it'" @click.stop="speak(w.word)">
-              <span class="tok-w"><KanjiText :text="w.word" :mark="card.k" /></span>
-              <span class="tok-r">{{ w.kana }} · {{ w.romaji }} <span class="lvtag">N{{ w.lv }}</span></span>
-              <span class="tok-m">{{ w.en }}</span>
-            </li>
-            <li v-for="w in card.ex" :key="w.w" title="Click to hear it" @click.stop="speak(w.w)">
-              <span class="tok-w"><KanjiText :text="w.w" :mark="card.k" /></span>
-              <span class="tok-r">{{ w.r }} · {{ w.rm }}</span>
-              <span class="tok-m">{{ w.m }}</span>
-            </li>
           </ul>
         </div>
       </aside>

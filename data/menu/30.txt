@@ -1,0 +1,107 @@
+# Sweets & Fruit
+2360|和菓子|わがし|Japanese sweets
+2361|洋菓子|ようがし|Western sweets
+2362|お菓子|おかし|sweets, snacks
+2363|生菓子|なまがし|fresh moist sweets
+2364|上生菓子|じょうなまがし|seasonal sculpted sweets served with matcha
+2365|干菓子|ひがし|dry pressed sweets
+2366|団子|だんご|rice dumplings on a stick
+2367|みたらし団子|みたらしだんご|dumplings in sweet soy glaze
+2368|三色団子|さんしょくだんご|three-colour dumplings
+2369|草団子|くさだんご|mugwort dumplings
+2370|餅|もち|rice cake
+2371|草餅|くさもち|mugwort rice cake
+2372|桜餅|さくらもち|pink rice cake in a salted cherry leaf
+2373|柏餅|かしわもち|rice cake in an oak leaf
+2374|わらび餅|わらびもち|jelly-like cakes in soybean flour
+2375|葛餅|くずもち|kudzu starch cakes
+2376|葛切り|くずきり|kudzu noodles in syrup
+2377|磯辺焼き|いそべやき|grilled rice cake with soy and seaweed
+2378|安倍川餅|あべかわもち|rice cake in soybean flour
+2379|きな粉|きなこ|roasted soybean flour
+2380|きな粉餅|きなこもち|rice cake in soybean flour
+2381|大福|だいふく|soft rice cake with bean filling
+2382|苺大福|いちごだいふく|daifuku with a strawberry
+2383|豆大福|まめだいふく|daifuku with black beans
+2384|最中|もなか|crisp wafer with bean filling|Read さいちゅう it means "in the middle of".
+2385|羊羹|ようかん|firm bean jelly
+2386|水羊羹|みずようかん|soft chilled bean jelly
+2387|栗羊羹|くりようかん|bean jelly with chestnut
+2388|饅頭|まんじゅう|steamed bun with bean filling
+2389|温泉饅頭|おんせんまんじゅう|brown hot-spring bun
+2390|どら焼き|どらやき|pancake sandwich with bean filling
+2391|たい焼き|たいやき|fish-shaped cake with filling
+2392|今川焼き|いまがわやき|round griddle cake with filling|Osaka: 回転焼き. Many regions have their own name.
+2393|回転焼き|かいてんやき|round griddle cake with filling (west Japan)
+2394|大判焼き|おおばんやき|round griddle cake with filling
+2395|人形焼き|にんぎょうやき|small shaped cakes from Tokyo
+2396|おはぎ||sticky rice covered in bean paste
+2397|ぼた餅|ぼたもち|sticky rice covered in bean paste (spring)
+2398|餡子|あんこ|sweet red bean paste|Usually あんこ.
+2399|粒あん|つぶあん|chunky bean paste
+2400|こしあん||smooth bean paste
+2401|白あん|しろあん|white bean paste
+2402|ずんだ||sweet green soybean paste from Sendai
+2403|ずんだ餅|ずんだもち|rice cake with green soybean paste
+2404|うぐいす餡|うぐいすあん|sweet green pea paste
+2405|汁粉|しるこ|sweet red bean soup
+2406|お汁粉|おしるこ|sweet red bean soup
+2407|ぜんざい||sweet red bean soup or thick beans with rice cake
+2408|白玉|しらたま|small chewy rice balls
+2409|白玉ぜんざい|しらたまぜんざい|red beans with rice balls
+2410|あんみつ||agar jelly, beans, fruit and syrup
+2411|クリームあんみつ||anmitsu with ice cream
+2412|みつ豆|みつまめ|agar jelly, peas and syrup
+2413|豆かん|まめかん|agar jelly with peas
+2414|寒天|かんてん|agar jelly
+2415|黒蜜|くろみつ|brown sugar syrup
+2416|かき氷|かきごおり|shaved ice
+2417|宇治金時|うじきんとき|shaved ice with matcha and red beans
+2418|氷いちご|こおりいちご|strawberry shaved ice
+2419|練乳|れんにゅう|condensed milk
+2420|煎餅|せんべい|rice crackers
+2421|おかき||small rice crackers
+2422|あられ||tiny rice crackers
+2423|おこし||sweet puffed rice bar
+2424|かりんとう||fried brown sugar snack
+2425|金平糖|こんぺいとう|coloured sugar candy
+2426|飴|あめ|sweets, candy
+2427|りんご飴|りんごあめ|toffee apple
+2428|わたあめ||candyfloss
+2429|大学芋|だいがくいも|candied sweet potato
+2430|スイートポテト||baked sweet potato cake
+2431|焼き芋|やきいも|roast sweet potato
+2432|干し芋|ほしいも|dried sweet potato
+2433|栗|くり|chestnut
+2434|栗きんとん|くりきんとん|sweet mashed chestnut
+2435|甘栗|あまぐり|roasted sweet chestnuts
+2436|八つ橋|やつはし|cinnamon rice sweet from Kyoto
+2437|生八つ橋|なまやつはし|soft unbaked yatsuhashi
+2438|ういろう||steamed rice flour cake from Nagoya
+2439|外郎|ういろう|steamed rice flour cake from Nagoya
+2440|ちんすこう||Okinawan shortbread
+2441|サーターアンダギー||Okinawan doughnuts
+2442|五平餅|ごへいもち|grilled rice on a stick with walnut miso
+2443|果物|くだもの|fruit
+2444|フルーツ||fruit
+2445|いちご||strawberry
+2446|りんご||apple
+2447|蜜柑|みかん|mandarin
+2448|柿|かき|persimmon
+2449|梨|なし|Japanese pear
+2450|洋梨|ようなし|Western pear
+2451|西瓜|すいか|watermelon|"West melon"; pumpkin is 南瓜 "south melon".
+2452|メロン||melon
+2453|夕張メロン|ゆうばりメロン|orange melon from Hokkaido
+2454|巨峰|きょほう|large black grapes
+2455|シャインマスカット||large green seedless grapes
+2456|さくらんぼ||cherries
+2457|枇杷|びわ|loquat
+2459|金柑|きんかん|kumquat
+2460|バナナ||banana
+2461|パイナップル||pineapple
+2462|マンゴー||mango
+2463|キウイ||kiwi fruit
+2464|栗拾い|くりひろい|chestnut picking
+2465|季節の果物|きせつのくだもの|seasonal fruit
+2466|抹茶セット|まっちゃセット|matcha with a sweet

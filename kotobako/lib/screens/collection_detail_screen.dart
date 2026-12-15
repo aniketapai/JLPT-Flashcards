@@ -70,7 +70,8 @@ class CollectionDetailScreen extends StatelessWidget {
       builder: (context, _) {
         final c = collection;
         final cards = [for (final id in c.ids) store.byId[id]].whereType<VocabCard>().toList();
-        final t = store.tally(c.ids);
+        final t = store.tally(c.ids, c.kind);
+        final total = t.good + t.bad + t.fresh;
         return Scaffold(
           appBar: AppBar(
             title: Text(c.name),
@@ -97,6 +98,15 @@ class CollectionDetailScreen extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
                           if (cards.isNotEmpty) ...[
+                            SegmentedButton<String>(
+                              showSelectedIcon: false,
+                              segments: [
+                                for (final m in modes.entries) ButtonSegment(value: m.key, label: Text(m.value)),
+                              ],
+                              selected: {c.kind},
+                              onSelectionChanged: (v) => store.setCollectionKind(c, v.first),
+                            ),
+                            const SizedBox(height: 14),
                             MasteryBar(good: t.good, bad: t.bad, fresh: t.fresh),
                             const SizedBox(height: 14),
                             Row(
@@ -104,12 +114,14 @@ class CollectionDetailScreen extends StatelessWidget {
                                 Expanded(
                                   child: FilledButton.icon(
                                     style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(50)),
-                                    onPressed: () {
-                                      store.practiceCollection(c);
-                                      Navigator.of(context).popUntil((r) => r.isFirst);
-                                    },
+                                    onPressed: total == 0
+                                        ? null
+                                        : () {
+                                            store.practiceCollection(c);
+                                            Navigator.of(context).popUntil((r) => r.isFirst);
+                                          },
                                     icon: const Icon(Icons.play_arrow_rounded),
-                                    label: Text('Practise ${cards.length}'),
+                                    label: Text('Practise $total'),
                                   ),
                                 ),
                                 if (t.bad > 0) ...[
@@ -186,8 +198,7 @@ class _WordRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final store = AppStore.instance;
     final p = context.pal;
-    final st = store.stats[card.id];
-    final dot = st == null ? p.line : (st.last == 'b' ? p.bad : p.good);
+    final dot = statusColor(context, store.status(card.id, collection.kind)) ?? p.line;
     return Dismissible(
       key: ValueKey('d${card.id}'),
       direction: DismissDirection.endToStart,
@@ -303,8 +314,8 @@ class _WordPickerScreenState extends State<WordPickerScreen> {
     final fb = int.tryParse(_to.text.trim()) ?? fa;
     if (fa == null || fb == null) return;
     final a = fa.clamp(1, store.n), b = fb.clamp(1, store.n);
-    // card numbers within the current level and mode, not raw ids (N4, N5 and kanji ids are offset)
-    final ids = store.levelIds(store.settings.lv, a < b ? a : b, a < b ? b : a, store.settings.mode);
+    // card numbers within the current level, not raw ids (N4 and N5 ids are offset)
+    final ids = store.levelIds(store.settings.lv, a < b ? a : b, a < b ? b : a);
     setState(() {
       for (final id in ids) {
         if (!widget.collection.ids.contains(id)) _picked.add(id);

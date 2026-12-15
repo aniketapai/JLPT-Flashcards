@@ -1,0 +1,183 @@
+# Sample menu lines. See the notes in tools/build-menu.mjs for the syntax.
+@の=of; 's
+@と=and
+@な=(links to the noun)
+@は=(topic)
+@が=(subject)
+@を=(object)
+@に=to; in
+@で=at; by; for
+@も=also
+@や=or; and
+@または=or
+@から=from
+@まで=until
+@です=is
+@こちら=here; this
+@ください=please
+@付=つき=comes with
+@冷=れい=cold
+@温=おん=hot
+@各種=かくしゅ=all kinds
+@各=かく=each
+@盛=もり=platter
+@一品=いっぴん=one dish
+@その他=そのほか=other
+Today's recommendations: tuna, sea bream and octopus sashimi platter, 1,280 yen	本日のおすすめ　鮪・真鯛・蛸|の|三種盛り　1280円
+	お品書き　前菜・刺身・焼き物・揚げ物・煮物・蒸し物・炒め物・酢の物
+	お造り・和え物・鍋物・汁物・麺類・ご飯物・食事・〆・甘味・飲み物
+The daily set meal comes with rice, miso soup and a small side dish.	日替わり定食|は|ご飯・味噌汁・小鉢|付き|です|。
+Two hours of all you can drink. Last order is 30 minutes before the end.	飲み放題　二時間=にじかん=two hours|制=せい=system　ラストオーダー|は|三十分前=さんじゅっぷんまえ=30 minutes before
+We charge 400 yen per person for the starter.	お通し代|として=as|、お一人様|400円|いただきます|。
+All prices include tax.	価格|は|すべて=all|税込|です|。
+A 10% late-night surcharge is added after 10 p.m.	午後十時=ごごじゅうじ=10 p.m.|以降=いこう=after|は|深夜料金|10％=じゅっパーセント=10 percent|を|いただきます|。
+Contents may change depending on the day's purchase.	仕入れにより|内容|が|変更|に|なる=become|場合がございます|。
+Sushi: top tier 3,000 yen, middle tier 2,200 yen, lowest tier 1,500 yen	握り寿司　松|3000円　竹|2200円　梅|1500円
+	並　980円　上　1480円　特上　2280円
+	大盛り|無料　特盛|200円　小盛り|50円引き=ごじゅうえんびき=50 yen off
+We take orders of the hotpot for two people or more.	寄せ鍋|は|二人前より|注文|を|承ります=うけたまわります=we accept|。
+Sold out today. Thank you.	本日|の|角煮|は|売り切れ|です|。
+It ends when it runs out, so order early.	数量限定|に|つき=because of|、なくなり次第終了
+Closed for a private party today.	本日貸切|の|ため=because of|、ご予約=ごよやく=reservations|の|お客様=おきゃくさま=customers|のみ=only
+The whole sea bream must be ordered by the day before.	真鯛|の|姿焼き|は|要予約|（前日まで）
+Please buy a meal ticket first.	先=さき=first|に|券売機|で|食券|を|お買い求め=おかいもとめ=buying|ください|。
+Vinegared mackerel, wasabi octopus, omelette and chilled tofu: handwritten izakaya board	〆鯖　たこわさ　玉子焼　冷奴　有り〼
+	生中　五百円　　瓶ビール　六百八十円　　冷酒あり〼
+	焼鳥・唐揚・天婦羅・蕎麦・饂飩・鮨
+	烏賊・蛸・海老・河豚・海鼠・雲丹
+	茄子・胡瓜・南瓜・牛蒡・人参・大蒜・生姜
+	秋刀魚|塩焼き　　柳葉魚|炙り　　公魚|天ぷら
+	若布・水雲・心太・蒟蒻・湯葉・沢庵・御新香
+	山葵・山椒・胡椒・胡麻・辣油・檸檬
+	珈琲　四百円=よんひゃくえん=400 yen　　麦酒　五百円　　麺麭
+Pork belly stewed until meltingly soft	豚肉|を|とろとろ|に|煮込んだ=にこんだ=stewed|角煮
+Fried chicken, crisp outside and juicy inside	外=そと=outside|は|カリカリ|、中=なか=inside|は|ジューシー|な|若鶏の唐揚げ
+Free-range chicken grilled fragrantly over charcoal	地鶏|を|炭火焼き|で|香ばしい|一品|に
+Rich pork bone broth with thin noodles	濃厚|な=(links to the noun)|豚骨|スープ|に|細麺
+A refreshing, light salt ramen	あっさり|、さっぱり|塩ラーメン
+Straight from the producer: fish caught this morning	産地直送|！|朝獲れ|の|鮮魚
+Made with our secret sauce	秘伝のタレ|を|使用しています
+Our own house-made tofu, at its best with salt	自家製|豆腐|は|塩でどうぞ
+Order this while it is in season: nicely fatty winter yellowtail	旬|の|寒鰤|、脂のった|刺身
+Plenty of seasonal vegetables	季節の野菜|たっぷり|、彩り|サラダ
+The chef's whim carpaccio	料理長|の|気まぐれ|カルパッチョ
+	甘口・中辛・辛口・激辛　お選びください
+	枝豆|380円　　冷やしトマト|420円　　もろきゅう|380円　　塩キャベツ|350円
+	たこわさ・塩辛・梅水晶・酒盗・エイヒレ・いぶりがっこ
+	出汁巻き玉子|580円　　揚げ出し豆腐|480円　　ポテトサラダ|450円
+	フライドポテト・なんこつ唐揚げ・げそ揚げ・川海老の唐揚げ・ハムカツ
+	もつ煮|480円　　牛すじ煮込み|620円　　肉じゃが|520円　　肉豆腐|580円
+	ほっけ|880円　　ししゃも|480円　　イカの丸焼き|780円
+	手羽先・チキン南蛮・メンチカツ・コロッケ・アジフライ
+	焼きおにぎり・お茶漬け・雑炊・焼きうどん・卵かけご飯
+	あさりの酒蒸し・豚キムチ・にら玉・餃子・ゴーヤチャンプルー
+Assorted five skewers, sauce or salt	焼き鳥盛り合わせ|五本=ごほん=five skewers　タレ|または|塩
+	もも・ねぎま・つくね・皮・砂肝・レバー・ハツ・ぼんじり・せせり
+	ささみ梅しそ・手羽|、軟骨・月見つくね・白レバー・ちょうちん
+	豚バラ|200円　　カシラ|180円　　シロ|160円　　タン|180円　　ガツ|160円
+	アスパラ巻き・トマト巻き・うずらの卵・椎茸串・ししとう・銀杏
+	鶏わさ・鶏皮ポン酢・背肝・ソリレス・はらみ・ヤゲン
+	刺身盛り合わせ　鮪・平目・縞鯵・勘八・甘海老・帆立
+	大トロ・中トロ・赤身・中落ち・ネギトロ
+	鯛・鯵・鰯・鯖・鰹・鰤・鮭・鰻
+	鰆・鱸・鱈・鱧・穴子・鮎・鱚・細魚・小肌
+	金目鯛|煮付け　　のどぐろ|塩焼き　　銀鱈|西京焼き　　鰈|唐揚げ
+	あん肝|、白子|、数の子|、唐墨|、明太子|、いくら
+Seared bonito with plenty of garlic and leek	鰹のたたき　ニンニク|と|葱|たっぷり
+	ぶりカマ|塩焼き　　鯛|兜煮　　あら汁
+	帆立バター焼き・焼き牡蠣・牡蠣フライ・焼き蛤・つぶ貝・栄螺|壺焼き=つぼやき=grilled in the shell
+	生牡蠣|一個　時価　　鮑　時価　　伊勢海老　時価
+	ズワイ蟹・タラバ蟹・毛蟹・蟹味噌甲羅焼き
+	いか刺し・たこ刺し・たこぶつ・生うに・とびこ
+	蛍烏賊|酢味噌和え　　蜆|味噌汁　　浅蜊|バター焼き
+	鉄火巻き・かっぱ巻き・ネギトロ巻き・納豆巻き・かんぴょう巻き・太巻き
+	玉・煮穴子・蒸し海老・炙りサーモン・赤貝・いくら・うに
+	ちらし寿司|1800円　　稲荷寿司|三個|360円　　バッテラ|900円
+No wasabi available on request.	サビ抜き|も|お申し付けください|。
+Two pieces per plate	一皿|二貫　　回転寿司
+	上カルビ|1280円　　上ロース|1380円　　ハラミ|980円　　上タン塩|1580円
+	ミノ・センマイ・ハチノス・ギアラ・シマチョウ・マルチョウ・コブクロ・テッチャン
+	イチボ・ランプ・ミスジ・ザブトン・カイノミ・サーロイン・ヒレ
+	ビビンバ・クッパ・冷麺・テールスープ・チョレギサラダ・ナムル・カクテキ
+A5-rank Japanese Black rare cuts, limited quantity	黒毛和牛|の|希少部位　数量限定
+	牛肉・豚肉・鶏肉・羊肉・馬肉・鹿肉・猪肉・鴨
+	馬刺し|、鶏刺し|、牛たたき|、ローストビーフ|、生ハム
+	大根・白菜・蓮根・里芋・長芋・筍・水菜・春菊
+	椎茸・舞茸・松茸・占地・榎茸・滑子・エリンギ
+	蕗の薹・たらの芽・こごみ・菜の花　山菜|天ぷら|盛り合わせ
+	ひじき煮・切り干し大根・きんぴらごぼう・お浸し・白和え・胡麻和え
+	梅干し・奈良漬け・千枚漬け・柴漬け・糠漬け・浅漬け
+	絹ごし豆腐・木綿豆腐・厚揚げ・がんもどき・油揚げ・納豆・おから
+	焼き魚定食|、刺身定食|、唐揚げ定食|、生姜焼き定食|、とんかつ定食
+	牛丼・豚丼・親子丼・カツ丼・天丼・海鮮丼・鉄火丼
+	鰻重　松|4500円　　鰻丼|2800円　　肝吸い|付き　　ひつまぶし
+	炊き込みご飯・釜飯・麦とろ・赤飯・雑穀米・玄米・お粥
+	温玉|100円　　生卵|80円　　つゆだく　　ねぎ多め
+	幕の内弁当|、海苔弁|、駅弁|、惣菜|、おにぎり
+	醤油ラーメン|850円　　味噌ラーメン|900円　　豚骨ラーメン|880円　　つけ麺|950円
+	味玉|120円　　メンマ|150円　　チャーシュー|300円　　替え玉|150円
+Choose noodle firmness, strength of flavour and amount of oil.	麺の硬さ・味の濃さ・油の量　お選びください|。
+	硬め・普通・柔らかめ　　多め・少なめ・抜き
+	家系・二郎系・鶏白湯・魚介豚骨・煮干し|ラーメン
+	担々麺|、油そば|、まぜそば|、冷やし中華|、ちゃんぽん|、皿うどん
+With vegetables, garlic, fat or sauce: do you want extra?	野菜|、ニンニク|、脂|、増し|できます=できます=possible
+	半チャーハンセット|200円　　餃子セット|300円　　大盛無料
+	もりそば|700円　　ざるそば|750円　　天ざる|1500円　　鴨せいろ|1400円
+	きつねうどん・天ぷらそば・月見うどん・山かけそば・鴨南蛮・カレー南蛮
+	釜揚げうどん・ぶっかけうどん・釜玉うどん・鍋焼きうどん・讃岐うどん
+Hand-made 80% buckwheat soba, hot or cold	手打ち|二八そば　（温|・|冷）
+Choose your condiments: chopped leek, crunchy batter bits, seven-spice	薬味　刻みねぎ・天かす・七味・おろし
+	天ぷら盛り合わせ　海老・鱚|、穴子|、大葉|、茄子　　天つゆ|または|抹茶塩
+	ロースカツ|1300円　　ヒレカツ|1500円　　味噌カツ|1400円　　海老フライ|1600円
+No double dipping in the sauce!	ソース=sauce|の|二度漬け禁止|！
+	すき焼き・しゃぶしゃぶ・もつ鍋・水炊き・ちゃんこ鍋・湯豆腐
+Finish the hotpot with rice porridge or udon.	〆の雑炊|または|〆のうどん
+	大根・玉子・こんにゃく・ちくわ・はんぺん・がんも・餅巾着・牛すじ　おでん
+	てっさ・てっちり・ひれ酒・河豚|唐揚げ
+	豚玉|880円　　いか玉|900円　　ミックス玉|1100円　　モダン焼き|1200円
+	たこ焼き・明石焼き・もんじゃ焼き・ねぎ焼き・とん平焼き・焼きそば
+	先付・前菜・椀物・向付・焼物・炊き合わせ・揚げ物・酢の物・食事・水菓子
+	茶碗蒸し・海老真薯・土瓶蒸し・筑前煮・風呂吹き大根・豆腐田楽
+	八寸・お吸い物・強肴・止め椀・香の物　会席料理
+One night with two meals, dinner in a private room	一泊二食付き　夕食|は|個室|で
+	オムライス|、ハンバーグ|、ナポリタン|、グラタン|、ドリア|、ハヤシライス
+	カレーライス|、カツカレー|、キーマカレー|、スープカレー
+Comes with rice or bread, soup and salad.	パンまたはライス|、スープ|、サラダ|付き
+	麻婆豆腐・回鍋肉・青椒肉絲・酢豚・八宝菜・油淋鶏・棒棒鶏
+	焼き餃子・水餃子・小籠包・焼売・春巻き・肉まん　点心
+	炒飯|780円　　天津飯|850円　　中華丼|850円　　レバニラ炒め|800円
+	皮蛋・搾菜・空心菜炒め・酸辣湯・杏仁豆腐・紹興酒
+	チヂミ|、サムギョプサル|、キムチチゲ|、トッポギ|、サムゲタン
+	カルボナーラ|、ペペロンチーノ|、マルゲリータ|、アヒージョ|、カプレーゼ
+	醤油・味噌・塩|、酢|、砂糖|、出汁|、味醂|、胡麻油
+	柚子胡椒・七味・一味・ポン酢・大根おろし・和がらし・本わさび
+	日本酒　純米|、吟醸|、大吟醸|、純米大吟醸|、本醸造
+Served hot, at room temperature or chilled	熱燗・ぬる燗・常温・冷酒
+	生酒・原酒・無濾過・濁り酒・ひやおろし・山廃・生酛
+	一合|700円　　二合|1300円　　グラス|600円　　四合瓶|3200円
+	芋焼酎・麦焼酎・米焼酎・黒糖焼酎・泡盛
+	ロック・水割り・お湯割り・ソーダ割り・お茶割り・ストレート
+	生ビール　中ジョッキ|580円　　大ジョッキ|880円　　瓶ビール|680円
+	レモンサワー・生搾り|グレープフルーツサワー・梅干しサワー・ウーロンハイ・緑茶ハイ・ホッピー
+	ハイボール・濃いめハイボール・角ハイボール・ジンジャーハイボール・コークハイ
+	梅酒・柚子酒・果実酒・赤ワイン・白ワイン・ノンアルコールビール
+	ウーロン茶・緑茶・ほうじ茶・ジャスミン茶・コーラ・オレンジジュース
+	ブレンドコーヒー・アメリカン・カフェオレ・カフェラテ・紅茶　（ホット|・|アイス）
+	深煎り・中煎り・浅煎り　自家焙煎|珈琲
+	煎茶・玉露・抹茶・玄米茶・麦茶・昆布茶
+	ミックスサンド|、カツサンド|、たまごサンド|、小倉トースト|、ホットケーキ
+	苺のショートケーキ|、モンブラン|、プリン|、ガトーショコラ|、抹茶パフェ
+	大福・団子・羊羹・最中・どら焼き・たい焼き・饅頭・桜餅
+	あんみつ・わらび餅・白玉ぜんざい・お汁粉・葛切り・かき氷・宇治金時
+	粒あん|または|こしあん　　お選びください
+	苺・桃・葡萄・柿・梨・蜜柑・西瓜・林檎　　季節の果物
+	ラフテー|、海ぶどう|、島らっきょう|、ジーマーミ豆腐|、てびち|、オリオンビール
+	辛子蓮根・馬刺し・冷や汁・だご汁・きびなご　　郷土料理
+Contains egg, milk, wheat, buckwheat and peanuts.	卵・乳・小麦・蕎麦・落花生|を|含みます|。
+Customers with food allergies, please tell the staff.	食物アレルギー|の|ある=have|方=かた=person|は|店員|に|お申し付けください|。
+Made without egg or dairy	卵|・|乳製品|不使用
+For cooking only, not to be eaten raw	加熱用|牡蠣　　生食用|牡蠣
+	店内飲食|または|お持ち帰り
+	大・中・小　　数量|を|確定|、合計
+No smoking at any seat. Counter seats, table seats and tatami rooms available.	全席禁煙　カウンター席・テーブル席・座敷・個室|あります
+Cash only, pay first	現金のみ　先払い

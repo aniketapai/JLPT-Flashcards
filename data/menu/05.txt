@@ -1,0 +1,83 @@
+# Cooking Methods
+305|焼き|やき|grilled, fried or baked
+306|煮|に|simmered
+307|蒸し|むし|steamed
+308|揚げ|あげ|deep-fried
+309|炒め|いため|stir-fried
+310|茹で|ゆで|boiled
+311|生|なま|raw; fresh; draught|On its own at an izakaya it means draught beer.
+312|炙り|あぶり|seared with a flame
+313|塩焼き|しおやき|grilled with salt
+314|照り焼き|てりやき|glazed with sweet soy
+315|味噌焼き|みそやき|grilled with miso
+316|西京焼き|さいきょうやき|grilled after marinating in sweet Kyoto miso
+317|幽庵焼き|ゆうあんやき|grilled after marinating in soy and citrus
+318|粕漬け|かすづけ|marinated in sake lees
+319|蒲焼|かばやき|grilled with sweet sauce (eel)
+320|白焼き|しらやき|grilled plain, without sauce (eel)
+321|炭火焼き|すみびやき|grilled over charcoal
+322|備長炭|びんちょうたん|high-grade white charcoal
+323|藁焼き|わらやき|seared over burning straw
+324|串焼き|くしやき|grilled on skewers
+325|鉄板焼き|てっぱんやき|cooked on an iron griddle
+326|網焼き|あみやき|grilled on a wire net
+327|石焼き|いしやき|cooked on hot stone
+328|朴葉焼き|ほおばやき|grilled on a magnolia leaf
+329|ホイル焼き|ホイルやき|baked in foil
+330|姿焼き|すがたやき|grilled whole
+331|浜焼き|はまやき|seafood grilled in the shell
+332|素焼き|すやき|grilled with nothing added
+333|バター焼き|バターやき|fried in butter
+334|丸焼き|まるやき|roasted whole
+335|煮付け|につけ|fish simmered in soy and sugar
+336|煮込み|にこみ|stewed for a long time
+337|角煮|かくに|simmered cubes, usually pork belly
+338|味噌煮|みそに|simmered in miso
+339|甘露煮|かんろに|simmered until sweet and glossy
+340|旨煮|うまに|simmered in a rich sweet broth
+341|佃煮|つくだに|simmered down in soy until very salty-sweet
+342|あら煮|あらに|simmered fish head and trimmings
+343|兜煮|かぶとに|simmered fish head
+344|煮浸し|にびたし|vegetables steeped in light broth
+345|お浸し|おひたし|blanched greens in dashi
+346|酒蒸し|さかむし|steamed with sake
+347|土瓶蒸し|どびんむし|soup steamed in a teapot
+348|せいろ蒸し|せいろむし|steamed in a bamboo basket
+349|唐揚げ|からあげ|marinated, floured and deep-fried
+350|竜田揚げ|たつたあげ|soy-marinated, starch-coated, fried
+351|素揚げ|すあげ|fried without batter
+352|磯辺揚げ|いそべあげ|fried in batter with green seaweed
+353|揚げ出し|あげだし|fried and served in broth
+354|かき揚げ|かきあげ|mixed tempura fritter
+355|南蛮漬け|なんばんづけ|fried, then marinated in sweet vinegar
+356|串揚げ|くしあげ|breaded and fried on skewers
+357|薄切り|うすぎり|thinly sliced
+358|厚切り|あつぎり|thickly sliced
+359|千切り|せんぎり|shredded
+360|みじん切り|みじんぎり|finely chopped
+361|ぶつ切り|ぶつぎり|chunks
+362|たたき||seared and sliced, or finely chopped raw|Bonito たたき is seared; horse mackerel たたき is chopped.
+363|なめろう||raw fish minced with miso and herbs
+364|昆布締め|こぶじめ|raw fish cured between kelp
+365|酢締め|すじめ|cured in vinegar
+366|酢味噌和え|すみそあえ|dressed with vinegared miso
+367|胡麻和え|ごまあえ|dressed with sesame
+368|白和え|しらあえ|dressed with mashed tofu
+369|梅和え|うめあえ|dressed with pickled plum
+370|ぬた||dressed with mustardy vinegar miso
+371|おろし||grated; with grated radish
+372|大根おろし|だいこんおろし|grated radish
+373|漬け|づけ|marinated in soy
+374|浅漬け|あさづけ|lightly pickled
+375|糠漬け|ぬかづけ|pickled in rice bran
+376|一夜干し|いちやぼし|dried overnight
+377|干物|ひもの|dried fish
+378|燻製|くんせい|smoked
+379|あんかけ||with a thick starchy sauce
+380|とろろ||grated mountain yam
+381|とじ||bound with egg
+382|詰め|づめ|stuffed
+383|巻き|まき|rolled or wrapped
+384|包み|つつみ|wrapped
+385|仕立て|じたて|prepared in the style of
+386|風|ふう|-style

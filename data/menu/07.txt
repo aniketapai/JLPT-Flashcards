@@ -1,0 +1,95 @@
+# Izakaya
+480|枝豆|えだまめ|boiled soybeans in the pod
+481|塩キャベツ|しおキャベツ|salted raw cabbage
+482|やみつきキャベツ||cabbage with sesame oil and salt
+483|冷やしトマト|ひやしトマト|chilled sliced tomato
+484|もろきゅう||cucumber with miso
+485|たたき胡瓜|たたききゅうり|smashed cucumber
+486|漬物|つけもの|pickles
+487|お新香|おしんこ|pickles
+488|漬物盛り合わせ|つけものもりあわせ|assorted pickles
+489|いぶりがっこ||smoked pickled radish from Akita|Usually with cream cheese.
+490|キムチ||kimchi
+491|冷やっこ|ひややっこ|chilled tofu
+492|揚げ出し豆腐|あげだしどうふ|fried tofu in broth
+493|厚揚げ|あつあげ|thick fried tofu
+494|塩辛|しおから|fermented salted squid
+495|いかの塩辛|いかのしおから|fermented salted squid
+496|たこわさ||raw octopus with wasabi
+497|梅水晶|うめすいしょう|shark cartilage in pickled plum
+498|酒盗|しゅとう|salted fish guts|"Steals your sake".
+499|エイヒレ||grilled dried ray fin
+500|あたりめ||dried squid|スルメ, renamed because する means "lose".
+501|スルメ||dried squid
+502|板わさ|いたわさ|sliced fish cake with wasabi
+503|笹かま|ささかま|leaf-shaped grilled fish cake
+504|さつま揚げ|さつまあげ|fried fish cake
+505|はんぺん||soft white fish cake
+506|出汁巻き玉子|だしまきたまご|rolled omelette with dashi|Also だし巻き.
+507|玉子焼き|たまごやき|rolled omelette
+508|明太子|めんたいこ|spicy cod roe
+509|たらこ||salted cod roe
+510|たたみいわし||sheet of dried baby sardines
+511|しらす||boiled baby sardines
+512|ポテトサラダ||potato salad
+513|ポテサラ||potato salad (short)
+514|マカロニサラダ||macaroni salad
+515|シーザーサラダ||Caesar salad
+516|大根サラダ|だいこんサラダ|radish salad
+517|豆腐サラダ|とうふサラダ|tofu salad
+518|海鮮サラダ|かいせんサラダ|seafood salad
+519|フライドポテト||chips, French fries
+520|ポテトフライ||chips, French fries
+521|じゃがバター||baked potato with butter
+522|いももち||potato dumplings from Hokkaido
+523|若鶏の唐揚げ|わかどりのからあげ|fried young chicken
+524|なんこつ唐揚げ|なんこつからあげ|fried chicken cartilage
+525|手羽先|てばさき|chicken wings
+526|手羽先唐揚げ|てばさきからあげ|fried chicken wings
+527|チキン南蛮|チキンなんばん|fried chicken with sweet vinegar and tartare sauce
+528|げそ揚げ|げそあげ|fried squid legs
+529|たこの唐揚げ|たこのからあげ|fried octopus
+530|川海老の唐揚げ|かわえびのからあげ|fried river shrimp
+531|ハムカツ||breaded ham cutlet
+532|メンチカツ||breaded minced-meat cutlet
+533|コロッケ||croquette
+534|アジフライ||breaded horse mackerel
+535|イカリング||fried squid rings
+536|イカの丸焼き|イカのまるやき|whole grilled squid
+537|ほっけ||Okhotsk atka mackerel, grilled
+538|ししゃも||grilled smelt full of roe
+539|もつ煮|もつに|stewed offal
+540|もつ煮込み|もつにこみ|stewed offal
+541|どて煮|どてに|offal stewed in red miso
+542|牛すじ煮込み|ぎゅうすじにこみ|stewed beef tendon
+543|肉じゃが|にくじゃが|stewed meat and potatoes
+544|肉豆腐|にくどうふ|simmered beef and tofu
+545|豚の角煮|ぶたのかくに|braised pork belly
+546|あさりの酒蒸し|あさりのさかむし|clams steamed in sake
+547|あさりバター||clams in butter
+548|餃子|ぎょうざ|pan-fried dumplings
+549|軟骨|なんこつ|cartilage
+550|ホルモン焼き|ホルモンやき|grilled offal
+551|豚キムチ|ぶたキムチ|pork fried with kimchi
+552|にら玉|にらたま|garlic chives with egg
+553|もやし炒め|もやしいため|fried bean sprouts
+554|ゴーヤチャンプルー||bitter melon stir-fry from Okinawa
+555|焼きそば|やきそば|fried noodles
+556|焼きうどん|やきうどん|fried udon
+557|焼きおにぎり|やきおにぎり|grilled rice ball
+558|おにぎり||rice ball
+559|お茶漬け|おちゃづけ|rice with tea or broth poured over
+560|梅茶漬け|うめちゃづけ|ochazuke with pickled plum
+561|鮭茶漬け|さけちゃづけ|ochazuke with salmon
+562|雑炊|ぞうすい|rice simmered in broth
+563|卵かけご飯|たまごかけごはん|rice with raw egg|TKG for short.
+564|味噌汁|みそしる|miso soup
+565|なめこ汁|なめこじる|miso soup with nameko mushrooms
+566|赤だし|あかだし|red miso soup
+567|豚汁|とんじる|pork and vegetable miso soup|Also ぶたじる.
+568|馬刺し|ばさし|raw horse meat
+569|鶏刺し|とりさし|raw or barely seared chicken
+570|ユッケ||seasoned raw meat with egg yolk
+571|なめろう茶漬け|なめろうちゃづけ|ochazuke with minced raw fish
+572|乾杯|かんぱい|cheers
+573|とりあえず||for now; to start with|とりあえず生: "a beer to start".

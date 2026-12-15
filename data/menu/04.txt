@@ -1,0 +1,82 @@
+# Handwritten
+224|〼|ます|old sign for ます, as in あり〼|A picture of a square sake cup, which is also called a masu.
+225|有り〼|あります|we have it|Read it exactly like あります.
+226|冷酒あり〼|れいしゅあります|we have chilled sake
+227|〆鯖|しめさば|vinegar-cured mackerel|〆 is しめ. Also しめ鯖.
+228|〆切|しめきり|closed; orders ended
+229|生中|なまちゅう|medium draught beer|Short for 生ビール中ジョッキ.
+230|生大|なまだい|large draught beer
+231|生小|なましょう|small draught beer
+232|玉子|たまご|egg (menu spelling of 卵)
+233|玉子焼|たまごやき|rolled omelette|Menus drop the き: 玉子焼 = 玉子焼き.
+234|焼鳥|やきとり|grilled chicken skewers|= 焼き鳥.
+235|唐揚|からあげ|fried chicken|= 唐揚げ. Also から揚げ, 空揚げ.
+236|天婦羅|てんぷら|tempura in kanji|Also 天麩羅.
+237|蕎麦|そば|buckwheat noodles in kanji|Shop curtains often show it in flowing old kana.
+238|生蕎麦|きそば|pure buckwheat noodles (on shop curtains)|Here 生 is き.
+239|饂飩|うどん|udon in kanji
+240|拉麺|ラーメン|ramen in kanji
+241|鮨|すし|sushi (Tokyo-style spelling)
+242|寿司|すし|sushi (the lucky spelling)
+243|鮓|すし|sushi (older, for pressed or fermented kinds)
+244|珈琲|コーヒー|coffee in kanji
+245|麦酒|ビール|beer in kanji|Also read ばくしゅ.
+246|麺麭|パン|bread in kanji
+247|御飯|ごはん|rice; meal
+248|御造り|おつくり|sashimi|御 is the polite お or ご.
+249|御膳|ごぜん|set meal on a tray (formal)
+250|御新香|おしんこ|pickles
+251|茶碗蒸|ちゃわんむし|savoury steamed custard
+252|冷奴|ひややっこ|chilled tofu|Also 冷や奴.
+253|湯葉|ゆば|tofu skin|Also 湯波 in Nikko.
+254|沢庵|たくあん|yellow pickled radish
+255|雲丹|うに|sea urchin, the prepared kind|Fresh: 海胆 or 海栗.
+256|海鼠|なまこ|sea cucumber|"Sea mouse".
+257|海月|くらげ|jellyfish|"Sea moon". Also 水母.
+258|河豚|ふぐ|pufferfish|"River pig".
+259|海豚|いるか|dolphin|Do not mix up with 河豚 (pufferfish).
+260|烏賊|いか|squid
+261|蛸|たこ|octopus|Also 章魚.
+262|海老|えび|prawn|Also 蝦.
+263|蝦蛄|しゃこ|mantis shrimp
+264|秋刀魚|さんま|Pacific saury|"Autumn sword fish".
+265|柳葉魚|ししゃも|smelt with roe|"Willow-leaf fish".
+266|公魚|わかさぎ|pond smelt
+267|若布|わかめ|wakame seaweed
+268|水雲|もずく|thin slippery seaweed in vinegar|Also 海蘊.
+269|心太|ところてん|agar noodles|Nothing in the kanji helps; learn it whole.
+270|蒟蒻|こんにゃく|konjac
+271|牛蒡|ごぼう|burdock root
+272|茄子|なす|aubergine
+273|胡瓜|きゅうり|cucumber
+274|南瓜|かぼちゃ|pumpkin
+275|玉蜀黍|とうもろこし|corn
+276|隠元|いんげん|green beans
+277|菠薐草|ほうれんそう|spinach
+278|薩摩芋|さつまいも|sweet potato
+279|馬鈴薯|ばれいしょ|potato
+280|人参|にんじん|carrot
+281|大蒜|にんにく|garlic
+282|生姜|しょうが|ginger
+283|山葵|わさび|wasabi
+284|山椒|さんしょう|Japanese pepper
+285|胡椒|こしょう|pepper
+286|胡麻|ごま|sesame
+287|辣油|ラーユ|chilli oil
+288|檸檬|レモン|lemon
+289|林檎|りんご|apple
+290|葡萄|ぶどう|grapes
+291|苺|いちご|strawberry
+292|桃|もも|peach
+293|無花果|いちじく|fig|"Fruit without a flower".
+294|旨い|うまい|tasty|Also 美味い. 旨 alone on a sign means "delicious".
+295|旨辛|うまから|tasty and spicy
+296|喰う|くう|to eat (rough)|喰 shows up in restaurant names and slogans.
+297|処|どころ|place serving ...|お食事処, 酒処, そば処.
+298|壱|いち|one (formal numeral)
+299|弐|に|two (formal numeral)
+300|参|さん|three (formal numeral)
+301|五百円|ごひゃくえん|500 yen|Prices may run down the page: 五〇〇円 is also 500.
+302|六百八十円|ろっぴゃくはちじゅうえん|680 yen|Also 六八〇円.
+303|千二百円|せんにひゃくえん|1,200 yen|Also 一二〇〇円 or 一、二〇〇円.
+304|九百八十円|きゅうひゃくはちじゅうえん|980 yen

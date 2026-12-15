@@ -1,0 +1,98 @@
+# Korean & World
+1849|韓国料理|かんこくりょうり|Korean food
+1850|サムギョプサル||grilled pork belly
+1851|チヂミ||savoury pancake
+1852|海鮮チヂミ|かいせんチヂミ|seafood pancake
+1853|ニラチヂミ||garlic chive pancake
+1854|スンドゥブ||spicy soft tofu stew
+1855|純豆腐|スンドゥブ|spicy soft tofu stew
+1856|チゲ||Korean stew
+1857|キムチチゲ||kimchi stew
+1858|チゲ鍋|チゲなべ|spicy Korean hotpot
+1859|トッポギ||chewy rice cakes in chilli sauce
+1860|タッカルビ||spicy stir-fried chicken
+1861|チーズタッカルビ||spicy chicken with melted cheese
+1862|サムゲタン||ginseng chicken soup
+1863|プルコギ||sweet marinated beef
+1864|チャプチェ||stir-fried glass noodles
+1865|キンパ||Korean seaweed roll
+1866|ヤンニョムチキン||sweet spicy fried chicken
+1867|コチュジャン||chilli paste
+1868|タイ料理|タイりょうり|Thai food
+1869|ガパオライス||basil chicken over rice
+1870|グリーンカレー||green curry
+1871|レッドカレー||red curry
+1872|トムヤムクン||hot and sour prawn soup
+1873|パッタイ||Thai fried rice noodles
+1874|カオマンガイ||Thai chicken rice
+1875|パクチー||coriander
+1876|ソムタム||green papaya salad
+1877|ベトナム料理|ベトナムりょうり|Vietnamese food
+1878|フォー||Vietnamese rice noodle soup
+1879|バインミー||Vietnamese sandwich
+1880|ナシゴレン||Indonesian fried rice
+1881|インド料理|インドりょうり|Indian food
+1882|ナン||naan
+1883|ナン食べ放題|ナンたべほうだい|all-you-can-eat naan
+1884|バターチキンカレー||butter chicken curry
+1885|タンドリーチキン||tandoori chicken
+1886|サモサ||samosa
+1887|ビリヤニ||biryani
+1888|ほうれん草カレー|ほうれんそうカレー|spinach curry
+1889|豆カレー|まめカレー|lentil or bean curry
+1890|ラッシー||lassi
+1891|チャイ||spiced milk tea
+1892|イタリアン||Italian food
+1893|パスタ||pasta
+1894|スパゲッティ||spaghetti
+1895|カルボナーラ||carbonara
+1896|ペペロンチーノ||garlic, oil and chilli pasta
+1897|ボロネーゼ||bolognese
+1898|ボンゴレ||clam pasta
+1899|明太子パスタ|めんたいこパスタ|cod roe pasta
+1900|和風パスタ|わふうパスタ|soy-flavoured pasta
+1901|生パスタ|なまパスタ|fresh pasta
+1902|冷製パスタ|れいせいパスタ|cold pasta
+1903|ペンネ||penne
+1904|ラザニア||lasagne
+1905|ニョッキ||gnocchi
+1906|リゾット||risotto
+1907|ピザ||pizza
+1908|ピッツァ||pizza
+1909|マルゲリータ||margherita
+1910|クワトロフォルマッジ||four-cheese pizza
+1911|窯焼きピザ|かまやきピザ|oven-baked pizza
+1912|アンティパスト||Italian starters
+1913|カプレーゼ||tomato and mozzarella
+1914|モッツァレラ||mozzarella
+1915|アヒージョ||prawns or mushrooms in garlic oil
+1916|海老とキノコのアヒージョ|えびとキノコのアヒージョ|prawns and mushrooms in garlic oil
+1917|パエリア||paella
+1918|生ハムとチーズ|なまハムとチーズ|cured ham and cheese
+1919|チーズ盛り合わせ|チーズもりあわせ|cheese plate
+1920|フレンチ||French food
+1921|オードブル||starters
+1922|フォアグラ||foie gras
+1923|テリーヌ||terrine
+1924|パテ・ド・カンパーニュ||country pâté
+1925|キッシュ||quiche
+1926|ガレット||buckwheat crêpe
+1927|ブイヤベース||fish stew
+1928|ポトフ||boiled meat and vegetables
+1929|コンフィ||slow-cooked in fat
+1930|鴨のコンフィ|かものコンフィ|duck confit
+1931|エスカルゴ||snails
+1932|ソテー||sautéed
+1933|ロースト||roast
+1934|ポワレ||pan-fried
+1935|マリネ||marinated
+1936|ピクルス||pickles (Western)
+1937|ガーリックトースト||garlic toast
+1938|バゲット||baguette
+1939|バーニャカウダ||vegetables with hot anchovy dip
+1940|スペイン料理|スペインりょうり|Spanish food
+1941|タコス||tacos
+1942|ケバブ||kebab
+1943|タコライス||Okinawan taco rice
+1944|ロコモコ||rice, hamburger and egg
+1945|ガーリックシュリンプ||garlic shrimp

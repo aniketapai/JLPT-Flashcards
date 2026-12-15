@@ -1,8 +1,8 @@
 <script setup>
 import { computed, reactive, ref, watch } from 'vue';
 import {
-  LEVELS, byId, collections, state,
-  askName, cardLabel, collectionById, createCollection, deleteCollection, renameCollection, addToCollection,
+  LEVELS, lvName, byId, MODES, collections, state,
+  settings, setMode, askName, cardLabel, collectionById, createCollection, deleteCollection, renameCollection, addToCollection,
   removeFromCollection, moveInCollection, practiceCollection, tally, studyCard, levelSize, levelIds, flash, cardStatus, STATUS_TEXT,
 } from '../store.js';
 import { search } from '../lib/dict.js';
@@ -13,12 +13,16 @@ const open = computed(() => (state.openCollection ? collectionById(state.openCol
 const words = computed(() => (open.value ? open.value.ids.map((id) => byId.get(id)).filter(Boolean) : []));
 
 const pct = (t, k, n) => (n ? (t[k] / n) * 100 + '%' : '0');
-const status = cardStatus;
+const status = (id) => cardStatus(id, open.value?.kind);
 
 async function newCollection() {
   const name = await askName();
   if (!name) return;
   state.openCollection = createCollection(name).id;
+}
+function setKind(c, kind) {
+  c.kind = kind;
+  if (settings.deck === c.id && settings.study !== kind) setMode(kind); // it was being studied the other way
 }
 async function rename(c) {
   const name = await askName('Rename collection', c.name);
@@ -29,7 +33,8 @@ async function rename(c) {
 const q = ref('');
 const qLv = ref(null);
 const picked = ref(new Set());
-const found = computed(() => search(q.value, { lv: qLv.value, cardsOnly: true, limit: 120 }).map((e) => byId.get(e.card)));
+const found = computed(() => search(q.value, { lv: qLv.value, cardsOnly: true, limit: 120 })
+  .map((e) => byId.get(e.cards.find((id) => byId.get(id).lv === qLv.value) ?? e.card)));
 function togglePick(id) {
   const s = new Set(picked.value);
   s.has(id) ? s.delete(id) : s.add(id);
@@ -42,17 +47,14 @@ function addPicked() {
 }
 
 // ---------- add words: range ----------
-const range = reactive({ src: '5', from: 1, to: 20 }); // src: '5' = N5 words, 'k5' = N5 kanji
-const rangeLv = computed(() => +range.src.replace('k', ''));
-const rangeMode = computed(() => (range.src.startsWith('k') ? 'kanji' : 'words'));
-const rangeName = computed(() => `N${rangeLv.value}${rangeMode.value === 'kanji' ? ' kanji' : ''}`);
-const rangeMax = computed(() => levelSize(rangeLv.value, rangeMode.value));
+const range = reactive({ lv: 5, from: 1, to: 20 });
+const rangeMax = computed(() => levelSize(range.lv));
 function addRange() {
   const a = Math.max(1, Math.min(rangeMax.value, +range.from || 1));
   const b = Math.max(1, Math.min(rangeMax.value, +range.to || a));
   const [lo, hi] = a <= b ? [a, b] : [b, a];
-  const n = addToCollection(open.value, levelIds(rangeLv.value, lo, hi, rangeMode.value));
-  flash(n ? `Added ${n} card${n === 1 ? '' : 's'} from ${rangeName.value} #${lo}–${hi}` : 'Those cards are already in the collection');
+  const n = addToCollection(open.value, levelIds(range.lv, lo, hi));
+  flash(n ? `Added ${n} card${n === 1 ? '' : 's'} from ${lvName(range.lv)} #${lo}–${hi}` : 'Those cards are already in the collection');
 }
 
 watch(() => state.openCollection, () => { q.value = ''; picked.value = new Set(); });
@@ -75,15 +77,15 @@ function onDrop(i) {
       </div>
       <div v-if="!collections.length" class="cols-empty">
         <div class="big-icon">☆</div>
-        <p>Name a collection, then add words from the Dictionary, a card's ☆ button (<kbd>B</kbd>), a search or a card range.
-          Practise it on its own, or drill only the words you missed.</p>
+        <p>Name a collection, then add words from the Dictionary, a search or a card range.
+          ☆ on a card (<kbd>B</kbd>) adds it to your Reading or Meaning collection, whichever you are studying. Practise it on its own, or drill only the words you missed.</p>
         <button class="primary" @click="newCollection">Make your first collection</button>
       </div>
       <div class="col-grid">
         <article v-for="c in collections" :key="c.id" class="col-card" @click="state.openCollection = c.id">
-          <div class="col-title"><b class="ellipsis">{{ c.name }}</b><span class="muted small">{{ c.ids.length }} word{{ c.ids.length === 1 ? '' : 's' }}</span></div>
+          <div class="col-title"><b class="ellipsis">{{ c.name }}</b><span class="muted small">{{ c.kind === 'reading' ? 'Reading' : 'Meaning' }} · {{ c.ids.length }} word{{ c.ids.length === 1 ? '' : 's' }}</span></div>
           <div class="col-words jp ellipsis">{{ c.ids.slice(0, 12).map((id) => byId.get(id)?.word).filter(Boolean).join('、') || '—' }}</div>
-          <template v-for="t in [tally(c.ids)]" :key="'t'">
+          <template v-for="t in [tally(c.ids, c.kind)]" :key="'t'">
             <div class="tally">
               <span class="good" :style="{ width: pct(t, 'good', c.ids.length) }"></span>
               <span class="bad" :style="{ width: pct(t, 'bad', c.ids.length) }"></span>
@@ -92,9 +94,10 @@ function onDrop(i) {
               <span><span class="dot good"></span>{{ t.good }} known</span>
               <span><span class="dot bad"></span>{{ t.bad }} missed</span>
               <span>{{ t.fresh }} new</span>
+              <span v-if="t.kana" title="Written in kana only, so there is no kanji reading to practise">{{ t.kana }} kana only</span>
             </div>
             <div class="col-btns">
-              <button class="primary" :disabled="!c.ids.length" @click.stop="practiceCollection(c)">Practise</button>
+              <button class="primary" :disabled="!t.total" @click.stop="practiceCollection(c)">Practise {{ c.kind }}</button>
               <button :disabled="!t.bad" @click.stop="practiceCollection(c, 'missed')">Missed ({{ t.bad }})</button>
             </div>
           </template>
@@ -107,12 +110,15 @@ function onDrop(i) {
       <button class="link back-link" @click="state.openCollection = null">← All collections</button>
       <div class="cols-head">
         <h2 class="ellipsis">{{ open.name }}</h2>
+        <div class="seg" title="What this collection practises">
+          <button v-for="[m, label] in MODES" :key="m" :class="{ on: open.kind === m }" @click="setKind(open, m)">{{ label }}</button>
+        </div>
         <button class="ghost" @click="rename(open)">Rename</button>
         <button class="ghost danger" @click="deleteCollection(open)">Delete</button>
         <span class="grow"></span>
-        <template v-for="t in [tally(open.ids)]" :key="'t'">
+        <template v-for="t in [tally(open.ids, open.kind)]" :key="'t'">
           <button :disabled="!t.bad" @click="practiceCollection(open, 'missed')">Missed ({{ t.bad }})</button>
-          <button class="primary" :disabled="!open.ids.length" @click="practiceCollection(open)">Practise {{ open.ids.length }}</button>
+          <button class="primary" :disabled="!t.total" @click="practiceCollection(open)">Practise {{ open.kind }} ({{ t.total }})</button>
         </template>
       </div>
 
@@ -131,7 +137,7 @@ function onDrop(i) {
               <span class="cm"><span class="ellipsis">{{ c.en }}</span><span class="rr">{{ c.kana }} · {{ cardLabel(c) }}</span></span>
               <span class="row-btns">
                 <button class="small-btn" title="Pronounce" @click="speak(c.word)">🔊</button>
-                <button class="small-btn" title="Study this card" @click="studyCard(c.id)">Study</button>
+                <button class="small-btn" title="Study this card" @click="studyCard(c.id, open.kind)">Study</button>
                 <button class="small-btn" title="Remove from collection" @click="removeFromCollection(open, c.id)">✕</button>
               </span>
             </li>
@@ -143,8 +149,8 @@ function onDrop(i) {
           <div class="add-search">
             <input v-model="q" type="search" autocomplete="off" placeholder="Search kanji, kana, romaji or English" />
             <div class="seg">
-              <button :class="{ on: !qLv }" @click="qLv = null">All</button>
-              <button v-for="l in LEVELS" :key="l" :class="{ on: qLv === l }" @click="qLv = l">N{{ l }}</button>
+              <button :class="{ on: qLv === null }" @click="qLv = null">All</button>
+              <button v-for="l in LEVELS" :key="l" :class="{ on: qLv === l }" @click="qLv = l">{{ lvName(l) }}</button>
             </div>
           </div>
           <ul class="pick-results">
@@ -164,9 +170,8 @@ function onDrop(i) {
 
           <h4 style="margin-top: 22px">Add a range of cards</h4>
           <div class="add-range">
-            <select v-model="range.src">
-              <option v-for="l in LEVELS" :key="l" :value="String(l)">N{{ l }} words</option>
-              <option v-for="l in LEVELS" :key="'k' + l" :value="'k' + l">N{{ l }} kanji</option>
+            <select v-model="range.lv">
+              <option v-for="l in LEVELS" :key="l" :value="l">{{ lvName(l) }} words</option>
             </select>
             <span class="muted">#</span>
             <input v-model.number="range.from" type="number" min="1" :max="rangeMax" />
@@ -174,7 +179,7 @@ function onDrop(i) {
             <input v-model.number="range.to" type="number" min="1" :max="rangeMax" @keydown.enter="addRange" />
             <button @click="addRange">Add</button>
           </div>
-          <p class="muted small">{{ rangeName }} has {{ rangeMax }} cards, in the same order as the Study range.</p>
+          <p class="muted small">{{ lvName(range.lv) }} has {{ rangeMax }} cards, in the same order as the Study range.</p>
         </aside>
       </div>
     </template>

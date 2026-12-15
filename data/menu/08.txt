@@ -1,0 +1,75 @@
+# Yakitori
+574|焼き鳥|やきとり|grilled chicken skewers
+575|焼きとん|やきとん|grilled pork skewers
+576|タレ||sweet soy sauce glaze|You will be asked: タレ or 塩?
+577|塩|しお|salt
+578|正肉|しょうにく|plain thigh or breast meat
+579|もも||thigh
+580|むね||breast
+581|ささみ||lean tenderloin
+582|ささみわさび||tenderloin with wasabi
+583|ささみ梅しそ|ささみうめしそ|tenderloin with plum and shiso
+584|ねぎま||thigh and leek
+585|つくね||minced chicken meatball
+586|月見つくね|つきみつくね|meatball with raw egg yolk
+587|皮|かわ|skin
+588|とり皮|とりかわ|chicken skin
+589|手羽|てば|wing
+590|手羽元|てばもと|drumette
+591|手羽中|てばなか|middle of the wing
+592|砂肝|すなぎも|gizzard|Called ずり in Kansai.
+593|ずり||gizzard (Kansai, Kyushu)
+594|レバー||liver
+595|白レバー|しろレバー|fatty white liver
+596|肝|きも|liver
+597|ハツ||heart
+598|こころ||heart (Kansai yakitori)
+599|ハツモト||root of the heart
+600|つなぎ||the vein between heart and liver
+601|ぼんじり||tail
+602|ぼんぼち||tail (another name)
+603|せせり||neck meat
+604|そろばん||neck bone
+605|ソリ||oyster of the thigh|Short for ソリレス.
+606|ソリレス||oyster of the thigh
+607|ふりそで||meat between breast and wing
+608|はらみ||diaphragm (skirt)
+609|ヤゲン||breastbone cartilage
+610|やげん軟骨|やげんなんこつ|breastbone cartilage
+611|膝軟骨|ひざなんこつ|knee cartilage
+612|げんこつ||knee cartilage; pork knuckle bone
+613|ペタ||skin near the tail
+614|背肝|せぎも|kidney
+615|ちょうちん||unlaid egg yolk with its tube
+616|きんかん||unlaid egg yolk; also kumquat
+617|とさか||comb
+618|食道|しょくどう|gullet
+619|さえずり||chicken windpipe; also whale tongue
+620|おたふく||thymus
+621|うずら||quail egg
+622|うずらの卵|うずらのたまご|quail egg
+623|豚バラ|ぶたバラ|pork belly
+624|豚バラ串|ぶたバラぐし|pork belly skewer
+625|カシラ||pork head and cheek meat
+626|シロ||pork intestine
+627|ガツ||pork stomach
+628|タン||tongue
+629|チレ||spleen
+630|ナンコツ||cartilage
+631|アスパラ巻き|アスパラまき|asparagus wrapped in pork
+632|トマト巻き|トマトまき|tomato wrapped in pork
+633|エノキ巻き|エノキまき|enoki mushrooms wrapped in pork
+634|しそ巻き|しそまき|wrapped in shiso
+635|チーズ巻き|チーズまき|cheese wrapped in pork
+636|ししとう||small mild green pepper
+637|椎茸串|しいたけぐし|shiitake skewer
+638|長ねぎ|ながねぎ|long leek
+639|銀杏|ぎんなん|ginkgo nuts|The tree, with the same kanji, is いちょう.
+640|焼き鳥盛り合わせ|やきとりもりあわせ|assorted skewers
+641|串盛り|くしもり|skewer platter
+642|親鶏|おやどり|mature hen, chewy and strong
+643|若鶏|わかどり|young chicken
+644|鶏わさ|とりわさ|barely cooked chicken with wasabi
+645|鶏皮ポン酢|とりかわポンず|chicken skin with ponzu
+646|鶏スープ|とりスープ|chicken broth
+647|そぼろ丼|そぼろどん|minced chicken over rice

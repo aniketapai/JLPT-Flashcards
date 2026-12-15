@@ -61,6 +61,26 @@ class _NameDialogState extends State<_NameDialog> {
   }
 }
 
+/// The bookmark on a study card: adds it to the Reading or Meaning collection, whichever is being studied,
+/// or takes it out. The snackbar offers the full picker.
+void quickCollect(BuildContext context, VocabCard card) {
+  final nav = Navigator.of(context); // outlives the card, which is replaced when it is graded
+  final r = AppStore.instance.quickAdd(card.id);
+  ScaffoldMessenger.of(context)
+    ..hideCurrentSnackBar()
+    ..showSnackBar(SnackBar(
+      duration: const Duration(seconds: 3),
+      persist: false,
+      content: Text('${r.added ? 'Added to' : 'Removed from'} “${r.collection.name}”'),
+      action: SnackBarAction(
+        label: 'Other…',
+        onPressed: () {
+          if (nav.mounted) showCollectionPicker(nav.context, card);
+        },
+      ),
+    ));
+}
+
 /// Bottom sheet that lets the user put [card] into (or take it out of) any of their collections,
 /// or make a new collection with it.
 Future<void> showCollectionPicker(BuildContext context, VocabCard card) {
@@ -128,7 +148,7 @@ class _CollectionPicker extends StatelessWidget {
                               value: c.ids.contains(card.id),
                               onChanged: (v) => store.setInCollection(c, card.id, v ?? false),
                               title: Text(c.name),
-                              subtitle: Text('${c.ids.length} word${c.ids.length == 1 ? '' : 's'}'),
+                              subtitle: Text('${modes[c.kind]} · ${c.ids.length} word${c.ids.length == 1 ? '' : 's'}'),
                               controlAffinity: ListTileControlAffinity.trailing,
                             ),
                         ],

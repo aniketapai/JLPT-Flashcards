@@ -81,7 +81,7 @@ class _CollectionCard extends StatelessWidget {
     final store = AppStore.instance;
     final p = context.pal;
     final c = collection;
-    final t = store.tally(c.ids);
+    final t = store.tally(c.ids, c.kind);
     final preview = c.ids.take(6).map((id) => store.byId[id]?.word).whereType<String>().join('  ');
     final active = store.settings.deck == c.id;
 
@@ -110,7 +110,7 @@ class _CollectionCard extends StatelessWidget {
                         style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600)),
                     const SizedBox(height: 2),
                     Text(
-                      '${c.ids.length} word${c.ids.length == 1 ? '' : 's'}${active ? ' · studying now' : ''}',
+                      '${modes[c.kind]} · ${c.ids.length} word${c.ids.length == 1 ? '' : 's'}${active ? ' · studying now' : ''}',
                       style: TextStyle(fontSize: 12, color: p.muted),
                     ),
                     if (preview.isNotEmpty) ...[
@@ -127,9 +127,9 @@ class _CollectionCard extends StatelessWidget {
               ),
               const SizedBox(width: 8),
               IconButton.filled(
-                tooltip: 'Practise',
+                tooltip: 'Practise ${c.kind}',
                 style: IconButton.styleFrom(backgroundColor: p.fg, foregroundColor: p.bg),
-                onPressed: c.ids.isEmpty ? null : () => store.practiceCollection(c),
+                onPressed: t.good + t.bad + t.fresh == 0 ? null : () => store.practiceCollection(c),
                 icon: const Icon(Icons.play_arrow_rounded),
               ),
             ],

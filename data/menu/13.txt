@@ -1,0 +1,65 @@
+# Meat
+1007|肉|にく|meat
+1008|肉料理|にくりょうり|meat dishes
+1009|豚肉|ぶたにく|pork
+1010|黒豚|くろぶた|Berkshire-type black pork
+1011|三元豚|さんげんとん|three-breed crossbred pork
+1012|銘柄豚|めいがらぶた|branded pork
+1013|豚|ぶた|pig, pork|Read とん in compounds: 豚カツ, 豚骨, 豚汁.
+1014|牛|ぎゅう|beef
+1015|鶏|とり|chicken
+1016|鶏肉|とりにく|chicken meat
+1017|鶏もも肉|とりももにく|chicken thigh
+1018|鶏むね肉|とりむねにく|chicken breast
+1019|挽肉|ひきにく|minced meat|Also ひき肉.
+1020|合挽き|あいびき|mixed beef and pork mince
+1021|羊肉|ひつじにく|mutton, lamb|Also ようにく.
+1022|ラム||lamb
+1023|ラムチョップ||lamb chop
+1024|マトン||mutton
+1025|馬肉|ばにく|horse meat
+1026|桜肉|さくらにく|horse meat ("cherry blossom meat")
+1027|鹿肉|しかにく|venison
+1028|紅葉|もみじ|venison ("autumn leaves")|Also chicken feet.
+1029|猪肉|ししにく|wild boar|Also いのししにく.
+1030|牡丹|ぼたん|wild boar ("peony")|牡丹鍋 is boar hotpot.
+1031|鴨|かも|duck
+1032|合鴨|あいがも|crossbred duck
+1033|鴨ロース|かもロース|duck breast
+1034|家鴨|あひる|domestic duck
+1035|軍鶏|しゃも|gamecock chicken, firm and rich
+1036|名古屋コーチン|なごやコーチン|prized chicken from Nagoya
+1037|比内地鶏|ひないじどり|prized chicken from Akita
+1038|さつま地鶏|さつまじどり|prized chicken from Kagoshima
+1039|雉|きじ|pheasant
+1040|七面鳥|しちめんちょう|turkey
+1041|熊肉|くまにく|bear meat
+1042|ジビエ||game
+1043|スッポン||softshell turtle|Also 鼈.
+1044|蛙|かえる|frog
+1045|バラ肉|バラにく|belly
+1046|肩肉|かたにく|shoulder
+1047|三枚肉|さんまいにく|pork belly (Okinawan, Kansai)
+1048|スペアリブ||spare ribs
+1049|豚足|とんそく|pig's trotters
+1050|ミミガー||pig's ears (Okinawa)
+1051|モツ||offal
+1052|内臓|ないぞう|innards
+1053|生ハム|なまハム|cured ham
+1054|ハム||ham
+1055|ベーコン||bacon
+1056|ソーセージ||sausage
+1057|ウインナー||small sausages
+1058|チャーシュー||braised or roast pork
+1059|焼豚|やきぶた|roast pork|Also read チャーシュー.
+1060|蒸し鶏|むしどり|steamed chicken
+1061|白レバーパテ|しろレバーパテ|chicken liver pâté
+1062|ローストビーフ||roast beef
+1063|ステーキ||steak
+1064|サイコロステーキ||diced steak
+1065|牛たたき|ぎゅうたたき|seared rare beef
+1066|牛刺し|ぎゅうさし|raw beef
+1067|肉寿司|にくずし|sushi topped with meat
+1068|代替肉|だいたいにく|meat substitute
+1069|骨付き|ほねつき|on the bone
+1070|骨付き鳥|ほねつきどり|roast chicken leg from Kagawa

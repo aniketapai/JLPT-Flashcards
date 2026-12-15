@@ -1,0 +1,59 @@
+# Tempura & Fried
+1458|天ぷら|てんぷら|tempura
+1459|天ぷら盛り合わせ|てんぷらもりあわせ|assorted tempura
+1460|天盛り|てんもり|tempura platter
+1461|野菜天ぷら|やさいてんぷら|vegetable tempura
+1462|海老天|えびてん|prawn tempura
+1463|穴子天|あなごてん|sea eel tempura
+1464|鱚天|きすてん|whiting tempura
+1465|いか天|いかてん|squid tempura
+1466|とり天|とりてん|chicken tempura from Oita
+1467|ちくわ天|ちくわてん|fish cake tube tempura
+1468|大葉天|おおばてん|shiso leaf tempura
+1469|さつまいも天|さつまいもてん|sweet potato tempura
+1470|半熟卵天|はんじゅくたまごてん|soft-boiled egg tempura
+1471|桜海老のかき揚げ|さくらえびのかきあげ|pink shrimp fritter
+1472|天つゆ|てんつゆ|tempura dipping sauce
+1473|抹茶塩|まっちゃじお|green tea salt
+1474|藻塩|もしお|seaweed salt
+1475|岩塩|がんえん|rock salt
+1476|衣|ころも|batter, coating|Elsewhere it means clothing.
+1477|とんかつ||breaded pork cutlet|Also 豚カツ, トンカツ.
+1478|ロースカツ||loin cutlet, with a fat edge
+1479|ヒレカツ||fillet cutlet, lean
+1480|上ロースカツ|じょうロースカツ|better-grade loin cutlet
+1481|厚切りロースカツ|あつぎりロースカツ|thick-cut loin cutlet
+1482|チーズカツ||cutlet with cheese
+1483|味噌カツ|みそカツ|cutlet with red miso sauce (Nagoya)
+1484|カツカレー||curry with a cutlet
+1485|チキンカツ||chicken cutlet
+1486|牛カツ|ぎゅうカツ|beef cutlet
+1487|串カツ|くしカツ|breaded skewers (Osaka)
+1488|二度漬け禁止|にどづけきんし|no double dipping|The rule at kushikatsu shops with a shared sauce tub.
+1489|海老フライ|えびフライ|breaded prawn
+1490|イカフライ||breaded squid
+1491|白身魚フライ|しろみざかなフライ|breaded white fish
+1492|ホタテフライ||breaded scallop
+1493|帆立フライ|ほたてフライ|breaded scallop
+1494|ミックスフライ||mixed breaded seafood
+1495|盛り合わせフライ|もりあわせフライ|mixed fry platter
+1496|フライ||breaded and deep-fried
+1497|カツ||breaded cutlet
+1498|カニクリームコロッケ||creamy crab croquette
+1499|牛肉コロッケ|ぎゅうにくコロッケ|beef croquette
+1500|かぼちゃコロッケ||pumpkin croquette
+1501|ザンギ||fried chicken from Hokkaido
+1502|山賊焼き|さんぞくやき|big fried chicken thigh from Nagano
+1503|フライドチキン||fried chicken (American style)
+1504|ナゲット||nuggets
+1505|キャベツ千切り|キャベツせんぎり|shredded cabbage
+1506|タルタルソース||tartare sauce
+1507|とんかつソース||thick sweet-sour sauce
+1508|ウスターソース||Worcestershire-style sauce
+1509|中濃ソース|ちゅうのうソース|medium-thick brown sauce
+1510|パン粉|パンこ|breadcrumbs
+1511|小麦粉|こむぎこ|wheat flour
+1512|片栗粉|かたくりこ|potato starch
+1513|揚げたて|あげたて|just fried
+1514|焼きたて|やきたて|freshly baked or grilled
+1515|炊きたて|たきたて|freshly cooked (rice)

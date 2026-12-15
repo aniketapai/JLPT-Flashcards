@@ -1,0 +1,95 @@
+# Rice & Set Meals
+1191|ご飯|ごはん|cooked rice; meal
+1192|白飯|しろめし|plain white rice|Also はくはん.
+1193|ライス||rice (on a plate)
+1194|白米|はくまい|white rice
+1195|玄米|げんまい|brown rice
+1196|雑穀米|ざっこくまい|mixed-grain rice
+1197|麦飯|むぎめし|rice with barley
+1198|麦とろ|むぎとろ|barley rice with grated yam
+1199|とろろご飯|とろろごはん|rice with grated yam
+1200|炊き込みご飯|たきこみごはん|rice cooked with ingredients
+1201|釜飯|かまめし|rice cooked in its own small pot
+1202|土鍋ご飯|どなべごはん|rice cooked in a clay pot
+1203|五目ご飯|ごもくごはん|rice cooked with five ingredients
+1204|筍ご飯|たけのこごはん|bamboo shoot rice
+1205|松茸ご飯|まつたけごはん|matsutake rice
+1206|栗ご飯|くりごはん|chestnut rice
+1207|鯛飯|たいめし|sea bream rice
+1208|深川飯|ふかがわめし|clam rice from Tokyo
+1209|鶏飯|けいはん|chicken rice in broth from Amami|Elsewhere とりめし: chicken cooked with rice.
+1210|赤飯|せきはん|rice with red beans, for celebrations
+1211|お粥|おかゆ|rice porridge
+1212|七草粥|ななくさがゆ|porridge with seven spring herbs
+1213|丼|どんぶり|rice bowl|どん when it ends a word: 牛丼, 天丼.
+1214|丼物|どんぶりもの|rice bowls
+1215|牛丼|ぎゅうどん|beef over rice
+1216|豚丼|ぶたどん|pork over rice
+1217|親子丼|おやこどん|chicken and egg over rice|"Parent and child".
+1218|他人丼|たにんどん|beef or pork with egg over rice|"Strangers".
+1219|カツ丼|カツどん|pork cutlet and egg over rice
+1220|ソースカツ丼|ソースカツどん|cutlet with sauce over rice
+1221|天丼|てんどん|tempura over rice
+1222|上天丼|じょうてんどん|better-grade tempura bowl
+1223|海鮮丼|かいせんどん|raw seafood over rice
+1224|鉄火丼|てっかどん|raw tuna over rice
+1225|漬け丼|づけどん|soy-marinated fish over rice
+1226|まぐろ丼|まぐろどん|tuna over rice
+1227|ネギトロ丼|ネギトロどん|minced fatty tuna over rice
+1228|サーモン丼|サーモンどん|salmon over rice
+1229|いくら丼|いくらどん|salmon roe over rice
+1230|うに丼|うにどん|sea urchin over rice
+1231|うにいくら丼|うにいくらどん|sea urchin and salmon roe over rice
+1232|しらす丼|しらすどん|baby sardines over rice
+1233|鰻丼|うなどん|eel over rice
+1234|鰻重|うなじゅう|eel over rice in a lacquer box
+1235|ひつまぶし||Nagoya eel rice eaten three ways
+1236|肝吸い|きもすい|clear soup with eel liver
+1237|うまき||eel rolled in omelette
+1238|う巻き|うまき|eel rolled in omelette
+1239|うざく||eel and cucumber in vinegar
+1240|穴子丼|あなごどん|sea eel over rice
+1241|中華丼|ちゅうかどん|Chinese-style vegetables over rice
+1242|天津飯|てんしんはん|crab omelette over rice
+1243|木の葉丼|このはどん|fish cake and egg over rice (Kansai)
+1244|きじ丼|きじどん|grilled chicken over rice
+1245|焼き鳥丼|やきとりどん|yakitori over rice
+1246|ステーキ丼|ステーキどん|steak over rice
+1247|ローストビーフ丼|ローストビーフどん|roast beef over rice
+1248|スタミナ丼|スタミナどん|garlicky pork over rice
+1249|三色丼|さんしょくどん|three-colour rice bowl
+1250|玉丼|たまどん|egg over rice
+1251|つゆだく||with extra sauce
+1252|つゆ抜き|つゆぬき|without sauce
+1253|ねぎ多め|ねぎおおめ|extra leek
+1254|温玉|おんたま|soft-cooked egg (short)
+1255|温泉卵|おんせんたまご|soft-cooked egg
+1256|生卵|なまたまご|raw egg
+1257|焼き魚定食|やきざかなていしょく|grilled fish set
+1258|刺身定食|さしみていしょく|sashimi set
+1259|唐揚げ定食|からあげていしょく|fried chicken set
+1260|生姜焼き|しょうがやき|pork fried with ginger
+1261|生姜焼き定食|しょうがやきていしょく|ginger pork set
+1262|日替わり定食|ひがわりていしょく|set meal of the day
+1263|日替わりランチ|ひがわりランチ|lunch of the day
+1264|鯖塩焼き定食|さばしおやきていしょく|salt-grilled mackerel set
+1265|とんかつ定食|とんかつていしょく|pork cutlet set
+1266|ミックスフライ定食|ミックスフライていしょく|mixed fry set
+1267|野菜炒め定食|やさいいためていしょく|fried vegetables set
+1268|ハンバーグ定食|ハンバーグていしょく|hamburger steak set
+1269|朝定食|あさていしょく|breakfast set
+1270|小鉢|こばち|small side dish
+1271|副菜|ふくさい|side dish
+1272|主菜|しゅさい|main dish
+1273|惣菜|そうざい|ready-made side dishes
+1274|おかず||dishes eaten with rice
+1275|おばんざい||Kyoto home-style dishes
+1276|弁当|べんとう|boxed meal
+1277|幕の内弁当|まくのうちべんとう|classic mixed boxed meal
+1278|松花堂弁当|しょうかどうべんとう|elegant four-compartment box
+1279|海苔弁|のりべん|rice box topped with seaweed and fried fish
+1280|駅弁|えきべん|station boxed meal
+1281|重箱|じゅうばこ|tiered lacquer box
+1282|お重|おじゅう|food over rice in a lacquer box
+1283|ふりかけ||dry seasoning for rice
+1284|生卵付き|なまたまごつき|with a raw egg

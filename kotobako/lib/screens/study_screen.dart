@@ -36,7 +36,7 @@ class StudyScreen extends StatelessWidget {
                     ? _Mode.back
                     : _Mode.front;
         final dir = card == null ? store.settings.dir : store.dirFor(card);
-        final key = '${mode.name}:${card?.id}:$dir:${s?.seen}';
+        final key = '${store.settings.study}:${mode.name}:${card?.id}:$dir:${s?.seen}';
 
         return CallbackShortcuts(
           bindings: {
@@ -52,19 +52,21 @@ class StudyScreen extends StatelessWidget {
             const SingleActivator(LogicalKeyboardKey.keyR): store.toggleRom,
             const SingleActivator(LogicalKeyboardKey.keyU): store.toggleSentKanji,
             const SingleActivator(LogicalKeyboardKey.keyK): () =>
-                store.setMode(store.settings.mode == 'kanji' ? 'words' : 'kanji'),
+                store.setMode(store.reading ? 'meaning' : 'reading'),
             const SingleActivator(LogicalKeyboardKey.digit5): () => store.setLevel(5),
             const SingleActivator(LogicalKeyboardKey.digit4): () => store.setLevel(4),
             const SingleActivator(LogicalKeyboardKey.digit3): () => store.setLevel(3),
+            const SingleActivator(LogicalKeyboardKey.digit0): () => store.setLevel(menuLv),
             const SingleActivator(LogicalKeyboardKey.digit2): () => store.grade(true),
             const SingleActivator(LogicalKeyboardKey.digit1): () => store.grade(false),
             const SingleActivator(LogicalKeyboardKey.keyD): () {
+              if (store.reading) return; // always from the Japanese
               const order = ['jp', 'en', 'mix'];
               store.setDir(order[(order.indexOf(store.settings.dir) + 1) % 3]);
             },
             const SingleActivator(LogicalKeyboardKey.keyB): () {
               final c = store.current;
-              if (c != null) showCollectionPicker(context, c);
+              if (c != null) quickCollect(context, c);
             },
             const SingleActivator(LogicalKeyboardKey.keyN): () => store.startSession(),
             const SingleActivator(LogicalKeyboardKey.keyM): store.practiceMissed,
@@ -165,18 +167,30 @@ class _TopBar extends StatelessWidget {
             ),
           ),
           TextButton(
-            onPressed: () {
-              const order = ['jp', 'en', 'mix'];
-              final next = order[(order.indexOf(store.settings.dir) + 1) % 3];
-              store.setDir(next);
-            },
+            onPressed: () => store.setMode(store.reading ? 'meaning' : 'reading'),
             style: TextButton.styleFrom(
               side: BorderSide(color: p.line),
               shape: const StadiumBorder(),
               padding: const EdgeInsets.symmetric(horizontal: 12),
             ),
-            child: Text(_dirLabels[store.settings.dir]!, style: const TextStyle(fontSize: 13)),
+            child: Text(modes[store.settings.study]!, style: const TextStyle(fontSize: 13)),
           ),
+          if (!store.reading) ...[
+            const SizedBox(width: 6),
+            TextButton(
+              onPressed: () {
+                const order = ['jp', 'en', 'mix'];
+                final next = order[(order.indexOf(store.settings.dir) + 1) % 3];
+                store.setDir(next);
+              },
+              style: TextButton.styleFrom(
+                side: BorderSide(color: p.line),
+                shape: const StadiumBorder(),
+                padding: const EdgeInsets.symmetric(horizontal: 12),
+              ),
+              child: Text(_dirLabels[store.settings.dir]!, style: const TextStyle(fontSize: 13)),
+            ),
+          ],
           IconButton(
             tooltip: 'Study options',
             onPressed: () => showStudyOptions(context),
@@ -338,7 +352,7 @@ class _Meta extends StatelessWidget {
   Widget build(BuildContext context) {
     final p = context.pal;
     final store = AppStore.instance;
-    final saved = store.inAnyCollection(card.id);
+    final saved = store.quickCollection?.ids.contains(card.id) ?? false;
     final style = TextStyle(fontSize: 11, color: p.muted, letterSpacing: .6);
     return Padding(
       padding: const EdgeInsets.fromLTRB(18, 6, 4, 0),
@@ -348,12 +362,12 @@ class _Meta extends StatelessWidget {
           const SizedBox(width: 6),
           StatusMark(store.status(card.id), size: 11),
           const SizedBox(width: 6),
-          Text(dir == 'jp' ? 'JP → EN' : 'EN → JP', style: style),
+          Text(store.reading ? 'Reading' : (dir == 'jp' ? 'JP → EN' : 'EN → JP'), style: style),
           const Spacer(),
           IconButton(
-            tooltip: 'Add to collection',
+            tooltip: saved ? 'Remove from ${store.settings.study} collection' : 'Add to ${store.settings.study} collection',
             visualDensity: VisualDensity.compact,
-            onPressed: () => showCollectionPicker(context, card),
+            onPressed: () => quickCollect(context, card),
             icon: Icon(saved ? Icons.bookmark : Icons.bookmark_add_outlined, color: saved ? p.fg : p.muted),
           ),
         ],
@@ -389,21 +403,15 @@ class _FrontFace extends StatelessWidget {
     final store = AppStore.instance;
     final width = MediaQuery.sizeOf(context).width;
     final big = jp(size: width < 600 ? 60 : 76, weight: FontWeight.w500);
-    // kanji cards are studied through words: the front shows the key word (the easiest one) as well
-    final key = card.isKanji ? store.kanjiWords(card).firstOrNull : null;
     final String hint;
     final List<Widget> body;
     if (dir == 'jp') {
-      hint = card.isKanji ? 'Read the word · meaning? · tap to flip' : 'Meaning? · tap to flip';
+      hint = store.reading ? 'How do you read it? · tap to flip' : 'Meaning? · tap to flip';
       body = [
         FittedBox(fit: BoxFit.scaleDown, child: KanjiText(card.word, style: big)),
-        if (key != null) ...[
-          const SizedBox(height: 10),
-          KanjiText(key.word, style: jp(size: 26), mark: card.word),
-        ],
       ];
     } else {
-      hint = card.isKanji ? 'Which kanji? · tap to flip' : 'Japanese? · tap to flip';
+      hint = 'Japanese? · tap to flip';
       body = [
         Text(
           card.en,
@@ -411,10 +419,7 @@ class _FrontFace extends StatelessWidget {
           style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w500, height: 1.3),
         ),
         const SizedBox(height: 10),
-        if (key != null)
-          Text('as in “${key.en}”', textAlign: TextAlign.center, style: TextStyle(fontSize: 13, color: p.muted))
-        else
-          _Pos(card.pos),
+        _Pos(card.pos),
       ];
     }
     return Column(
@@ -453,7 +458,7 @@ class _BackFaceState extends State<_BackFace> {
   int _sel = -1;
 
   /// Example sentence with furigana, romaji, translation and its toggles.
-  List<Widget> _sentence(Example ex, {bool selectable = true}) {
+  List<Widget> _sentence(Example ex) {
     final p = context.pal;
     final store = AppStore.instance;
     final st = store.settings;
@@ -463,13 +468,11 @@ class _BackFaceState extends State<_BackFace> {
         size: 22,
         showRuby: st.furi,
         klv: st.sentKanji,
-        selected: selectable ? _sel : -1,
-        onTap: selectable
-            ? (i) {
-                setState(() => _sel = i);
-                if (i >= 0) Tts.speak(ex.tokens[i].w);
-              }
-            : null,
+        selected: _sel,
+        onTap: (i) {
+          setState(() => _sel = i);
+          if (i >= 0) Tts.speak(ex.tokens[i].w);
+        },
       ),
       if (st.rom) ...[
         const SizedBox(height: 4),
@@ -544,9 +547,7 @@ class _BackFaceState extends State<_BackFace> {
   }
 
   @override
-  Widget build(BuildContext context) => widget.card.isKanji ? _kanjiBack() : _wordBack();
-
-  Widget _wordBack() {
+  Widget build(BuildContext context) {
     final p = context.pal;
     final card = widget.card;
     final ex = card.ex;
@@ -568,7 +569,8 @@ class _BackFaceState extends State<_BackFace> {
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(card.kana, style: jp(size: 20)),
+                // in reading mode this is the answer
+                Text(card.kana, style: jp(size: AppStore.instance.reading ? 30 : 20)),
                 Text(card.romaji, style: TextStyle(fontSize: 14, color: p.muted)),
               ],
             ),
@@ -583,18 +585,26 @@ class _BackFaceState extends State<_BackFace> {
           crossAxisAlignment: WrapCrossAlignment.center,
           children: [_Pos(card.pos), const KanjiLegend()],
         ),
-        const SizedBox(height: 20),
-        Divider(color: p.line),
-        const SizedBox(height: 16),
-        Text('EXAMPLE', style: label),
-        const SizedBox(height: 8),
+        if (card.note != null) ...[
+          const SizedBox(height: 10),
+          Text(card.note!, style: TextStyle(fontSize: 14, height: 1.5, color: p.muted)),
+        ],
+        if (card.parts.isNotEmpty) ...[const SizedBox(height: 14), _Parts(card.parts)],
+        // a menu word without a sample line just leaves this out
+        if (ex != null || card.lv != menuLv) ...[
+          const SizedBox(height: 20),
+          Divider(color: p.line),
+          const SizedBox(height: 16),
+          Text(card.lv == menuLv ? 'ON A MENU' : 'EXAMPLE', style: label),
+          const SizedBox(height: 8),
+        ],
         if (ex != null)
           ..._sentence(ex)
         else if (card.src != null) ...[
           Text(card.src!.ja, style: jp(size: 20, height: 1.8)),
           const SizedBox(height: 6),
           Text(card.src!.en, style: const TextStyle(fontSize: 15)),
-        ] else
+        ] else if (card.lv != menuLv)
           Text('No example sentence yet.', style: TextStyle(fontSize: 13, color: p.muted)),
       ],
     );
@@ -624,113 +634,55 @@ class _BackFaceState extends State<_BackFace> {
     return _layout(main, words);
   }
 
-  Widget _kanjiBack() {
-    final p = context.pal;
-    final store = AppStore.instance;
-    final card = widget.card;
-    final k = card.kanji!;
-    final kWords = store.kanjiWords(card);
-    final key = kWords.firstOrNull;
-    final withEx = kWords.where((w) => w.ex != null).firstOrNull; // example: the first word that has one
-    final label = TextStyle(fontSize: 11, color: p.muted, letterSpacing: .8, fontWeight: FontWeight.w500);
+}
 
-    final main = Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+/// What a compound is made of: 豚骨 + 醤油. Tap a part to hear it.
+class _Parts extends StatelessWidget {
+  final List<Token> parts;
+  const _Parts(this.parts);
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.pal;
+    return Wrap(
+      spacing: 8,
+      runSpacing: 8,
+      crossAxisAlignment: WrapCrossAlignment.center,
       children: [
-        Wrap(
-          crossAxisAlignment: WrapCrossAlignment.end,
-          spacing: 16,
-          runSpacing: 4,
-          children: [
-            KanjiText(k.k, style: jp(size: 64, weight: FontWeight.w500, height: 1.2)),
-            if (key != null)
-              GestureDetector(
-                onTap: () => Tts.speak(key.word),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text.rich(TextSpan(children: [
-                      ...kanjiSpans(key.word, jp(size: 20), mark: k.k, markColor: p.hl),
-                      TextSpan(text: ' · ${key.kana}', style: jp(size: 20)),
-                    ])),
-                    Text('${key.romaji} — ${key.en}', style: TextStyle(fontSize: 14, color: p.muted)),
-                  ],
-                ),
+        for (final (i, t) in parts.indexed) ...[
+          if (i > 0) Text('+', style: TextStyle(color: p.muted)),
+          InkWell(
+            borderRadius: BorderRadius.circular(8),
+            onTap: () => Tts.speak(t.w),
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+              decoration: BoxDecoration(border: Border.all(color: p.line), borderRadius: BorderRadius.circular(8)),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  KanjiText(t.w, style: jp(size: 18, height: 1.4)),
+                  Text('${t.r != t.w ? '${t.r} · ' : ''}${t.m}', style: jp(size: 12, color: p.muted)),
+                ],
               ),
-          ],
-        ),
-        const SizedBox(height: 10),
-        Text(card.en, style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w500)),
-        const SizedBox(height: 8),
-        const KanjiLegend(),
-        const SizedBox(height: 8),
-        Wrap(
-          spacing: 16,
-          children: [
-            if (k.on.isNotEmpty)
-              Text.rich(TextSpan(style: TextStyle(fontSize: 13, color: p.muted), children: [
-                const TextSpan(text: 'on: '),
-                TextSpan(text: k.on, style: jp(size: 14, color: p.fg)),
-              ])),
-            if (k.kun.isNotEmpty)
-              Text.rich(TextSpan(style: TextStyle(fontSize: 13, color: p.muted), children: [
-                const TextSpan(text: 'kun: '),
-                TextSpan(text: k.kun, style: jp(size: 14, color: p.fg)),
-              ])),
-          ],
-        ),
-        if (withEx != null) ...[
-          const SizedBox(height: 20),
-          Divider(color: p.line),
-          const SizedBox(height: 16),
-          Text('EXAMPLE · ${withEx.word}', style: label),
-          const SizedBox(height: 8),
-          ..._sentence(withEx.ex!, selectable: false),
+            ),
+          ),
         ],
       ],
     );
-
-    final side = Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Text('WORDS WITH ${k.k} (${kWords.length + k.ex.length}) · tap to hear', style: label),
-        const SizedBox(height: 8),
-        for (final w in kWords)
-          _TokenRow(
-            w: w.word,
-            sub: '${w.kana} · ${w.romaji}',
-            m: w.en,
-            mark: k.k,
-            lv: w.lv,
-            status: store.status(w.id),
-            target: identical(w, key),
-            onTap: () => Tts.speak(w.word),
-          ),
-        for (final w in k.ex)
-          _TokenRow(w: w.w, sub: '${w.r} · ${w.rm}', m: w.m, mark: k.k, onTap: () => Tts.speak(w.w)),
-      ],
-    );
-    return _layout(main, side);
   }
 }
 
-/// A word in a list (sentence breakdown, words with a kanji). Tap to hear it.
+/// A word in the sentence breakdown. Tap to hear it.
 class _TokenRow extends StatelessWidget {
   final String w, sub, m;
-  final String? mark; // kanji to highlight
-  final int? lv; // level tag, for words that are cards
   final bool target, sel;
-  final CardStatus status; // for words that are cards
   final VoidCallback onTap;
   const _TokenRow({
     required this.w,
     required this.sub,
     required this.m,
     required this.onTap,
-    this.mark,
-    this.lv,
-    this.status = CardStatus.fresh,
     this.target = false,
     this.sel = false,
   });
@@ -752,23 +704,18 @@ class _TokenRow extends StatelessWidget {
               children: [
                 ConstrainedBox(
                   constraints: const BoxConstraints(minWidth: 48),
-                  child: KanjiText(w, style: jp(size: 17, height: 1.4, color: statusColor(context, status)), mark: mark),
+                  child: KanjiText(w, style: jp(size: 17, height: 1.4)),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text.rich(TextSpan(children: [
-                        TextSpan(text: sub, style: jp(size: 11, color: p.muted)),
-                        if (lv != null) TextSpan(text: '  N$lv', style: TextStyle(fontSize: 9, color: p.muted)),
-                      ])),
+                      Text(sub, style: jp(size: 11, color: p.muted)),
                       Text(m, style: const TextStyle(fontSize: 13, height: 1.3)),
                     ],
                   ),
                 ),
-                StatusMark(status),
-                const SizedBox(width: 6),
                 Icon(Icons.volume_up_outlined, size: 14, color: p.muted),
               ],
             ),
@@ -813,7 +760,9 @@ class _EmptyFace extends StatelessWidget {
     final col = store.settings.deck == null ? null : store.collectionById(store.settings.deck!);
     final msg = col != null && col.ids.isEmpty
         ? '“${col.name}” has no words yet. Add some from the Dictionary or from any card’s bookmark.'
-        : 'No cards match. Change the deck, range or filter in options.';
+        : store.reading
+            ? 'No words with kanji match. Change the deck, range or filter in options.'
+            : 'No cards match. Change the deck, range or filter in options.';
     return Center(
       child: Padding(
         padding: const EdgeInsets.all(32),

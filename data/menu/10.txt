@@ -1,0 +1,84 @@
+# Shellfish & Crab
+762|貝|かい|shellfish
+763|貝類|かいるい|shellfish (category)
+764|甲殻類|こうかくるい|crustaceans
+765|帆立|ほたて|scallop
+766|帆立バター焼き|ほたてバターやき|scallop grilled with butter
+767|牡蠣|かき|oyster|Fruit 柿 is also かき.
+768|生牡蠣|なまがき|raw oyster
+769|焼き牡蠣|やきがき|grilled oyster
+770|岩牡蠣|いわがき|rock oyster (summer)
+771|牡蠣フライ|かきフライ|breaded fried oysters
+772|蒸し牡蠣|むしがき|steamed oysters
+773|鮑|あわび|abalone
+774|栄螺|さざえ|turban shell
+775|つぶ貝|つぶがい|whelk
+776|赤貝|あかがい|ark shell
+777|青柳|あおやぎ|surf clam
+778|小柱|こばしら|small clam adductor muscle
+779|北寄貝|ほっきがい|surf clam from the north
+780|鳥貝|とりがい|cockle
+781|平貝|たいらがい|pen shell
+782|蛤|はまぐり|hard clam
+783|焼き蛤|やきはまぐり|grilled clams
+784|浅蜊|あさり|short-neck clam
+785|蜆|しじみ|small freshwater clam
+786|しじみ汁|しじみじる|freshwater clam miso soup
+787|馬刀貝|まてがい|razor clam
+788|みる貝|みるがい|geoduck
+789|ムール貝|ムールがい|mussels
+790|ばい貝|ばいがい|ivory shell
+791|車海老|くるまえび|tiger prawn
+792|甘海老|あまえび|sweet raw shrimp
+793|牡丹海老|ぼたんえび|botan shrimp
+794|伊勢海老|いせえび|spiny lobster
+795|桜海老|さくらえび|tiny pink shrimp
+796|白海老|しろえび|glass shrimp from Toyama
+797|芝海老|しばえび|small shrimp for kakiage
+798|大海老|おおえび|large prawn
+799|むき海老|むきえび|peeled prawns
+800|踊り食い|おどりぐい|eaten alive
+801|オマール海老|オマールえび|lobster
+802|蟹|かに|crab
+803|ズワイ蟹|ズワイがに|snow crab
+804|タラバ蟹|タラバがに|king crab
+805|毛蟹|けがに|horsehair crab
+806|松葉蟹|まつばがに|snow crab from San-in
+807|越前蟹|えちぜんがに|snow crab from Fukui
+808|香箱蟹|こうばこがに|female snow crab
+809|渡り蟹|わたりがに|swimming crab
+810|上海蟹|シャンハイがに|Chinese mitten crab
+811|沢蟹|さわがに|tiny river crab
+812|蟹味噌|かにみそ|crab innards|Not miso at all.
+813|蟹味噌甲羅焼き|かにみそこうらやき|crab innards grilled in the shell
+814|蟹足|かにあし|crab legs
+815|カニカマ||imitation crab sticks
+816|槍烏賊|やりいか|spear squid
+817|するめ烏賊|するめいか|Japanese flying squid
+818|障泥烏賊|あおりいか|bigfin reef squid
+819|紋甲烏賊|もんごういか|cuttlefish
+820|蛍烏賊|ほたるいか|firefly squid|Spring, from Toyama.
+821|剣先烏賊|けんさきいか|swordtip squid
+822|げそ||squid legs
+823|いか刺し|いかさし|squid sashimi
+824|いかそうめん||squid cut like thin noodles
+825|たこ刺し|たこさし|octopus sashimi
+826|水蛸|みずだこ|giant octopus
+827|飯蛸|いいだこ|small octopus full of roe
+828|たこぶつ||octopus chunks
+829|うに||sea urchin
+830|生うに|なまうに|fresh sea urchin
+831|馬糞雲丹|ばふんうに|green sea urchin|Yes, the kanji say "horse dung".
+832|いくら||salmon roe
+833|筋子|すじこ|salmon roe still in the sac
+834|とびこ||flying fish roe
+835|子持ち|こもち|with roe
+836|子持ち昆布|こもちこんぶ|kelp with herring roe
+837|キャビア||caviar
+838|魚卵|ぎょらん|fish roe
+839|海ぶどう|うみぶどう|sea grapes, Okinawan seaweed
+840|ホヤ||sea squirt|Also 海鞘.
+841|このわた||salted sea cucumber guts
+842|亀の手|かめのて|goose barnacles
+843|海鮮|かいせん|seafood
+844|海の幸|うみのさち|bounty of the sea

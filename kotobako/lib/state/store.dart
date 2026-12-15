@@ -12,11 +12,16 @@ import '../data/text_utils.dart';
 import '../services/local_db.dart';
 import '../services/tts.dart';
 
-typedef _Deck = ({List<VocabCard> cards, List<VocabCard> kanji, Map<String, int> kanjiLevel});
+typedef _Deck = ({
+  List<VocabCard> cards,
+  List<VocabCard> kanji,
+  Map<String, int> kanjiLevel,
+  Map<int, List<DeckSection>> sections,
+});
 
 final _tilde = RegExp(r'[～〜]');
 
-/// A kanji card, shaped like a word card: word = the kanji, kana = its on and kun readings.
+/// A kanji (looked up in the dictionary, never studied), shaped like a word card: word = the kanji, kana = its on and kun readings.
 VocabCard _kanjiCard(Map<String, dynamic> j) {
   final on = (j['on'] ?? '') as String;
   final kun = (j['kun'] ?? '') as String;
@@ -48,12 +53,21 @@ _Deck _parseDeck(String raw) {
     cards: [for (final c in j['cards'] as List) VocabCard.fromJson(c as Map<String, dynamic>)],
     kanji: [for (final k in (j['kanji'] ?? []) as List) _kanjiCard(k as Map<String, dynamic>)],
     kanjiLevel: {for (final e in ((j['kanjiLevel'] ?? {}) as Map).entries) e.key as String: e.value as int},
+    sections: {
+      for (final l in (j['levels'] ?? []) as List)
+        l['lv'] as int: [
+          for (final s in (l['sections'] ?? []) as List)
+            (name: s['name'] as String, from: s['from'] as int, to: s['to'] as int),
+        ],
+    },
   );
 }
 
-/// JLPT levels in the deck, easiest first.
-const levels = [5, 4, 3];
-const modes = {'words': 'Words', 'kanji': 'Kanji'};
+/// JLPT levels in the deck, easiest first, then the Menu deck.
+const levels = [5, 4, 3, menuLv];
+
+/// Two ways to study a word: its meaning (either direction), or the reading of its kanji (always from Japanese).
+const modes = {'meaning': 'Meaning', 'reading': 'Reading'};
 
 /// How far a card has got: never graded, or last graded Good / Bad.
 enum CardStatus { fresh, good, bad }
@@ -63,49 +77,73 @@ enum CardStatus { fresh, good, bad }
 class AppStore extends ChangeNotifier {
   static late AppStore instance;
 
-  final List<VocabCard> cards; // vocabulary, N5 then N4 then N3
-  final List<VocabCard> kanji; // kanji cards, same order
-  final Map<int, VocabCard> byId;
+  final List<VocabCard> cards; // vocabulary, N5 then N4 then N3, then menu words
+  final List<VocabCard> kanji; // only looked up in the dictionary, with their JLPT level
+  final Map<int, VocabCard> byId; // words
+  final Map<int, VocabCard> kanjiById;
   late final Dictionary dict = Dictionary.build(cards, kanji);
   final LocalDb db;
-  late final Map<String, Map<int, List<VocabCard>>> _pools = {
-    'words': {for (final lv in levels) lv: cards.where((c) => c.lv == lv).toList()},
-    'kanji': {for (final lv in levels) lv: kanji.where((c) => c.lv == lv).toList()},
+  final Map<int, List<DeckSection>> _sections;
+  late final Map<int, List<VocabCard>> _pools = {
+    for (final lv in levels) lv: cards.where((c) => c.lv == lv).toList(),
   };
 
   Settings settings;
-  final Map<int, CardStat> stats;
+  // Meaning and reading are graded separately: knowing what a word means is not knowing how to read it.
+  final Map<int, CardStat> stats; // meaning
+  final Map<int, CardStat> readStats; // reading
   final List<Collection> collections;
   Session? session;
+  ({String mode, Session session})? _parked; // the other mode's session, picked up again on switching back
   bool flipped = false;
   int tab = 0; // 0 study · 1 dictionary · 2 collections
   final List<String> _history = []; // undo snapshots (not persisted)
   final _rand = Random();
 
-  /// Cards in the current level and mode (the range slider's maximum).
-  int get n => levelSize(settings.lv, settings.mode);
-  int levelSize(int lv, [String mode = 'words']) => _pools[mode]?[lv]?.length ?? 0;
+  /// Cards in the current level (the range slider's maximum).
+  int get n => levelSize(settings.lv);
+  int levelSize(int lv) => _pools[lv]?.length ?? 0;
 
-  /// Card ids of level [lv] (words or kanji), numbers [from]..[to] (1-based, inclusive).
-  List<int> levelIds(int lv, int from, int to, [String mode = 'words']) {
-    final pool = _pools[mode]?[lv] ?? const <VocabCard>[];
+  /// The current level's named parts (empty for the JLPT levels).
+  List<DeckSection> get sections => _sections[settings.lv] ?? const [];
+
+  /// Card ids of level [lv], numbers [from]..[to] (1-based, inclusive).
+  List<int> levelIds(int lv, int from, int to) {
+    final pool = _pools[lv] ?? const <VocabCard>[];
     return [for (final c in pool.sublist(min(from - 1, pool.length), min(to, pool.length))) c.id];
   }
+
   bool get canUndo => _history.isNotEmpty;
 
-  AppStore._(this.cards, this.kanji, this.db, this.settings, this.stats, this.collections, this.session)
-      : byId = {for (final c in cards) c.id: c, for (final k in kanji) k.id: k};
+  bool get reading => settings.study == 'reading';
+  Map<int, CardStat> statsOf(String mode) => mode == 'reading' ? readStats : stats;
 
-  CardStatus status(int id) {
-    final st = stats[id];
+  /// Whether a word can be studied in [mode] (default: the current one). A word written in kana only has
+  /// no kanji reading to practise (menu words like あり〼 and 〆 do need one).
+  bool canStudy(int id, [String? mode]) {
+    final c = byId[id];
+    return c != null && ((mode ?? settings.study) != 'reading' || hasKanji(c.word) || (c.lv == menuLv && c.kana != c.word));
+  }
+
+  AppStore._(this.cards, this.kanji, this._sections, this.db, this.settings, this.stats, this.readStats, this.collections, this.session)
+      : byId = {for (final c in cards) c.id: c},
+        kanjiById = {for (final k in kanji) k.id: k};
+
+  /// Status in [mode] (default: the current one).
+  CardStatus status(int id, [String? mode]) {
+    final st = statsOf(mode ?? settings.study)[id];
     return st == null ? CardStatus.fresh : (st.last == 'b' ? CardStatus.bad : CardStatus.good);
   }
 
+  /// Meaning and reading together: a miss on either one counts.
+  CardStatus wordStatus(int id) => _worst([for (final m in modes.keys) status(id, m)]);
+
   /// A dictionary entry's status: a word in two levels has two cards, and a miss on either one counts.
-  CardStatus entryStatus(DictEntry e) {
+  CardStatus entryStatus(DictEntry e) => e.kanji ? CardStatus.fresh : _worst(e.cards.map(wordStatus));
+
+  static CardStatus _worst(Iterable<CardStatus> all) {
     var s = CardStatus.fresh;
-    for (final id in e.cards) {
-      final x = status(id);
+    for (final x in all) {
       if (x == CardStatus.bad) return x;
       if (x == CardStatus.good) s = x;
     }
@@ -113,9 +151,9 @@ class AppStore extends ChangeNotifier {
   }
 
   /// "N4 #12" or "N5 kanji #3".
-  static String cardLabel(VocabCard c) => 'N${c.lv}${c.isKanji ? ' kanji' : ''} #${c.no}';
+  static String cardLabel(VocabCard c) => '${lvName(c.lv)}${c.isKanji ? ' kanji' : ''} #${c.no}';
 
-  /// The vocabulary cards a kanji card is studied through (easiest first).
+  /// The vocabulary cards that use a kanji (easiest first).
   List<VocabCard> kanjiWords(VocabCard k) => [
         for (final id in k.kanji?.vocab ?? const <int>[])
           if (byId[id] != null) byId[id]!,
@@ -132,29 +170,49 @@ class AppStore extends ChangeNotifier {
     } catch (_) {}
 
     Settings settings = Settings();
-    final stats = <int, CardStat>{};
+    final stats = <int, CardStat>{}, readStats = <int, CardStat>{};
     final cols = <Collection>[];
     Session? session;
+    ({String mode, Session session})? parked;
     try {
       if (saved['settings'] is Map) settings = Settings.fromJson(saved['settings'] as Map<String, dynamic>);
       for (final e in ((saved['stats'] ?? {}) as Map).entries) {
         stats[int.parse(e.key as String)] = CardStat.fromJson(e.value as Map<String, dynamic>);
       }
+      for (final e in ((saved['readStats'] ?? {}) as Map).entries) {
+        readStats[int.parse(e.key as String)] = CardStat.fromJson(e.value as Map<String, dynamic>);
+      }
       for (final c in (saved['collections'] ?? []) as List) {
         cols.add(Collection.fromJson(c as Map<String, dynamic>));
       }
       if (saved['session'] is Map) session = Session.fromJson(saved['session'] as Map<String, dynamic>);
+      if (saved['parked'] case {'mode': String mode, 'session': Map<String, dynamic> j}) {
+        parked = (mode: mode, session: Session.fromJson(j));
+      }
     } catch (_) {
       // corrupt or older data: keep whatever parsed
     }
-    final s = AppStore._(deck.cards, deck.kanji, db, settings, stats, cols, session);
+    final s = AppStore._(deck.cards, deck.kanji, deck.sections, db, settings, stats, readStats, cols, session);
     final tab = saved['tab'];
     if (tab is int && tab >= 0 && tab <= 2) s.tab = tab;
     if (!levels.contains(s.settings.lv)) s.settings.lv = 3;
-    if (!modes.containsKey(s.settings.mode)) s.settings.mode = 'words';
-    if (s.settings.deck != null && s.collectionById(s.settings.deck!) == null) s.settings.deck = null;
+    if (!modes.containsKey(s.settings.study)) s.settings.study = 'meaning';
+    // collections made when kanji had their own cards: each kanji becomes the word its card was studied through
+    for (final c in cols) {
+      if (!c.ids.any(s.kanjiById.containsKey)) continue;
+      final ids = <int>{
+        for (final id in c.ids)
+          if (s.kanjiById[id] case final k?) ...k.kanji!.vocab.take(1) else id,
+      };
+      c.ids
+        ..clear()
+        ..addAll(ids);
+    }
+    if (s.settings.deck != null && s.collectionById(s.settings.deck!)?.kind != s.settings.study) s.settings.deck = null;
     // a saved session may hold ids from an older deck
-    if (s.session != null && s.session!.queue.any((id) => !s.byId.containsKey(id))) s.session = null;
+    bool usable(Session x) => x.queue.every(s.byId.containsKey) && x.missed.every(s.byId.containsKey);
+    if (s.session != null && !usable(s.session!)) s.session = null;
+    if (parked != null && usable(parked.session)) s._parked = parked;
     s.setRange(s.settings.from, s.settings.to, notify: false);
     if (s.session == null) s.startSession(notify: false);
     instance = s;
@@ -176,8 +234,10 @@ class AppStore extends ChangeNotifier {
       'saved': DateTime.now().millisecondsSinceEpoch,
       'settings': settings.toJson(),
       'stats': {for (final e in stats.entries) '${e.key}': e.value.toJson()},
+      'readStats': {for (final e in readStats.entries) '${e.key}': e.value.toJson()},
       'collections': [for (final c in collections) c.toJson()],
       'session': session?.toJson(),
+      if (_parked case final k?) 'parked': {'mode': k.mode, 'session': k.session.toJson()},
       'tab': tab,
     }));
   }
@@ -204,30 +264,46 @@ class AppStore extends ChangeNotifier {
     if (notify) _changed();
   }
 
-  static String _rangeKey(String mode, int lv) => mode == 'kanji' ? 'k$lv' : '$lv';
-
-  /// Switch to level [lv] and/or [mode] ('words' | 'kanji'); each combination keeps its own range.
-  void setLevel(int lv, [String? mode]) {
-    mode ??= settings.mode;
-    if (!levels.contains(lv) || !modes.containsKey(mode)) return;
-    if (lv == settings.lv && mode == settings.mode && settings.deck == null) return;
-    settings.ranges[_rangeKey(settings.mode, settings.lv)] = [settings.from, settings.to];
+  /// Switch to level [lv]; each level keeps its own range.
+  void setLevel(int lv) {
+    if (!levels.contains(lv) || (lv == settings.lv && settings.deck == null)) return;
+    settings.ranges['${settings.lv}'] = [settings.from, settings.to];
     settings.lv = lv;
-    settings.mode = mode;
-    final r = settings.ranges[_rangeKey(mode, lv)] ?? const [1, 20];
+    final r = settings.ranges['$lv'] ?? const [1, 20];
     setRange(r[0], r[1], notify: false);
     settings.deck = null;
     startSession();
   }
 
-  void setMode(String mode) => setLevel(settings.lv, mode);
+  /// Change mode without starting anything; the session left behind is kept for later.
+  void _switchStudy(String mode) {
+    if (mode == settings.study) return;
+    if (session != null) _parked = (mode: settings.study, session: session!);
+    settings.study = mode;
+  }
+
+  /// Switch between studying meanings and readings of the level's words, resuming where that mode was left.
+  void setMode(String mode) {
+    if (mode == settings.study || !modes.containsKey(mode)) return;
+    final back = _parked?.mode == mode ? _parked!.session : null;
+    _switchStudy(mode);
+    settings.deck = null; // a collection belongs to one mode
+    if (back != null && back.queue.isNotEmpty && back.src == _sourceKey) {
+      session = back;
+      _history.clear();
+      flipped = false;
+      _changed();
+    } else {
+      startSession();
+    }
+  }
 
   void toggleSentKanji() {
     settings.sentKanji = !settings.sentKanji;
     _changed();
   }
 
-  String _pickDir() => settings.dir == 'mix' ? (_rand.nextBool() ? 'jp' : 'en') : settings.dir;
+  String _pickDir() => reading ? 'jp' : settings.dir == 'mix' ? (_rand.nextBool() ? 'jp' : 'en') : settings.dir;
 
   void setDir(String d) {
     settings.dir = d;
@@ -263,7 +339,13 @@ class AppStore extends ChangeNotifier {
 
   void setDeck(String? collectionId) {
     settings.deck = collectionId;
-    _changed();
+    final kind = collectionId == null ? null : collectionById(collectionId)?.kind;
+    if (kind != null && kind != settings.study) {
+      _switchStudy(kind);
+      startSession(); // the open session was for the other mode
+    } else {
+      _changed();
+    }
   }
 
   /// Short description of what "Start" will drill.
@@ -271,22 +353,24 @@ class AppStore extends ChangeNotifier {
     final c = settings.deck == null ? null : collectionById(settings.deck!);
     return c != null
         ? c.name
-        : 'N${settings.lv}${settings.mode == 'kanji' ? ' kanji' : ''} #${settings.from}–${settings.to}';
+        : '${lvName(settings.lv)} #${settings.from}–${settings.to}';
   }
 
-  /// "N3 words" / "N5 kanji": the level deck the range applies to.
-  String get levelLabel => 'N${settings.lv} ${settings.mode == 'kanji' ? 'kanji' : 'words'}';
+  /// What "Start" drills, as a key: a parked session is only resumed while the same thing is selected.
+  String get _sourceKey =>
+      '${settings.deck ?? '${settings.lv}:${settings.from}-${settings.to}'}|${settings.filter}';
+
+  /// "N3 words": the level deck the range applies to.
+  String get levelLabel => '${lvName(settings.lv)} words';
 
   // ---------- session ----------
   /// Cards that "Start" would put in a session with the current deck + filter.
   List<int> candidateIds() {
     final c = settings.deck == null ? null : collectionById(settings.deck!);
-    final pool = _pools[settings.mode]![settings.lv]!;
-    final base = c != null
-        ? c.ids.where(byId.containsKey).toList()
-        : [for (final card in pool.sublist(min(settings.from - 1, pool.length), min(settings.to, pool.length))) card.id];
+    final base = c != null ? c.ids : levelIds(settings.lv, settings.from, settings.to);
     return base.where((id) {
-      final st = stats[id];
+      if (!canStudy(id)) return false;
+      final st = statsOf(settings.study)[id];
       if (settings.filter == 'missed') return st != null && st.last == 'b';
       if (settings.filter == 'new') return st == null;
       return true;
@@ -301,6 +385,7 @@ class AppStore extends ChangeNotifier {
       dirs: {for (final id in list) id: _pickDir()},
       total: list.length,
       label: label ?? deckLabel,
+      src: ids == null ? _sourceKey : null,
     );
     _history.clear();
     flipped = false;
@@ -326,6 +411,7 @@ class AppStore extends ChangeNotifier {
     // Good moves straight on, even unflipped; Bad on an unflipped card flips it first so you see the answer
     if (!ok && !flipped) return flip();
     final head = s.queue.first;
+    final stats = statsOf(settings.study);
     _history.add(jsonEncode({'s': s.toJson(), 'id': head, 'st': stats[head]?.toJson()}));
     if (_history.length > 300) _history.removeAt(0);
     final id = s.queue.removeAt(0);
@@ -353,6 +439,7 @@ class AppStore extends ChangeNotifier {
     final h = jsonDecode(_history.removeLast()) as Map<String, dynamic>;
     session = Session.fromJson(h['s'] as Map<String, dynamic>);
     final id = h['id'] as int;
+    final stats = statsOf(settings.study); // history is cleared when the mode changes
     if (h['st'] != null) {
       stats[id] = CardStat.fromJson(h['st'] as Map<String, dynamic>);
     } else {
@@ -371,25 +458,14 @@ class AppStore extends ChangeNotifier {
     final c = byId[id];
     if (c == null) return;
     tab = 0;
+    if (!canStudy(id)) _switchStudy('meaning'); // kana only: no reading to ask for
     startSession(ids: [id], label: cardLabel(c));
   }
 
-  /// Says the current card. Kanji are learnt through their word, so a kanji card says its key word.
+  /// Says the current card, or its example sentence.
   void speakCurrent({bool sentence = false}) {
-    var c = current;
-    if (c == null) return;
-    if (c.isKanji) {
-      final words = kanjiWords(c);
-      if (sentence) {
-        final withEx = words.where((w) => w.ex != null);
-        if (withEx.isNotEmpty) {
-          Tts.speak(sentenceText(withEx.first.ex!));
-          return;
-        }
-      }
-      c = words.isEmpty ? c : words.first;
-    }
-    Tts.speak(sentence && c.ex != null ? sentenceText(c.ex!) : c.word);
+    final c = current;
+    if (c != null) Tts.speak(sentence && c.ex != null ? sentenceText(c.ex!) : c.word);
   }
 
   // ---------- collections ----------
@@ -402,16 +478,43 @@ class AppStore extends ChangeNotifier {
 
   bool inAnyCollection(int cardId) => collections.any((c) => c.ids.contains(cardId));
 
-  Collection createCollection(String name, {List<int> ids = const []}) {
+  Collection createCollection(String name, {List<int> ids = const [], String? kind}) {
     final c = Collection(
-      id: DateTime.now().microsecondsSinceEpoch.toRadixString(36),
+      id: '${DateTime.now().microsecondsSinceEpoch.toRadixString(36)}${_rand.nextInt(1 << 20).toRadixString(36)}',
       name: name.trim(),
+      kind: kind ?? settings.study,
       ids: [...ids],
       created: DateTime.now().millisecondsSinceEpoch,
     );
     collections.insert(0, c);
     _changed();
     return c;
+  }
+
+  /// The collection a card's bookmark adds to: the oldest one for the current mode.
+  Collection? get quickCollection {
+    Collection? best;
+    for (final c in collections) {
+      if (c.kind == settings.study && (best == null || c.created < best.created)) best = c;
+    }
+    return best;
+  }
+
+  /// Puts a card into the current mode's collection (made on first use), or takes it out again.
+  ({Collection collection, bool added}) quickAdd(int cardId) {
+    final c = quickCollection ?? createCollection(reading ? 'Reading words' : 'Meaning words');
+    final added = !c.ids.contains(cardId);
+    setInCollection(c, cardId, added);
+    return (collection: c, added: added);
+  }
+
+  void setCollectionKind(Collection c, String kind) {
+    c.kind = kind;
+    if (settings.deck == c.id && settings.study != kind) {
+      setMode(kind); // it was being studied the other way
+    } else {
+      _changed();
+    }
   }
 
   void renameCollection(Collection c, String name) {
@@ -459,19 +562,22 @@ class AppStore extends ChangeNotifier {
     _changed();
   }
 
-  /// Make [c] the study deck, start a session over it and jump to the Study tab.
+  /// Make [c] the study deck in the mode it is for, start a session over it and jump to the Study tab.
   void practiceCollection(Collection c, {String filter = 'all'}) {
+    _switchStudy(c.kind);
     settings.deck = c.id;
     settings.filter = filter;
     tab = 0;
     startSession();
   }
 
-  /// How many cards of [ids] were last graded good / bad / never studied.
-  ({int good, int bad, int fresh}) tally(Iterable<int> ids) {
+  /// How many cards of [ids] were last graded good / bad / never studied in [mode].
+  /// Words that can't be studied in it (kana only, when reading) are left out.
+  ({int good, int bad, int fresh}) tally(Iterable<int> ids, String mode) {
     var g = 0, b = 0, f = 0;
     for (final id in ids) {
-      final st = stats[id];
+      if (!canStudy(id, mode)) continue;
+      final st = statsOf(mode)[id];
       if (st == null) {
         f++;
       } else if (st.last == 'b') {

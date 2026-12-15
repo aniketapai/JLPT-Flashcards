@@ -1,0 +1,121 @@
+# Vegetables & Tofu
+1071|野菜|やさい|vegetables
+1072|季節の野菜|きせつのやさい|seasonal vegetables
+1073|京野菜|きょうやさい|Kyoto heirloom vegetables
+1074|山菜|さんさい|wild mountain vegetables
+1075|大根|だいこん|white radish
+1076|玉葱|たまねぎ|onion|Also 玉ねぎ.
+1077|新玉葱|しんたまねぎ|sweet new-season onion
+1078|葱|ねぎ|leek, spring onion
+1079|白葱|しろねぎ|white leek
+1080|青葱|あおねぎ|green onion
+1081|九条葱|くじょうねぎ|Kyoto green onion
+1082|白菜|はくさい|Chinese cabbage
+1083|キャベツ||cabbage
+1084|レタス||lettuce
+1085|小松菜|こまつな|Japanese mustard spinach
+1086|水菜|みずな|mizuna greens
+1087|春菊|しゅんぎく|edible chrysanthemum leaves
+1088|菊菜|きくな|edible chrysanthemum leaves (Kansai)
+1089|菜の花|なのはな|rape blossoms, bitter spring green
+1090|青梗菜|チンゲンさい|bok choy
+1091|野沢菜|のざわな|pickled greens from Nagano
+1092|高菜|たかな|pickled mustard greens
+1093|韮|にら|garlic chives|Also ニラ.
+1094|豆苗|とうみょう|pea shoots
+1095|三つ葉|みつば|trefoil herb
+1096|大葉|おおば|green shiso leaf
+1097|紫蘇|しそ|shiso
+1098|茗荷|みょうが|ginger bud
+1099|茗荷の天ぷら|みょうがのてんぷら|ginger bud tempura
+1100|芹|せり|water dropwort
+1101|蕪|かぶ|turnip
+1102|蓮根|れんこん|lotus root
+1103|筍|たけのこ|bamboo shoot|Also 竹の子.
+1104|里芋|さといも|taro
+1105|長芋|ながいも|mountain yam
+1106|山芋|やまいも|mountain yam
+1107|自然薯|じねんじょ|wild yam
+1108|じゃがいも||potato
+1109|新じゃが|しんじゃが|new potatoes
+1110|さつまいも||sweet potato
+1111|安納芋|あんのういも|very sweet orange sweet potato
+1112|賀茂茄子|かもなす|round Kyoto aubergine
+1113|水茄子|みずなす|juicy raw-eating aubergine
+1114|焼き茄子|やきなす|grilled aubergine
+1115|茄子田楽|なすでんがく|aubergine grilled with sweet miso
+1116|獅子唐|ししとう|small mild green pepper
+1117|万願寺唐辛子|まんがんじとうがらし|long sweet Kyoto pepper
+1118|唐辛子|とうがらし|chilli
+1119|ピーマン||green pepper
+1120|パプリカ||bell pepper
+1121|トマト||tomato
+1122|オクラ||okra
+1123|アスパラガス||asparagus
+1124|アスパラ||asparagus
+1125|ブロッコリー||broccoli
+1126|もやし||bean sprouts
+1127|とうもろこし||corn
+1128|苦瓜|にがうり|bitter melon|ゴーヤ in Okinawa.
+1129|冬瓜|とうがん|winter melon
+1130|百合根|ゆりね|lily bulb
+1131|蕗|ふき|butterbur
+1132|蕗の薹|ふきのとう|butterbur bud, bitter spring shoot
+1133|蕨|わらび|bracken
+1134|薇|ぜんまい|royal fern
+1135|独活|うど|udo, crisp aromatic stalk
+1136|たらの芽|たらのめ|angelica tree bud
+1137|こごみ||fiddlehead fern
+1138|行者にんにく|ぎょうじゃにんにく|wild garlic from Hokkaido
+1139|慈姑|くわい|arrowhead bulb
+1140|空豆|そらまめ|broad beans|Also 蚕豆.
+1141|茸|きのこ|mushrooms|Also キノコ.
+1142|椎茸|しいたけ|shiitake
+1143|松茸|まつたけ|matsutake, the costly autumn one
+1144|舞茸|まいたけ|maitake
+1145|占地|しめじ|shimeji mushroom
+1146|榎茸|えのきだけ|enoki mushroom
+1147|滑子|なめこ|slippery nameko mushroom
+1148|エリンギ||king oyster mushroom
+1149|木耳|きくらげ|wood ear mushroom|"Tree ear".
+1150|昆布|こんぶ|kelp
+1151|とろろ昆布|とろろこんぶ|shaved kelp
+1152|鹿尾菜|ひじき|hijiki seaweed
+1153|もずく酢|もずくす|mozuku seaweed in vinegar
+1154|青海苔|あおのり|green seaweed flakes
+1155|あおさ||sea lettuce
+1156|めかぶ||slippery root of wakame
+1157|豆腐|とうふ|tofu
+1158|絹ごし豆腐|きぬごしどうふ|silken tofu
+1159|木綿豆腐|もめんどうふ|firm tofu
+1160|寄せ豆腐|よせどうふ|soft, unpressed tofu
+1161|おぼろ豆腐|おぼろどうふ|soft, unpressed tofu
+1162|胡麻豆腐|ごまどうふ|sesame "tofu"
+1163|高野豆腐|こうやどうふ|freeze-dried tofu
+1164|島豆腐|しまどうふ|firm Okinawan tofu
+1165|豆腐ステーキ|とうふステーキ|tofu steak
+1166|油揚げ|あぶらあげ|thin fried tofu
+1167|がんもどき||fried tofu patty with vegetables
+1168|おから||soy pulp
+1169|生湯葉|なまゆば|fresh tofu skin
+1170|納豆|なっとう|fermented soybeans
+1171|豆|まめ|beans
+1172|黒豆|くろまめ|black soybeans
+1173|大豆|だいず|soybeans
+1174|小豆|あずき|red beans
+1175|生麩|なまふ|fresh wheat gluten
+1176|麩|ふ|wheat gluten
+1177|白滝|しらたき|konjac noodles
+1178|春雨|はるさめ|glass noodles|"Spring rain".
+1179|切り干し大根|きりぼしだいこん|dried shredded radish
+1180|梅干し|うめぼし|pickled plum
+1181|奈良漬け|ならづけ|vegetables pickled in sake lees
+1182|千枚漬け|せんまいづけ|thin turnip pickles from Kyoto
+1183|柴漬け|しばづけ|purple pickles from Kyoto
+1184|福神漬け|ふくじんづけ|red pickles for curry
+1185|らっきょう||pickled shallots
+1186|白菜漬け|はくさいづけ|pickled Chinese cabbage
+1187|べったら漬け|べったらづけ|sweet pickled radish
+1188|紅生姜|べにしょうが|red pickled ginger
+1189|サラダ||salad
+1190|生野菜|なまやさい|raw vegetables

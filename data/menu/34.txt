@@ -1,0 +1,61 @@
+# Menu Phrases
+2689|冷やし中華始めました|ひやしちゅうかはじめました|cold ramen is now on
+2690|牡蠣始めました|かきはじめました|oysters are now in
+2691|おでん始めました|おでんはじめました|oden is now on
+2692|本日入荷|ほんじつにゅうか|arrived today
+2693|入荷しました|にゅうかしました|now in
+2694|入荷次第|にゅうかしだい|when it comes in
+2695|売り切れ御免|うりきれごめん|sorry, once it's gone it's gone
+2696|早い者勝ち|はやいものがち|first come, first served
+2697|限定十食|げんていじゅっしょく|only ten portions
+2698|一日二十食限定|いちにちにじゅっしょくげんてい|only twenty portions a day
+2699|残りわずか|のこりわずか|only a few left
+2700|当店人気ナンバーワン|とうてんにんきナンバーワン|our number one
+2701|ぜひお試しください|ぜひおためしください|please do try it
+2702|まずはこれ||start with this
+2703|迷ったらこれ|まよったらこれ|if you can't decide, this one
+2704|お酒に合う|おさけにあう|goes well with sake
+2705|ご飯に合う|ごはんにあう|goes well with rice
+2706|お酒が進む|おさけがすすむ|makes you want another drink
+2707|ご飯が進む|ごはんがすすむ|makes you eat more rice
+2708|お好みでどうぞ|おこのみでどうぞ|add to taste
+2709|塩でどうぞ|しおでどうぞ|best with salt
+2710|タレか塩|タレかしお|sauce or salt
+2711|温かいうちに|あたたかいうちに|while it is hot
+2712|注文を受けてから|ちゅうもんをうけてから|once you order
+2713|注文を受けてから握ります|ちゅうもんをうけてからにぎります|made to order
+2714|焼き上がりまで|やきあがりまで|until it is done
+2715|二十分ほどかかります|にじゅっぷんほどかかります|takes about 20 minutes
+2716|二名様より|にめいさまより|for two people or more
+2717|二名様から承ります|にめいさまからうけたまわります|we take orders for two or more
+2718|ご注文は二人前から|ごちゅうもんはににんまえから|minimum order two portions
+2719|価格はすべて税込です|かかくはすべてぜいこみです|all prices include tax
+2720|別途|べっと|separately
+2721|お通し代として|おとおしだいとして|as a starter charge
+2722|いただきます||we charge; we receive|On a menu お通し代をいただきます means you pay it.
+2723|頂戴いたします|ちょうだいいたします|we charge (very polite)
+2724|仕入れ状況により|しいれじょうきょうにより|depending on supply
+2725|内容が変わります|ないようがかわります|the contents change
+2726|詳しくは店員まで|くわしくはてんいんまで|ask the staff for details
+2727|スタッフにお尋ねください|スタッフにおたずねください|please ask the staff
+2728|お気軽に|おきがるに|feel free to
+2729|ライス大盛り無料|ライスおおもりむりょう|large rice at no extra cost
+2730|ご飯おかわり自由|ごはんおかわりじゆう|free rice refills
+2731|味噌汁付き|みそしるつき|with miso soup
+2732|小鉢付き|こばちつき|with a small side dish
+2733|サラダ・スープ付き|サラダ・スープつき|with salad and soup
+2734|お飲み物付き|おのみものつき|with a drink
+2735|プラス百円|プラスひゃくえん|100 yen extra
+2736|百円引き|ひゃくえんびき|100 yen off
+2737|黒板メニュー|こくばんメニュー|blackboard menu
+2738|黒板をご覧ください|こくばんをごらんください|please see the blackboard
+2739|裏メニュー|うらメニュー|secret menu
+2740|まかない||staff meal, sometimes sold
+2741|大将のおすすめ|たいしょうのおすすめ|the chef's pick
+2742|漁師直送|りょうしちょくそう|direct from the fishermen
+2743|築地直送|つきじちょくそう|direct from Tsukiji market
+2744|豊洲直送|とよすちょくそう|direct from Toyosu market
+2745|昨日|きのう|yesterday
+2746|今日の魚|きょうのさかな|today's fish
+2747|今が旬|いまがしゅん|in season right now
+2748|脂がのっています|あぶらがのっています|rich and fatty right now

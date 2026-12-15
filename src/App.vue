@@ -6,9 +6,9 @@ import CollectionsView from './components/CollectionsView.vue';
 import CollectionPicker from './components/CollectionPicker.vue';
 import NameDialog from './components/NameDialog.vue';
 import {
-  LEVELS, MODES, settings, state, toast, ui,
+  LEVELS, MENU, lvName, MODES, settings, state, toast, ui,
   setLevel, setMode, setRange, setDir, startSession, grade, undo, flip, toggle, practiceMissed, speakCurrent, showView, flash,
-  currentCard, openPicker,
+  currentCard, openPicker, quickAdd,
 } from './store.js';
 
 const help = ref(null);
@@ -40,9 +40,10 @@ function onKey(e) {
     p: () => speakCurrent(e.shiftKey),
     f: () => toggle('furi'), r: () => toggle('rom'),
     u: () => { toggle('sentKanji'); flash(settings.sentKanji ? 'Kanji colours in sentences on' : 'Kanji colours in sentences off'); },
-    k: () => setMode(settings.mode === 'kanji' ? 'words' : 'kanji'),
-    b: () => openPicker(currentCard()),
+    k: () => setMode(settings.study === 'reading' ? 'meaning' : 'reading'),
+    b: () => (e.shiftKey ? openPicker : quickAdd)(currentCard()),
     d: () => {
+      if (settings.study === 'reading') { flash('Reading is always JP → EN'); return; }
       const o = ['jp', 'en', 'mix'];
       setDir(o[(o.indexOf(settings.dir) + 1) % 3]);
       flash({ jp: 'JP → EN', en: 'EN → JP', mix: 'Mixed' }[settings.dir]);
@@ -50,7 +51,7 @@ function onKey(e) {
     n: () => startSession(), m: practiceMissed,
     '[': () => setRange(settings.from - 1, settings.to, 'from'), ']': () => setRange(settings.from + 1, settings.to, 'from'),
     '{': () => setRange(settings.from, settings.to - 1, 'to'), '}': () => setRange(settings.from, settings.to + 1, 'to'),
-    5: () => setLevel(5), 4: () => setLevel(4), 3: () => setLevel(3),
+    5: () => setLevel(5), 4: () => setLevel(4), 3: () => setLevel(3), 0: () => setLevel(MENU),
   }[k];
   if (act) {
     e.preventDefault();
@@ -74,11 +75,11 @@ onBeforeUnmount(() => { document.removeEventListener('keydown', onKey); window.r
 <template>
   <header class="top">
     <div class="brand">JLPT <span>Flashcards</span></div>
-    <div class="seg lv" title="Level (5 / 4 / 3)">
-      <button v-for="lv in LEVELS" :key="lv" :disabled="state.view !== 'study'" :class="{ on: settings.lv === lv && !settings.deck }" @click="setLevel(lv)">N{{ lv }}</button>
+    <div class="seg lv" title="Deck (5 / 4 / 3, 0 = Menu)">
+      <button v-for="lv in LEVELS" :key="lv" :disabled="state.view !== 'study'" :class="{ on: settings.lv === lv && !settings.deck }" @click="setLevel(lv)">{{ lvName(lv) }}</button>
     </div>
-    <div class="seg lv" title="Study words or kanji (K)">
-      <button v-for="[m, label] in MODES" :key="m" :disabled="state.view !== 'study'" :class="{ on: settings.mode === m && !settings.deck }" @click="setMode(m)">{{ label }}</button>
+    <div class="seg lv" title="Study the meaning of words or the reading of their kanji (K)">
+      <button v-for="[m, label] in MODES" :key="m" :disabled="state.view !== 'study'" :class="{ on: settings.study === m }" @click="setMode(m)">{{ label }}</button>
     </div>
     <nav class="tabs" role="tablist">
       <button class="tab" :class="{ active: state.view === 'study' }" role="tab" @click="showView('study')">Study</button>
@@ -103,10 +104,10 @@ onBeforeUnmount(() => { document.removeEventListener('keydown', onKey); window.r
       <tr><td><kbd>Z</kbd></td><td>Undo</td></tr>
       <tr><td><kbd>P</kbd></td><td>Pronounce (Shift: sentence)</td></tr>
       <tr><td><kbd>F</kbd> <kbd>R</kbd> <kbd>U</kbd></td><td>Furigana · romaji · kanji colours</td></tr>
-      <tr><td><kbd>K</kbd> <kbd>D</kbd></td><td>Words/Kanji · direction</td></tr>
-      <tr><td><kbd>B</kbd></td><td>Add to collection</td></tr>
+      <tr><td><kbd>K</kbd> <kbd>D</kbd></td><td>Meaning/Reading · direction</td></tr>
+      <tr><td><kbd>B</kbd></td><td>Add to / remove from the Reading or Meaning collection (Shift: choose)</td></tr>
       <tr><td><kbd>N</kbd> <kbd>M</kbd></td><td>New session · practise missed</td></tr>
-      <tr><td><kbd>5</kbd> <kbd>4</kbd> <kbd>3</kbd></td><td>Level</td></tr>
+      <tr><td><kbd>5</kbd> <kbd>4</kbd> <kbd>3</kbd> <kbd>0</kbd></td><td>Level · Menu deck</td></tr>
       <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Range start (Shift: end)</td></tr>
       <tr><td><kbd>/</kbd> <kbd>C</kbd></td><td>Dictionary · Collections</td></tr>
       <tr><td><kbd>Esc</kbd></td><td>Back / close</td></tr>

@@ -1,0 +1,81 @@
+# Café & Bakery
+2280|パン||bread
+2281|食パン|しょくパン|sliced white bread
+2282|トースト||toast
+2283|厚切りトースト|あつぎりトースト|thick toast
+2284|小倉トースト|おぐらトースト|toast with red beans and butter (Nagoya)
+2285|フレンチトースト||French toast
+2286|サンドイッチ||sandwich
+2287|ミックスサンド||mixed sandwiches
+2288|たまごサンド||egg sandwich
+2289|カツサンド||cutlet sandwich
+2290|ハムサンド||ham sandwich
+2291|フルーツサンド||fruit and cream sandwich
+2292|ホットサンド||toasted sandwich
+2293|あんパン||bun with red beans
+2294|カレーパン||fried bun with curry
+2295|メロンパン||sweet bun with a cookie crust
+2296|クリームパン||custard bun
+2297|焼きそばパン|やきそばパン|fried noodle roll
+2298|塩パン|しおパン|salted butter roll
+2299|明太フランス|めんたいフランス|baguette with cod roe butter
+2300|惣菜パン|そうざいパン|savoury filled buns
+2301|菓子パン|かしパン|sweet buns
+2302|クロワッサン||croissant
+2303|パン盛り合わせ|パンもりあわせ|bread basket
+2304|ホットケーキ||pancakes, old style
+2305|パンケーキ||pancakes
+2306|スフレパンケーキ||soufflé pancakes
+2307|ワッフル||waffle
+2308|クレープ||crêpe
+2309|ジャム||jam
+2310|生クリーム|なまクリーム|whipped cream
+2311|ケーキ||cake
+2312|ショートケーキ||strawberry cream sponge cake
+2313|苺のショートケーキ|いちごのショートケーキ|strawberry cream sponge cake
+2314|チーズケーキ||cheesecake
+2315|ベイクドチーズケーキ||baked cheesecake
+2316|レアチーズケーキ||unbaked cheesecake
+2317|バスクチーズケーキ||Basque cheesecake
+2318|チョコレートケーキ||chocolate cake
+2319|ガトーショコラ||rich chocolate cake
+2320|モンブラン||chestnut cream cake
+2321|ミルクレープ||layered crêpe cake
+2322|ロールケーキ||Swiss roll
+2323|シフォンケーキ||chiffon cake
+2324|タルト||tart
+2325|季節のタルト|きせつのタルト|seasonal tart
+2326|アップルパイ||apple pie
+2327|シュークリーム||cream puff
+2328|エクレア||éclair
+2329|プリン||custard pudding
+2330|自家製プリン|じかせいプリン|house-made custard pudding
+2331|固めプリン|かためプリン|firm custard pudding
+2332|クレームブリュレ||crème brûlée
+2333|ティラミス||tiramisu
+2334|パンナコッタ||panna cotta
+2335|ゼリー||jelly
+2336|コーヒーゼリー||coffee jelly
+2337|ババロア||Bavarian cream
+2338|フォンダンショコラ||hot chocolate cake with a liquid centre
+2339|マカロン||macaron
+2340|クッキー||cookie
+2341|スコーン||scone
+2342|カステラ||sponge cake from Nagasaki
+2343|アイスクリーム||ice cream
+2344|バニラアイス||vanilla ice cream
+2345|抹茶アイス|まっちゃアイス|matcha ice cream
+2346|黒胡麻アイス|くろごまアイス|black sesame ice cream
+2347|ソフトクリーム||soft-serve ice cream
+2348|シャーベット||sorbet
+2349|柚子シャーベット|ゆずシャーベット|yuzu sorbet
+2350|ジェラート||gelato
+2351|パフェ||parfait
+2352|抹茶パフェ|まっちゃパフェ|matcha parfait
+2353|チョコレートパフェ||chocolate parfait
+2354|フルーツパフェ||fruit parfait
+2355|サンデー||sundae
+2356|フルーツ盛り合わせ|フルーツもりあわせ|fruit plate
+2357|アフタヌーンティー||afternoon tea
+2358|本日のケーキ|ほんじつのケーキ|cake of the day
+2359|本日のデザート|ほんじつのデザート|dessert of the day

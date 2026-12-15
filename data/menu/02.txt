@@ -1,0 +1,90 @@
+# Prices & Sizes
+65|円|えん|yen
+66|税込|ぜいこみ|tax included|The figure you actually pay.
+67|税抜|ぜいぬき|tax not included
+68|税別|ぜいべつ|tax added separately
+69|価格|かかく|price
+70|値段|ねだん|price
+71|時価|じか|market price; ask before ordering|Common for crab, abalone and whole fish.
+72|均一|きんいつ|everything at one price
+73|半額|はんがく|half price
+74|割引|わりびき|discount
+75|無料|むりょう|free
+76|有料|ゆうりょう|there is a charge
+77|追加|ついか|extra; additional
+78|別料金|べつりょうきん|charged separately
+79|席料|せきりょう|seat charge
+80|お通し代|おとおしだい|charge for the compulsory starter
+81|チャージ料|チャージりょう|cover charge
+82|サービス料|サービスりょう|service charge
+83|深夜料金|しんやりょうきん|late-night surcharge
+84|一人前|いちにんまえ|one portion
+85|二人前|ににんまえ|two portions
+86|二人前より|ににんまえより|minimum two portions|より after a number means "from".
+87|一名様|いちめいさま|per person
+88|お一人様|おひとりさま|one guest; per guest
+89|一皿|ひとさら|one plate
+90|一本|いっぽん|one (skewer, bottle)
+91|二本|にほん|two (skewers, bottles)
+92|三本|さんぼん|three (skewers, bottles)
+93|一串|ひとくし|one skewer
+94|一貫|いっかん|one piece of nigiri sushi
+95|二貫|にかん|two pieces of nigiri sushi
+96|一個|いっこ|one piece|Often written 一ヶ or 1ケ.
+97|三個|さんこ|three pieces
+98|一枚|いちまい|one (flat thing, slice)
+99|一杯|いっぱい|one cup, glass or bowl; also one crab or squid
+100|一切れ|ひときれ|one slice
+101|一丁|いっちょう|one block of tofu; one order
+102|一合|いちごう|180 ml of sake or rice
+103|二合|にごう|360 ml of sake
+104|一尾|いちび|one whole fish or prawn
+105|一匹|いっぴき|one whole fish
+106|五種盛り|ごしゅもり|assortment of five kinds
+107|三種盛り|さんしゅもり|assortment of three kinds
+108|三点盛り|さんてんもり|assortment of three
+109|盛り合わせ|もりあわせ|assorted platter
+110|食べ比べ|たべくらべ|tasting set to compare foods
+111|飲み比べ|のみくらべ|tasting flight of drinks
+112|小|しょう|small
+113|中|ちゅう|medium
+114|大|だい|large
+115|並|なみ|regular size or grade
+116|上|じょう|better grade
+117|特上|とくじょう|top grade
+118|松|まつ|top tier of three|松竹梅 is the classic ranking for sushi, eel and set meals.
+119|竹|たけ|middle tier of three
+120|梅|うめ|lowest tier of three; also plum|A few shops reverse the order, so check the prices.
+121|松竹梅|しょうちくばい|pine, bamboo, plum: the three price tiers
+122|大盛り|おおもり|large portion
+123|中盛り|ちゅうもり|medium portion
+124|小盛り|こもり|small portion
+125|特盛|とくもり|extra-large portion
+126|半人前|はんにんまえ|half portion
+127|半|はん|half|半ライス, 半チャーハン: the half-size side.
+128|ハーフ||half portion
+129|替え玉|かえだま|extra serving of noodles for your broth
+130|おかわり||refill; second helping
+131|おかわり自由|おかわりじゆう|free refills
+132|食べ放題|たべほうだい|all you can eat
+133|飲み放題|のみほうだい|all you can drink
+134|制限時間|せいげんじかん|time limit
+135|九十分制|きゅうじゅっぷんせい|90-minute limit
+136|ラストオーダー||last order
+137|定食|ていしょく|set meal with rice, soup and pickles
+138|セット||set
+139|単品価格|たんぴんかかく|price without the set
+140|付き|つき|comes with ...
+141|ご飯付き|ごはんつき|comes with rice
+142|込み|こみ|included
+143|お得|おとく|good value
+144|コース||course
+145|おまかせ||chef's choice
+146|宴会コース|えんかいコース|party course
+147|会席コース|かいせきコース|multi-course Japanese dinner
+148|昼|ひる|lunch; daytime
+149|夜|よる|dinner; night
+150|ランチ||lunch
+151|朝食|ちょうしょく|breakfast
+152|モーニング||breakfast set at a café
+153|お子様ランチ|おこさまランチ|children's plate

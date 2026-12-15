@@ -1,0 +1,71 @@
+# Sushi
+845|握り|にぎり|hand-formed sushi
+846|握り寿司|にぎりずし|hand-formed sushi
+847|江戸前|えどまえ|Tokyo style
+848|江戸前寿司|えどまえずし|Tokyo-style sushi
+849|おまかせ握り|おまかせにぎり|chef's choice of nigiri
+850|巻物|まきもの|sushi rolls
+851|巻き寿司|まきずし|sushi roll
+852|細巻き|ほそまき|thin roll
+853|太巻き|ふとまき|thick roll
+854|裏巻き|うらまき|inside-out roll
+855|手巻き|てまき|hand roll
+856|手巻き寿司|てまきずし|hand-rolled sushi
+857|軍艦|ぐんかん|"battleship": seaweed wall with topping
+858|軍艦巻き|ぐんかんまき|"battleship" roll
+859|鉄火巻き|てっかまき|tuna roll
+860|かっぱ巻き|かっぱまき|cucumber roll
+861|かんぴょう巻き|かんぴょうまき|dried gourd roll
+862|納豆巻き|なっとうまき|natto roll
+863|ネギトロ||minced fatty tuna with spring onion
+864|ネギトロ巻き|ネギトロまき|negitoro roll
+865|トロたく巻き|トロたくまき|fatty tuna and pickled radish roll
+866|梅しそ巻き|うめしそまき|plum and shiso roll
+867|穴きゅう巻き|あなきゅうまき|sea eel and cucumber roll
+868|ひもきゅう巻き|ひもきゅうまき|ark shell mantle and cucumber roll
+869|新香巻き|しんこまき|pickle roll
+870|カリフォルニアロール||California roll
+871|恵方巻き|えほうまき|lucky thick roll eaten in February
+872|稲荷寿司|いなりずし|sushi rice in sweet fried tofu
+873|いなり||sushi rice in sweet fried tofu
+874|ちらし寿司|ちらしずし|toppings scattered over sushi rice
+875|ばらちらし||diced fish over sushi rice
+876|五目ちらし|ごもくちらし|mixed vegetable chirashi
+877|押し寿司|おしずし|pressed sushi
+878|箱寿司|はこずし|box-pressed sushi (Osaka)
+879|鯖寿司|さばずし|mackerel sushi
+880|バッテラ||pressed mackerel sushi
+881|棒寿司|ぼうずし|log-shaped sushi
+882|柿の葉寿司|かきのはずし|sushi wrapped in persimmon leaf
+883|鱒寿司|ますずし|pressed trout sushi from Toyama
+884|笹寿司|ささずし|sushi wrapped in bamboo leaf
+885|鮒寿司|ふなずし|fermented carp sushi, very pungent
+886|手まり寿司|てまりずし|small ball-shaped sushi
+887|炙りサーモン|あぶりサーモン|seared salmon
+888|炙りトロ|あぶりトロ|seared fatty tuna
+889|煮穴子|にあなご|simmered sea eel
+890|蒸し海老|むしえび|cooked prawn
+891|玉|ぎょく|sweet omelette sushi|Sushi-counter word for 玉子.
+892|ネタ||topping of the sushi
+893|シャリ||sushi rice
+894|酢飯|すめし|vinegared rice
+895|赤酢|あかず|red vinegar
+896|ガリ||pickled ginger
+897|あがり||green tea at a sushi shop
+898|むらさき||soy sauce at a sushi shop
+899|涙|なみだ|wasabi in sushi slang
+900|サビ抜き|サビぬき|without wasabi
+901|わさび抜き|わさびぬき|without wasabi
+902|光り物|ひかりもの|silver-skinned fish
+903|煮切り|にきり|soy glaze brushed on nigiri
+904|ツメ||thick sweet glaze for eel
+905|一人前握り|いちにんまえにぎり|one portion of nigiri
+906|上握り|じょうにぎり|better-grade nigiri set
+907|特上握り|とくじょうにぎり|top-grade nigiri set
+908|回転寿司|かいてんずし|conveyor-belt sushi
+909|寿司盛り合わせ|すしもりあわせ|sushi platter
+910|お椀|おわん|bowl of soup
+911|海苔|のり|seaweed sheet
+912|コーン軍艦|コーンぐんかん|corn and mayonnaise gunkan
+913|ツナマヨ||tuna mayonnaise
+914|海老マヨ|えびマヨ|prawn with mayonnaise

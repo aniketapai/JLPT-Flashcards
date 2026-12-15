@@ -1,0 +1,65 @@
+# Basics
+1|お品書き|おしながき|menu (traditional word)|Also written 御品書 or お品書. Often the only thing on the cover.
+2|献立|こんだて|menu; the planned dishes of a meal
+3|メニュー||menu
+4|本日のおすすめ|ほんじつのおすすめ|today's recommendations|The handwritten board is usually this.
+5|本日|ほんじつ|today (formal)
+6|おすすめ||recommended|Also お勧め, お薦め, オススメ.
+7|日替わり|ひがわり|changes daily
+8|週替わり|しゅうがわり|changes weekly
+9|月替わり|つきがわり|changes monthly
+10|定番|ていばん|the regulars; always on the menu
+11|名物|めいぶつ|speciality the place or town is known for
+12|看板メニュー|かんばんメニュー|signature dish
+13|一番人気|いちばんにんき|most popular
+14|人気|にんき|popular
+15|当店自慢|とうてんじまん|the pride of our restaurant
+16|自家製|じかせい|house-made
+17|手作り|てづくり|handmade
+18|季節限定|きせつげんてい|only this season
+19|期間限定|きかんげんてい|for a limited time
+20|数量限定|すうりょうげんてい|limited quantity
+21|限定|げんてい|limited; only
+22|旬|しゅん|in season, at its best
+23|旬の味覚|しゅんのみかく|tastes of the season
+24|春|はる|spring
+25|夏|なつ|summer
+26|秋|あき|autumn
+27|冬|ふゆ|winter
+28|新商品|しんしょうひん|new item
+29|新登場|しんとうじょう|newly added
+30|特選|とくせん|specially selected
+31|厳選|げんせん|carefully selected
+32|極上|ごくじょう|finest quality
+33|前菜|ぜんさい|starters
+34|一品料理|いっぴんりょうり|à la carte dishes
+35|単品|たんぴん|the item on its own, not as a set
+36|逸品|いっぴん|an outstanding dish|Sounds the same as 一品 (one dish), and menus pun on it.
+37|肴|さかな|food to go with sake|Same sound as 魚 (fish), different meaning.
+38|酒の肴|さけのさかな|snacks to go with sake
+39|おつまみ||snacks to go with drinks
+40|お通し|おとおし|small starter you are charged for automatically|Called 突き出し in Osaka and Kyoto.
+41|突き出し|つきだし|small compulsory starter (Kansai word for お通し)
+42|先付|さきづけ|small first dish
+43|珍味|ちんみ|delicacies, usually salty and strong
+44|刺身|さしみ|sliced raw fish
+45|焼き物|やきもの|grilled dishes
+46|揚げ物|あげもの|deep-fried dishes
+47|煮物|にもの|simmered dishes
+48|蒸し物|むしもの|steamed dishes
+49|炒め物|いためもの|stir-fried dishes
+50|和え物|あえもの|dishes tossed in a dressing
+51|酢の物|すのもの|vinegared dishes
+52|鍋物|なべもの|hotpots
+53|汁物|しるもの|soups
+54|麺類|めんるい|noodles
+55|ご飯物|ごはんもの|rice dishes
+56|食事|しょくじ|meal; at an izakaya, the filling dishes
+57|〆|しめ|the dish that finishes the night: rice, ramen, ochazuke|Also written 締め or シメ.
+58|甘味|かんみ|sweets (traditional)
+59|デザート||dessert
+60|飲み物|のみもの|drinks
+61|お飲物|おのみもの|drinks (polite heading)
+62|ドリンク||drinks
+63|お食事処|おしょくじどころ|place to eat (on signs)
+64|居酒屋|いざかや|Japanese pub

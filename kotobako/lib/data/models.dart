@@ -1,6 +1,15 @@
 /// Data types for the bundled deck and the user's own state.
 library;
 
+/// The Menu deck: words for reading Japanese menus. Not a JLPT level, but used like one.
+const menuLv = 0;
+
+/// "N4", or "Menu".
+String lvName(int lv) => lv == menuLv ? 'Menu' : 'N$lv';
+
+/// A named part of a level deck, in card numbers (only the Menu deck has them).
+typedef DeckSection = ({String name, int from, int to});
+
 class Token {
   final String w; // surface form
   final String r; // reading (kana)
@@ -45,8 +54,7 @@ class KanjiWord {
       KanjiWord(j['w'] as String, (j['r'] ?? '') as String, (j['rm'] ?? '') as String, (j['m'] ?? '') as String);
 }
 
-/// The kanji-only part of a kanji card. Kanji are learnt through words: [vocab] lists the vocabulary
-/// cards that use it (easiest first, so the first one is the key word).
+/// The kanji-only part of a kanji entry. [vocab] lists the vocabulary cards that use it, easiest first.
 class KanjiInfo {
   final String k, on, kun;
   final List<int> vocab;
@@ -54,11 +62,11 @@ class KanjiInfo {
   const KanjiInfo({required this.k, required this.on, required this.kun, required this.vocab, required this.ex});
 }
 
-/// One flashcard: a vocabulary word, or a kanji ([kanji] set). Kanji cards fill [word] with the kanji,
+/// One flashcard: a vocabulary word. A kanji ([kanji] set) is only looked up, never studied; it fills [word] with the kanji,
 /// [kana] with its readings and [pos] with "kanji", so lists and pickers can show any card the same way.
 class VocabCard {
   final int id;
-  final int lv; // JLPT level: 5, 4 or 3
+  final int lv; // JLPT level: 5, 4 or 3 ([menuLv] for the Menu deck)
   final int no; // number within its level deck (1-based)
   final String word;
   final String kana;
@@ -68,6 +76,8 @@ class VocabCard {
   final Example? ex;
   final SourceExample? src;
   final KanjiInfo? kanji;
+  final String? note; // menu words: usage, other spellings
+  final List<Token> parts; // menu words: the words a compound is made of
 
   bool get isKanji => kanji != null;
 
@@ -83,6 +93,8 @@ class VocabCard {
     this.ex,
     this.src,
     this.kanji,
+    this.note,
+    this.parts = const [],
   });
 
   factory VocabCard.fromJson(Map<String, dynamic> j) {
@@ -98,6 +110,8 @@ class VocabCard {
       en: (j['en'] ?? '') as String,
       ex: j['ex'] == null ? null : Example.fromJson(j['ex'] as Map<String, dynamic>),
       src: src is Map ? SourceExample((src['ja'] ?? '') as String, (src['en'] ?? '') as String) : null,
+      note: j['note'] as String?,
+      parts: [for (final t in (j['parts'] ?? []) as List) Token.fromJson(t as Map<String, dynamic>)],
     );
   }
 }
@@ -119,18 +133,20 @@ class CardStat {
 class Collection {
   final String id;
   String name;
+  String kind; // 'meaning' | 'reading': what practising it asks for
   final List<int> ids;
   final int created;
 
-  Collection({required this.id, required this.name, required this.ids, required this.created});
+  Collection({required this.id, required this.name, this.kind = 'meaning', required this.ids, required this.created});
 
   factory Collection.fromJson(Map<String, dynamic> j) => Collection(
         id: j['id'] as String,
         name: j['name'] as String,
+        kind: j['kind'] == 'reading' ? 'reading' : 'meaning',
         ids: [for (final i in j['ids'] as List) i as int],
         created: (j['created'] ?? 0) as int,
       );
-  Map<String, dynamic> toJson() => {'id': id, 'name': name, 'ids': ids, 'created': created};
+  Map<String, dynamic> toJson() => {'id': id, 'name': name, 'kind': kind, 'ids': ids, 'created': created};
 }
 
 class Settings {
@@ -142,14 +158,14 @@ class Settings {
   bool furi;
   bool rom;
   String? deck; // null = the level range; otherwise a collection id
-  int lv; // JLPT level shown: 5, 4 or 3
-  String mode; // 'words' | 'kanji'
+  int lv; // JLPT level shown: 5, 4 or 3, or [menuLv]
+  String study; // 'meaning' | 'reading'
   bool sentKanji; // underline kanji in example sentences by level too
-  final Map<String, List<int>> ranges; // range key (lv, or 'k' + lv) -> [from, to], kept while another is shown
+  final Map<String, List<int>> ranges; // lv -> [from, to], kept while another is shown
 
   Settings({
     this.lv = 3,
-    this.mode = 'words',
+    this.study = 'meaning',
     this.sentKanji = true,
     Map<String, List<int>>? ranges,
     this.dir = 'jp',
@@ -164,11 +180,12 @@ class Settings {
 
   factory Settings.fromJson(Map<String, dynamic> j) => Settings(
         lv: (j['lv'] ?? 3) as int,
-        mode: (j['mode'] ?? 'words') as String,
+        study: (j['study'] ?? 'meaning') as String,
         sentKanji: (j['sentKanji'] ?? true) as bool,
         ranges: {
           for (final e in ((j['ranges'] ?? {}) as Map).entries)
-            e.key as String: [for (final v in e.value as List) v as int],
+            if (!(e.key as String).startsWith('k')) // ranges of the old kanji mode
+              e.key as String: [for (final v in e.value as List) v as int],
         },
         dir: (j['dir'] ?? 'jp') as String,
         from: (j['from'] ?? 1) as int,
@@ -181,7 +198,7 @@ class Settings {
       );
   Map<String, dynamic> toJson() => {
         'lv': lv,
-        'mode': mode,
+        'study': study,
         'sentKanji': sentKanji,
         'ranges': ranges,
         'dir': dir,
@@ -204,6 +221,7 @@ class Session {
   final List<int> missed;
   int seen;
   final String label; // what this session is drilling, for the summary screen
+  final String? src; // the deck, range and filter it was started from (null for a one-off)
 
   Session({
     required this.queue,
@@ -214,6 +232,7 @@ class Session {
     List<int>? missed,
     this.seen = 0,
     this.label = '',
+    this.src,
   }) : missed = missed ?? [];
 
   factory Session.fromJson(Map<String, dynamic> j) => Session(
@@ -225,6 +244,7 @@ class Session {
         missed: [for (final i in (j['missed'] ?? []) as List) i as int],
         seen: (j['seen'] ?? 0) as int,
         label: (j['label'] ?? '') as String,
+        src: j['src'] as String?,
       );
   Map<String, dynamic> toJson() => {
         'queue': queue,
@@ -235,5 +255,6 @@ class Session {
         'missed': missed,
         'seen': seen,
         'label': label,
+        'src': src,
       };
 }

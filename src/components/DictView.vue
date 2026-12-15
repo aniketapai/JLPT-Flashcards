@@ -1,7 +1,7 @@
 <script setup>
 import { computed, nextTick, ref, watch } from 'vue';
 import {
-  LEVELS, byId, cardLabel, inAnyCollection, openPicker, settings, state, stats, studyCard, kanjiWords, cardStatus, STATUS_TEXT,
+  LEVELS, lvName, byId, cardLabel, inAnyCollection, openPicker, settings, state, stats, readStats, canStudy, studyCard, kanjiById, kanjiWords, cardStatus, wordStatus, STATUS_TEXT,
 } from '../store.js';
 import { DICT, MAX_RESULTS, search } from '../lib/dict.js';
 import { sentenceRomaji, sentenceText, speak } from '../lib/text.js';
@@ -18,25 +18,27 @@ const list = ref(null);
 const results = computed(() => search(q.value, { lv: lv.value }));
 const count = computed(() => `${results.value.length}${results.value.length === MAX_RESULTS ? '+' : ''} / ${DICT.length}`);
 const entry = computed(() => results.value[Math.min(sel.value, Math.max(0, results.value.length - 1))]);
-const entryCards = computed(() => (entry.value ? entry.value.cards.map((id) => byId.get(id)) : []));
+// a kanji is only looked up here; words can be studied and collected
+const entryCards = computed(() => (entry.value && !entry.value.kanji ? entry.value.cards.map((id) => byId.get(id)) : []));
 const examples = computed(() => {
   const e = entry.value;
   if (!e) return [];
   // a kanji's examples are the sentences of the words it is used in
-  const ids = e.kanji ? kanjiWords(byId.get(e.card)).map((w) => w.id) : [...new Set([...e.cards, ...e.refs])];
+  const ids = e.kanji ? kanjiWords(kanjiById.get(e.card)).map((w) => w.id) : [...new Set([...e.cards, ...e.refs])];
   return ids.map((id) => byId.get(id)).filter((c) => c.ex).slice(0, 6);
 });
-const badge = (e) => (e.card ? cardLabel(byId.get(e.card)) : 'sentence');
-const kCard = computed(() => (entry.value?.kanji ? byId.get(entry.value.card) : null));
+const badge = (e) => (e.card ? cardLabel(byId.get(e.card) || kanjiById.get(e.card)) : 'sentence');
+const kCard = computed(() => (entry.value?.kanji ? kanjiById.get(entry.value.card) : null));
 
 // studied status of an entry: a word in two levels has two cards, and a miss on either one counts
 function entryStatus(e) {
-  const st = e.cards.map(cardStatus);
+  if (e.kanji) return 'new';
+  const st = e.cards.map(wordStatus);
   return st.includes('bad') ? 'bad' : st.includes('good') ? 'good' : 'new';
 }
 const MARK = { good: '✓', bad: '✗', new: '' };
-const pillText = (id) => {
-  const s = stats[id];
+const pillText = (id, mode) => {
+  const s = (mode === 'reading' ? readStats : stats)[id];
   return s ? `${s.last === 'b' ? '✗ Missed last time' : '✓ Known'} · ${s.g} good / ${s.b} bad` : 'Not studied yet';
 };
 
@@ -68,8 +70,8 @@ watch(() => state.view, (v) => {
         placeholder="Search kanji, kana, romaji or English…  (e.g. 事件, じけん, jiken, incident)"
         @input="sel = 0" @keydown="onKeydown" />
       <div class="seg" title="Level">
-        <button :class="{ on: !lv }" @click="setLv(null)">All</button>
-        <button v-for="l in LEVELS" :key="l" :class="{ on: lv === l }" @click="setLv(l)">N{{ l }}</button>
+        <button :class="{ on: lv === null }" @click="setLv(null)">All</button>
+        <button v-for="l in LEVELS" :key="l" :class="{ on: lv === l }" @click="setLv(l)">{{ lvName(l) }}</button>
       </div>
       <span class="muted">{{ count }}</span>
       <span class="st-legend muted" title="Your saved progress"><span><span class="dot good"></span>known</span><span><span class="dot bad"></span>missed</span></span>
@@ -77,12 +79,12 @@ watch(() => state.view, (v) => {
     <div class="dict-body">
       <ul ref="list" class="results">
         <li v-for="(e, i) in results" :key="e.w + '|' + e.r" :class="['st-' + entryStatus(e), { sel: e === entry }]"
-          :title="e.card ? STATUS_TEXT[entryStatus(e)] : ''" @click="select(i)">
+          :title="e.card && !e.kanji ? STATUS_TEXT[entryStatus(e)] : ''" @click="select(i)">
           <span class="rw"><KanjiText :text="e.w" /></span>
           <span><span class="rm">{{ e.m }}</span><span class="rr">{{ e.r }} · {{ e.rm }}</span></span>
           <span class="src"><span v-if="MARK[entryStatus(e)]" class="st-mark">{{ MARK[entryStatus(e)] }}</span>{{ e.card && inAnyCollection(e.card) ? '★ ' : '' }}{{ badge(e) }}</span>
         </li>
-        <li v-if="!results.length" class="muted empty">No matches{{ lv ? ` in N${lv}` : '' }}.</li>
+        <li v-if="!results.length" class="muted empty">No matches{{ lv !== null ? ` in ${lvName(lv)}` : '' }}.</li>
       </ul>
       <aside class="entry"><template v-if="entry">
         <div class="w-row"><span class="w jp"><KanjiText :text="entry.w" /></span>
@@ -94,22 +96,24 @@ watch(() => state.view, (v) => {
         <div v-else class="jp" style="font-size: 18px">{{ entry.r }} <span class="muted" style="font-size: 14px">{{ entry.rm }}</span></div>
         <div class="meaning">{{ entry.m }}</div>
         <span v-if="entry.pos" class="pos">{{ entry.pos }}</span>
+        <p v-for="c in entryCards.filter((c) => c.note)" :key="'n' + c.id" class="note">{{ c.note }}</p>
         <KanjiLegend />
         <div v-for="c in entryCards" :key="c.id" class="entry-acts">
           <span class="lvl">{{ cardLabel(c) }}</span>
-          <span class="st-pill" :class="'st-' + cardStatus(c.id)">{{ pillText(c.id) }}</span>
+          <span class="st-pill" :class="'st-' + cardStatus(c.id, 'meaning')">Meaning: {{ pillText(c.id, 'meaning') }}</span>
+          <span v-if="canStudy(c.id, 'reading')" class="st-pill" :class="'st-' + cardStatus(c.id, 'reading')">Reading: {{ pillText(c.id, 'reading') }}</span>
           <button class="small-btn" :class="{ on: inAnyCollection(c.id) }" @click="openPicker(c)">
             {{ inAnyCollection(c.id) ? '★' : '☆' }} Collection
           </button>
           <button class="small-btn" @click="studyCard(c.id)">Study →</button>
         </div>
         <div v-if="!entry.card" class="muted small" style="margin-top: 10px">
-          Appears in example sentences{{ entry.lvs.length ? ` (N${[...entry.lvs].sort((a, b) => b - a).join(', N')})` : '' }}.
+          Appears in example sentences{{ entry.lvs.length ? ` (${[...entry.lvs].sort((a, b) => b - a).map(lvName).join(', ')})` : '' }}.
         </div>
         <ul v-if="kCard" class="toks kwords dict-kwords">
-          <li v-for="w in kanjiWords(kCard)" :key="w.id" :class="'st-' + cardStatus(w.id)" :title="STATUS_TEXT[cardStatus(w.id)]" @click="speak(w.word)">
+          <li v-for="w in kanjiWords(kCard)" :key="w.id" :class="'st-' + wordStatus(w.id)" :title="STATUS_TEXT[wordStatus(w.id)]" @click="speak(w.word)">
             <span class="tok-w"><KanjiText :text="w.word" :mark="kCard.k" /></span>
-            <span class="tok-r">{{ w.kana }} · {{ w.romaji }} <span class="lvtag">N{{ w.lv }}</span></span>
+            <span class="tok-r">{{ w.kana }} · {{ w.romaji }} <span class="lvtag">{{ lvName(w.lv) }}</span></span>
             <span class="tok-m">{{ w.en }}</span>
           </li>
           <li v-for="w in kCard.ex" :key="w.w" @click="speak(w.w)">

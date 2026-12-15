@@ -1,0 +1,95 @@
+# Sake & Shochu
+2014|日本酒|にほんしゅ|sake
+2015|酒|さけ|alcohol; sake
+2016|お酒|おさけ|alcohol; sake
+2017|地酒|じざけ|local sake
+2018|清酒|せいしゅ|refined sake (on the label)
+2019|純米酒|じゅんまいしゅ|sake from rice only
+2020|純米|じゅんまい|rice only, no added alcohol
+2021|吟醸|ぎんじょう|rice polished to 60% or less, fragrant
+2022|純米吟醸|じゅんまいぎんじょう|rice-only ginjo
+2023|大吟醸|だいぎんじょう|rice polished to 50% or less
+2024|純米大吟醸|じゅんまいだいぎんじょう|rice-only daiginjo, the top grade
+2025|本醸造|ほんじょうぞう|sake with a little added alcohol
+2026|特別純米|とくべつじゅんまい|special rice-only sake
+2027|普通酒|ふつうしゅ|ordinary table sake
+2028|生酒|なまざけ|unpasteurised sake
+2029|生貯蔵酒|なまちょぞうしゅ|sake pasteurised once, at bottling
+2030|原酒|げんしゅ|undiluted sake
+2031|無濾過|むろか|not charcoal-filtered
+2032|無濾過生原酒|むろかなまげんしゅ|unfiltered, unpasteurised, undiluted sake
+2033|濁り酒|にごりざけ|cloudy sake
+2034|新酒|しんしゅ|new sake (winter)
+2035|古酒|こしゅ|aged sake; in Okinawa クース
+2036|ひやおろし||sake released in autumn
+2037|冷やおろし|ひやおろし|sake released in autumn
+2038|しぼりたて||freshly pressed
+2039|生酛|きもと|traditional natural starter, full flavour
+2040|山廃|やまはい|traditional starter, rich and sour
+2041|樽酒|たるざけ|sake aged in a cedar cask
+2042|発泡|はっぽう|sparkling
+2043|スパークリング日本酒|スパークリングにほんしゅ|sparkling sake
+2044|精米歩合|せいまいぶあい|how much of the rice is left after polishing
+2045|日本酒度|にほんしゅど|scale from sweet (−) to dry (+)
+2046|酸度|さんど|acidity
+2047|度数|どすう|alcohol strength
+2048|山田錦|やまだにしき|the most famous sake rice
+2049|五百万石|ごひゃくまんごく|sake rice from Niigata
+2050|雄町|おまち|sake rice from Okayama
+2051|酒米|さかまい|sake rice
+2052|酒蔵|さかぐら|sake brewery
+2053|蔵元|くらもと|sake brewery or its owner
+2054|銘柄|めいがら|brand
+2055|利き酒|ききざけ|sake tasting|Also 唎酒.
+2056|利き酒セット|ききざけセット|sake tasting set
+2057|飲み比べセット|のみくらべセット|tasting flight
+2058|熱燗|あつかん|hot sake
+2059|ぬる燗|ぬるかん|lukewarm sake
+2060|人肌燗|ひとはだかん|body-temperature sake
+2061|燗酒|かんざけ|warmed sake
+2062|お燗|おかん|warmed sake
+2063|冷酒|れいしゅ|chilled sake
+2064|冷や|ひや|room-temperature sake|Confusingly, 冷や is not chilled.
+2065|常温|じょうおん|room temperature
+2066|徳利|とっくり|sake flask
+2067|お銚子|おちょうし|sake flask
+2068|お猪口|おちょこ|small sake cup
+2069|枡|ます|square wooden cup
+2070|升|ます|square wooden cup; as しょう, 1.8 litres
+2071|枡酒|ますざけ|sake served in a square cup
+2072|一升瓶|いっしょうびん|1.8-litre bottle
+2073|四合瓶|しごうびん|720 ml bottle|Also read よんごうびん.
+2074|片口|かたくち|pouring bowl
+2075|半合|はんごう|90 ml
+2076|グラス||glass
+2077|ボトル||bottle
+2078|ボトルキープ||the bar keeps your bottle for next time
+2079|甘酒|あまざけ|sweet drink from rice malt or sake lees
+2080|焼酎|しょうちゅう|distilled spirit
+2081|芋焼酎|いもじょうちゅう|sweet potato shochu
+2082|麦焼酎|むぎじょうちゅう|barley shochu
+2083|米焼酎|こめじょうちゅう|rice shochu
+2084|黒糖焼酎|こくとうじょうちゅう|brown sugar shochu
+2085|蕎麦焼酎|そばじょうちゅう|buckwheat shochu
+2086|紫蘇焼酎|しそじょうちゅう|shiso shochu
+2087|芋|いも|sweet potato (shochu); any potato
+2088|麦|むぎ|barley (shochu)
+2089|米|こめ|rice (shochu)
+2090|本格焼酎|ほんかくしょうちゅう|single-distilled quality shochu
+2091|泡盛|あわもり|Okinawan rice spirit
+2092|ロック||on the rocks
+2093|水割り|みずわり|with water
+2094|お湯割り|おゆわり|with hot water
+2095|ソーダ割り|ソーダわり|with soda
+2096|炭酸割り|たんさんわり|with soda
+2097|お茶割り|おちゃわり|with green tea
+2098|緑茶割り|りょくちゃわり|with green tea
+2099|ウーロン割り|ウーロンわり|with oolong tea
+2100|ストレート||neat
+2101|前割り|まえわり|shochu diluted days ahead
+2102|梅干し入り|うめぼしいり|with a pickled plum in it
+2103|黒霧島|くろきりしま|a common sweet potato shochu brand
+2104|獺祭|だっさい|a famous sake from Yamaguchi
+2105|八海山|はっかいさん|a famous sake from Niigata
+2106|久保田|くぼた|a famous sake from Niigata
+2107|十四代|じゅうよんだい|a rare, prized sake from Yamagata

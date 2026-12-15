@@ -1,0 +1,93 @@
+# Yakiniku
+915|焼肉|やきにく|grilled meat at the table
+916|和牛|わぎゅう|Japanese beef breeds
+917|黒毛和牛|くろげわぎゅう|Japanese Black beef
+918|国産牛|こくさんぎゅう|beef raised in Japan (not necessarily wagyu)
+919|神戸牛|こうべぎゅう|Kobe beef|Also こうべうし, こうべビーフ.
+920|松阪牛|まつさかうし|Matsusaka beef
+921|近江牛|おうみうし|Omi beef|Read おうみ, not きんこう.
+922|米沢牛|よねざわぎゅう|Yonezawa beef
+923|飛騨牛|ひだぎゅう|Hida beef
+924|但馬牛|たじまうし|Tajima beef
+925|仙台牛|せんだいぎゅう|Sendai beef
+926|牛肉|ぎゅうにく|beef
+927|カルビ||short rib
+928|上カルビ|じょうカルビ|premium short rib
+929|特上カルビ|とくじょうカルビ|top-grade short rib
+930|中落ちカルビ|なかおちカルビ|rib finger meat
+931|骨付きカルビ|ほねつきカルビ|short rib on the bone
+932|三角バラ|さんかくバラ|marbled chuck short rib
+933|ロース||loin
+934|上ロース|じょうロース|premium loin
+935|特上ロース|とくじょうロース|top-grade loin
+936|リブロース||rib-eye
+937|サーロイン||sirloin
+938|ヒレ||fillet, tenderloin|Also フィレ, ヘレ in Osaka.
+939|シャトーブリアン||chateaubriand
+940|肩ロース|かたロース|chuck roll
+941|ザブトン||marbled chuck flap|"Floor cushion".
+942|ミスジ||top blade
+943|ウワミスジ||upper shoulder
+944|とうがらし||shoulder clod cut (looks like a chilli)
+945|クリ||shoulder clod heart
+946|イチボ||rump cap
+947|ランプ||rump
+948|カイノミ||flap meat near the fillet
+949|トモサンカク||tri-tip
+950|シンシン||centre of the knuckle
+951|マルシン||knuckle
+952|内もも|うちもも|topside
+953|外もも|そともも|silverside
+954|すね||shank
+955|ハラミ||skirt steak|Looks like meat, sold as offal.
+956|上ハラミ|じょうハラミ|premium skirt
+957|サガリ||hanging tender
+958|牛タン|ぎゅうタン|beef tongue
+959|タン塩|タンしお|tongue with salt
+960|上タン塩|じょうタンしお|premium salted tongue
+961|ネギタン塩|ネギタンしお|salted tongue with leek
+962|タン先|タンさき|tip of the tongue
+963|厚切りタン|あつぎりタン|thick-cut tongue
+964|ホルモン||offal, usually intestine
+965|シマチョウ||large intestine|Also テッチャン.
+966|テッチャン||large intestine
+967|マルチョウ||small intestine turned inside out
+968|小腸|しょうちょう|small intestine
+969|ミノ||first stomach
+970|ハチノス||honeycomb tripe
+971|センマイ||third stomach
+972|センマイ刺し|センマイさし|third stomach, served cold
+973|ギアラ||fourth stomach
+974|赤センマイ|あかセンマイ|fourth stomach
+975|ウルテ||windpipe
+976|コブクロ||pork womb
+977|テール||oxtail
+978|テールスープ||oxtail soup
+979|牛すじ|ぎゅうすじ|beef tendon
+980|ホホ肉|ホホにく|cheek
+981|豚トロ|とんトロ|fatty pork neck
+982|サンチュ||lettuce for wrapping
+983|ナムル||seasoned vegetables
+984|キムチ盛り合わせ|キムチもりあわせ|assorted kimchi
+985|カクテキ||radish kimchi
+986|オイキムチ||cucumber kimchi
+987|チョレギサラダ||Korean-style green salad
+988|クッパ||rice in soup
+989|ビビンバ||rice with vegetables, meat and egg
+990|石焼きビビンバ|いしやきビビンバ|bibimbap in a hot stone bowl
+991|冷麺|れいめん|cold Korean noodles
+992|盛岡冷麺|もりおかれいめん|cold noodles from Morioka
+993|わかめスープ||wakame soup
+994|卵スープ|たまごスープ|egg soup
+995|焼き野菜|やきやさい|vegetables for grilling
+996|希少部位|きしょうぶい|rare cuts
+997|部位|ぶい|cut, part of the animal
+998|一頭買い|いっとうがい|bought as a whole animal
+999|塩だれ|しおだれ|salt sauce
+1000|味噌だれ|みそだれ|miso sauce
+1001|ニンニク||garlic
+1002|焼き加減|やきかげん|how well done
+1003|レア||rare
+1004|ミディアム||medium
+1005|ウェルダン||well done
+1006|ジンギスカン||grilled lamb from Hokkaido

@@ -1,0 +1,71 @@
+# Notices
+154|売り切れ|うりきれ|sold out
+155|完売|かんばい|all sold
+156|品切れ|しなぎれ|out of stock
+157|終了|しゅうりょう|finished for today
+158|なくなり次第終了|なくなりしだいしゅうりょう|available until it runs out
+159|始めました|はじめました|now serving|冷やし中華始めました is the classic sign of summer.
+160|あります||we have it|Also 有ります, or the old sign あり〼.
+161|ございます||we have it (polite)
+162|準備中|じゅんびちゅう|not open yet
+163|営業中|えいぎょうちゅう|open
+164|営業時間|えいぎょうじかん|opening hours
+165|定休日|ていきゅうび|regular closing day
+166|年中無休|ねんじゅうむきゅう|open all year
+167|本日貸切|ほんじつかしきり|closed for a private party today
+168|予約|よやく|reservation
+169|要予約|ようよやく|must be ordered in advance
+170|前日まで|ぜんじつまで|by the day before
+171|予約席|よやくせき|reserved seat
+172|満席|まんせき|full
+173|相席|あいせき|sharing a table with strangers
+174|個室|こしつ|private room
+175|座敷|ざしき|tatami seating
+176|掘りごたつ|ほりごたつ|low table with a pit for your legs
+177|カウンター席|カウンターせき|counter seats
+178|テーブル席|テーブルせき|table seats
+179|禁煙|きんえん|no smoking
+180|喫煙|きつえん|smoking allowed
+181|全席禁煙|ぜんせききんえん|no smoking at any seat
+182|食券|しょっけん|meal ticket from the machine
+183|券売機|けんばいき|ticket machine
+184|先払い|さきばらい|pay first
+185|後払い|あとばらい|pay after
+186|会計|かいけい|the bill
+187|お会計|おかいけい|the bill (polite)
+188|勘定|かんじょう|the bill (older word)
+189|現金のみ|げんきんのみ|cash only
+190|注文|ちゅうもん|order
+191|ご注文|ごちゅうもん|your order
+192|追加注文|ついかちゅうもん|further order
+193|お持ち帰り|おもちかえり|takeaway
+194|テイクアウト||takeaway
+195|店内|てんない|eating in
+196|出前|でまえ|delivery
+197|お時間いただきます|おじかんいただきます|this takes a while to prepare
+198|少々|しょうしょう|a little; a moment
+199|お選びください|おえらびください|please choose
+200|選べる|えらべる|you can choose
+201|お好み|おこのみ|to your liking
+202|お一人様一品|おひとりさまいっぴん|one order per person, please
+203|ワンドリンク制|ワンドリンクせい|one drink minimum
+204|お申し付けください|おもうしつけください|please ask us
+205|店員|てんいん|staff
+206|写真はイメージです|しゃしんはイメージです|the photo is only an illustration
+207|仕入れ|しいれ|the day's purchase from the market
+208|仕入れにより|しいれにより|depending on the day's catch
+209|内容|ないよう|contents
+210|変更|へんこう|change
+211|場合がございます|ばあいがございます|may happen|内容が変更になる場合がございます: contents may change.
+212|未成年|みせいねん|under age
+213|飲酒運転|いんしゅうんてん|drink-driving
+214|二十歳未満|にじゅっさいみまん|under twenty (no alcohol)|二十歳 on its own is usually はたち.
+215|税込価格|ぜいこみかかく|price with tax
+216|表示価格|ひょうじかかく|the price shown
+217|セルフサービス||self-service
+218|お冷|おひや|glass of cold water
+219|お手拭き|おてふき|hand towel
+220|おしぼり||wet towel
+221|箸|はし|chopsticks
+222|割り箸|わりばし|disposable chopsticks
+223|取り皿|とりざら|small plate for sharing

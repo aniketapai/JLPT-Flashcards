@@ -1,25 +1,23 @@
 # Kotobako 言葉箱
 
-Flashcards for JLPT **N5, N4 and N3**: 3,219 vocabulary cards and 753 kanji cards. It is the Flutter
+Flashcards for JLPT **N5, N4 and N3**: 3,219 vocabulary cards. It is the Flutter
 version of the Vue web app in the parent folder. You can also make **collections**: named decks of
 your own that you can practise on their own.
 
-| Level | Words | Kanji |
-|---|---|---|
-| N5 | 687 | 103 |
-| N4 | 639 | 204 |
-| N3 | 1,893 | 446 |
+| Level | Words |
+|---|---|
+| N5 | 687 |
+| N4 | 639 |
+| N3 | 1,893 |
 
 ## Features
 
-- **Levels and modes**: pick N5, N4 or N3, then *Words* or *Kanji*. Each level and mode keeps its own
-  card range.
+- **Levels**: pick N5, N4 or N3. Each level keeps its own card range.
+- **Meaning or Reading**: *Meaning* asks what a word means, in either direction. *Reading* shows the word
+  in kanji and asks how to read it, and skips words written in kana only. Each has its own progress.
 - **Study**: tap to flip, swipe right for *Good* and left for *Again*, or use the buttons. Missed cards come
   back a few cards later. Undo, JP→EN / EN→JP / mixed, range or collection as the deck, filter by
   *last missed* or *not studied*, and shuffle.
-- **Kanji cards** teach each kanji through words that use it. The front shows the kanji and a key
-  word. The back shows its on and kun readings, every deck word that uses it, and an example
-  sentence.
 - **Kanji levels**: every kanji is underlined by its JLPT kanji level: N5 green, N4 yellow, N3 red,
   others grey dashed.
 - **Back of card**: reading, romaji, meaning, an example sentence with furigana and romaji toggles,
@@ -27,6 +25,8 @@ your own that you can practise on their own.
 - **Dictionary**: search all levels (or one) by kanji, kana, romaji or English, then listen to a word, add it to a collection
   or study it.
 - **Collections**:
+  - Each one is for *Meaning* or *Reading*, and practising it asks for that. A card's bookmark adds it to the
+    collection for the way you are studying.
   - Create, rename or delete a collection (delete can be undone).
   - Add words from a card's bookmark, from the Dictionary, from the word picker (search or by card-number
     range), or from the missed words of a finished session.
@@ -34,7 +34,7 @@ your own that you can practise on their own.
   - Each collection shows a known / missed / new bar. *Practise* drills the whole collection;
     *Missed* drills only the words you got wrong last time.
 - **Saved progress**: every card you grade is marked everywhere it appears: in the Dictionary, in the
-  word picker, on the card and in a kanji's word list. Green ✓ means last marked Good and red ✗ means
+  word picker and on the card. Green ✓ means last marked Good and red ✗ means
   last marked Bad.
 - **Local database**: progress, settings, collections, the open session and the open tab are saved
   on the device:

@@ -29,7 +29,7 @@ async function newCollection() {
             <input type="checkbox" :checked="c.ids.includes(ui.pickerCard.id)"
               @change="setInCollection(c, ui.pickerCard.id, $event.target.checked)" />
             <span class="grow">{{ c.name }}</span>
-            <span class="muted small">{{ c.ids.length }} word{{ c.ids.length === 1 ? '' : 's' }}</span>
+            <span class="muted small">{{ c.kind }} · {{ c.ids.length }} word{{ c.ids.length === 1 ? '' : 's' }}</span>
           </label>
         </li>
         <li v-if="!collections.length" class="muted small">No collections yet. Make one to group words you want to drill together.</li>

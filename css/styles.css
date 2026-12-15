@@ -175,13 +175,14 @@ dialog p { font-size: 12px; }
 .klegend .kl { font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: var(--fg); }
 .pos + .klegend { display: inline-flex; margin-left: 12px; vertical-align: middle; margin-top: 0; }
 
-/* kanji cards */
-.front .key-word { font-size: 34px; margin-top: 6px; }
-.word-head .kbig { font-size: 64px; }
+/* reading mode: the reading is the answer, so it is as prominent as the word */
+.word-head.ask-reading .kana { font-size: 34px; font-weight: 500; }
+
+/* kanji entries in the dictionary */
 .onkun { display: flex; gap: 16px; font-size: 13px; margin-top: 8px; }
 .onkun .jp { color: var(--fg); }
 .kwords li { cursor: pointer; }
-/* words column beside a kanji card: the grid row stretches it to the card's height,
+/* words column beside the card: the grid row stretches it to the card's height,
    and the absolutely placed inner box scrolls, so the list never makes the card taller */
 .stage.with-kcol { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; }
 .stage.with-kcol .back { grid-template-columns: 1fr; }
@@ -360,3 +361,10 @@ button.say.small { width: 24px; height: 24px; font-size: 11px; vertical-align: m
 .st-pill.st-good { border-color: var(--good); color: var(--good); }
 .st-pill.st-bad { border-color: var(--bad); color: var(--bad); }
 .st-legend { display: flex; gap: 12px; font-size: 11px; }
+
+/* Menu deck: section picker, usage note, what a compound is made of */
+.sections { width: 100%; margin: 6px 0 2px; }
+.note { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: var(--muted); max-width: 60ch; }
+.parts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 12px 0 4px; }
+.part { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 1px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px; background: none; text-align: left; font-size: 12px; }
+.part .jp { font-size: 18px; }

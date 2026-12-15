@@ -1,9 +1,9 @@
-import { CARDS, KANJI } from '../store.js';
+import { CARDS, KANJI, MENU } from '../store.js';
 import { toHiragana, romajiToHiragana } from './kana.js';
 import { isPunct } from './text.js';
 
 // One entry per word|reading. Deck words come first (N5, then N4, then N3, so a word that appears in two
-// levels points at the easier card); words that only appear inside example sentences follow.
+// levels points at the easier card) and the menu words; words that only appear inside example sentences follow.
 function buildDict() {
   const map = new Map();
   for (const c of CARDS) {
@@ -18,6 +18,7 @@ function buildDict() {
       if (isPunct(t) || !t.m) continue;
       const k = t.w + '|' + t.r;
       let e = map.get(k);
+      if (!e && c.lv === MENU) continue; // prices and the like
       if (!e) map.set(k, (e = { w: t.w, r: t.r, rm: t.rm, m: t.m, cards: [], lvs: [], refs: [] }));
       if (!e.card && !e.lvs.includes(c.lv)) e.lvs.push(c.lv); // sentence words: the levels they turn up in
       if (!e.refs.includes(c.id)) e.refs.push(c.id);
@@ -46,10 +47,10 @@ export const MAX_RESULTS = 200;
 
 /**
  * Search by kanji, kana, romaji or English.
- * opts.lv: only entries from that level; opts.cardsOnly: only deck words; opts.limit.
+ * opts.lv: only entries from that level; opts.cardsOnly: only deck words (no kanji); opts.limit.
  */
 export function search(qRaw, { lv = null, cardsOnly = false, limit = MAX_RESULTS } = {}) {
-  const pool = DICT.filter((e) => (!cardsOnly || e.card) && (!lv || e.lvs.includes(lv)));
+  const pool = DICT.filter((e) => (!cardsOnly || (e.card && !e.kanji)) && (lv === null || e.lvs.includes(lv)));
   const q = qRaw.trim().toLowerCase();
   if (!q) return pool.filter((e) => e.card).slice(0, limit);
   const latin = /^[a-z\s'\-āīūēōâîûêô]+$/.test(q);

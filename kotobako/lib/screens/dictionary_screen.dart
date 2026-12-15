@@ -108,12 +108,12 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
             child: SegmentedButton<int>(
               showSelectedIcon: false,
               segments: [
-                const ButtonSegment(value: 0, label: Text('All')),
-                for (final lv in levels) ButtonSegment(value: lv, label: Text('N$lv')),
+                const ButtonSegment(value: -1, label: Text('All')),
+                for (final lv in levels) ButtonSegment(value: lv, label: Text(lvName(lv))),
               ],
-              selected: {_lv ?? 0},
+              selected: {_lv ?? -1},
               onSelectionChanged: (v) {
-                _lv = v.first == 0 ? null : v.first;
+                _lv = v.first == -1 ? null : v.first;
                 _search(_q.text);
               },
             ),
@@ -203,7 +203,7 @@ class _ResultTile extends StatelessWidget {
                   child: Text(
                     e.card == null
                         ? 'sentence'
-                        : '${AppStore.instance.inAnyCollection(e.card!) ? '★ ' : ''}${AppStore.cardLabel(AppStore.instance.byId[e.card!]!)}',
+                        : '${AppStore.instance.inAnyCollection(e.card!) ? '★ ' : ''}${AppStore.cardLabel((AppStore.instance.byId[e.card!] ?? AppStore.instance.kanjiById[e.card!])!)}',
                     style: TextStyle(fontSize: 10, color: p.muted),
                   ),
                 ),
@@ -227,8 +227,9 @@ class EntryDetail extends StatelessWidget {
     final p = context.pal;
     final store = AppStore.instance;
     final e = entry;
-    final cards = [for (final id in e.cards) store.byId[id]!];
-    final kCard = e.kanji ? cards.first : null;
+    // a kanji is only looked up here; words can be studied and collected
+    final cards = [if (!e.kanji) for (final id in e.cards) store.byId[id]!];
+    final kCard = e.kanji ? store.kanjiById[e.cards.first] : null;
     final kWords = kCard == null ? const <VocabCard>[] : store.kanjiWords(kCard);
     // a kanji's examples are the sentences of the words it is used in
     final ids = kCard != null ? [for (final w in kWords) w.id] : <int>{...e.cards, ...e.refs}.toList();
@@ -289,6 +290,12 @@ class EntryDetail extends StatelessWidget {
               const KanjiLegend(),
             ],
           ),
+          for (final card in cards)
+            if (card.note != null)
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: Text(card.note!, style: TextStyle(fontSize: 14, height: 1.5, color: p.muted)),
+              ),
           // one row per card (a word can be in two levels)
           for (final card in cards) ...[
             const SizedBox(height: 12),
@@ -298,7 +305,8 @@ class EntryDetail extends StatelessWidget {
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 Text(AppStore.cardLabel(card), style: small),
-                StatusPill(card.id),
+                StatusPill(card.id, mode: 'meaning'),
+                if (store.canStudy(card.id, 'reading')) StatusPill(card.id, mode: 'reading'),
                 OutlinedButton.icon(
                   onPressed: () => showCollectionPicker(context, card),
                   icon: Icon(store.inAnyCollection(card.id) ? Icons.bookmark : Icons.bookmark_add_outlined, size: 18),
@@ -315,12 +323,12 @@ class EntryDetail extends StatelessWidget {
               ],
             ),
           ],
-          if (cards.isEmpty)
+          if (cards.isEmpty && kCard == null)
             Padding(
               padding: const EdgeInsets.only(top: 10),
               child: Text(
                 'Appears in example sentences'
-                '${e.lvs.isEmpty ? '' : ' (N${([...e.lvs]..sort((a, b) => b - a)).join(', N')})'}'
+                '${e.lvs.isEmpty ? '' : ' (${([...e.lvs]..sort((a, b) => b - a)).map(lvName).join(', ')})'}'
                 ' but isn’t one of the cards.',
                 style: small,
               ),
@@ -331,7 +339,7 @@ class EntryDetail extends StatelessWidget {
             const SizedBox(height: 8),
             for (final w in kWords)
               _WordLine(
-                  w: w.word, sub: '${w.kana} · ${w.romaji}', m: w.en, mark: kCard.word, lv: w.lv, status: store.status(w.id)),
+                  w: w.word, sub: '${w.kana} · ${w.romaji}', m: w.en, mark: kCard.word, lv: w.lv, status: store.wordStatus(w.id)),
             for (final w in kCard.kanji!.ex) _WordLine(w: w.w, sub: '${w.r} · ${w.rm}', m: w.m, mark: kCard.word),
           ],
           for (final c in examples) ...[
@@ -397,7 +405,7 @@ class _WordLine extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('$sub${lv == null ? '' : '  N$lv'}', style: jp(size: 11, color: p.muted)),
+                  Text('$sub${lv == null ? '' : '  ${lvName(lv!)}'}', style: jp(size: 11, color: p.muted)),
                   Text(m, style: const TextStyle(fontSize: 13, height: 1.3)),
                 ],
               ),

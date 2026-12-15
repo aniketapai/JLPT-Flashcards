@@ -1,0 +1,94 @@
+# Taste & Texture
+387|甘い|あまい|sweet
+388|辛い|からい|spicy
+389|甘辛|あまから|sweet and salty-spicy
+390|甘口|あまくち|mild; sweet
+391|中辛|ちゅうから|medium hot
+392|辛口|からくち|hot; (of drinks) dry
+393|激辛|げきから|extremely hot
+394|ピリ辛|ピリから|slightly spicy
+395|酸っぱい|すっぱい|sour
+396|甘酢|あまず|sweet vinegar
+397|苦い|にがい|bitter
+398|塩味|しおあじ|salt flavour
+399|醤油味|しょうゆあじ|soy flavour
+400|味噌味|みそあじ|miso flavour
+401|濃厚|のうこう|rich, thick
+402|濃いめ|こいめ|on the strong side
+403|薄め|うすめ|on the weak side
+404|あっさり||light, plain
+405|さっぱり||refreshing, not oily
+406|こってり||rich and fatty
+407|まろやか||mellow
+408|香ばしい|こうばしい|toasty, fragrant
+409|風味|ふうみ|flavour
+410|旨味|うまみ|savoury depth
+411|食感|しょっかん|texture
+412|サクサク||crisp and flaky
+413|カリカリ||crunchy
+414|パリパリ||thin and crackly
+415|ふわふわ||fluffy
+416|とろとろ||meltingly soft
+417|トロトロ||meltingly soft (the same word, for emphasis)
+418|もちもち||chewy and springy
+419|ぷりぷり||plump and bouncy (prawns)
+420|コリコリ||crunchy, gristly
+421|シャキシャキ||crisp (fresh vegetables)
+422|ねばねば||sticky and slimy (natto, okra)
+423|ジューシー||juicy
+424|熱々|あつあつ|piping hot
+425|温かい|あたたかい|warm, hot
+426|冷たい|つめたい|cold
+427|冷製|れいせい|served cold
+428|温製|おんせい|served warm
+429|柔らかい|やわらかい|tender
+430|歯ごたえ|はごたえ|bite, firmness
+431|肉厚|にくあつ|thick and meaty
+432|丸ごと|まるごと|whole
+433|たっぷり||plenty of
+434|山盛り|やまもり|heaped
+435|具だくさん|ぐだくさん|full of ingredients
+436|具材|ぐざい|ingredients, fillings
+437|新鮮|しんせん|fresh
+438|朝獲れ|あさどれ|caught this morning
+439|産地直送|さんちちょくそう|straight from the producer
+440|産地|さんち|place of origin
+441|国産|こくさん|produced in Japan
+442|北海道産|ほっかいどうさん|from Hokkaido|Place + 産 = "from there".
+443|県産|けんさん|from ... prefecture
+444|地元|じもと|local
+445|地鶏|じどり|free-range local chicken
+446|地魚|じざかな|locally caught fish
+447|天然|てんねん|wild-caught
+448|養殖|ようしょく|farmed
+449|活|かつ|live until prepared
+450|活け造り|いけづくり|sashimi from a fish kept alive until ordered|Also 活き造り (いきづくり).
+451|脂|あぶら|fat
+452|脂のった|あぶらのった|nicely fatty (fish in season)
+453|霜降り|しもふり|marbled
+454|赤身|あかみ|lean meat or lean tuna
+455|熟成|じゅくせい|aged
+456|特製|とくせい|special, made here
+457|秘伝|ひでん|secret recipe
+458|秘伝のタレ|ひでんのタレ|secret sauce
+459|伝統|でんとう|tradition
+460|昔ながら|むかしながら|old-fashioned, as it used to be
+461|元祖|がんそ|the original
+462|本場|ほんば|from the home of the dish
+463|本格的|ほんかくてき|authentic
+464|家庭の味|かていのあじ|home-style taste
+465|おふくろの味|おふくろのあじ|mother's cooking
+466|職人|しょくにん|craftsman
+467|板前|いたまえ|Japanese chef
+468|大将|たいしょう|the chef-owner
+469|料理長|りょうりちょう|head chef
+470|気まぐれ|きまぐれ|whatever the chef feels like|シェフの気まぐれサラダ: chef's whim salad.
+471|贅沢|ぜいたく|luxurious
+472|絶品|ぜっぴん|superb
+473|香り|かおり|aroma
+474|彩り|いろどり|colourful assortment
+475|ヘルシー||healthy
+476|ボリューム満点|ボリュームまんてん|very filling
+477|やみつき||addictive
+478|無添加|むてんか|no additives
+479|有機|ゆうき|organic

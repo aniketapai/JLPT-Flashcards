@@ -15,6 +15,8 @@
 // Kanji are studied through words: each kanji card lists the vocabulary cards that use it (easiest level
 // first) and the example words from the kanji deck. A kanji that sits in two kanji decks counts as the
 // easier level.
+//
+// The Menu deck (words for reading Japanese menus, ids 60000 + id) comes from data/menu/, see build-menu.mjs.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, rmSync } from 'node:fs';
 import { inflateRawSync } from 'node:zlib';
 import { tmpdir } from 'node:os';
@@ -23,6 +25,8 @@ import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
 await import('../js/kana.js');
 const { kanaToRomaji } = globalThis.Kana;
+const { romajiOf, unusedSpaces } = await import('./romaji.mjs');
+const { readMenu, MENU_LV } = await import('./build-menu.mjs');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -95,7 +99,7 @@ function readExamples(key) {
         const parts = (target ? t.slice(1) : t).split('=');
         const [w, a, b] = parts;
         const tok = parts.length === 3 ? { w, r: a, m: b } : parts.length === 2 ? { w, r: w, m: a } : { w, r: w, m: '' };
-        tok.rm = kanaToRomaji(tok.r, true);
+        tok.rm = tok.m ? romajiOf(tok.w, tok.r) : tok.r;
         if (target) tok.t = 1;
         return tok;
       });
@@ -122,7 +126,7 @@ for (const L of LEVELS) {
       no,
       word: cleanWord(kanji),
       kana,
-      romaji: romaji(kana),
+      romaji: romajiOf(cleanWord(kanji), kana.replace(/。$/, '')),
       pos,
       en: english,
       ex: examples[no] || null,
@@ -134,6 +138,13 @@ for (const L of LEVELS) {
   levels.push({ lv: L.lv, name: L.name, count: cards.length });
   all.push(...cards);
 }
+
+const menu = readMenu();
+levels.push({ lv: MENU_LV, name: 'Menu', count: menu.cards.length, sections: menu.sections });
+all.push(...menu.cards);
+console.log(`Menu: ${menu.cards.length} cards in ${menu.sections.length} sections.`);
+
+for (const k of unusedSpaces()) console.warn(`data/romaji-spaces.txt: nothing is read ${k}`);
 
 // --- kanji ---
 const kanji = [];

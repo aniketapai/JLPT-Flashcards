@@ -1,0 +1,64 @@
+# Hotpot & Oden
+1516|鍋|なべ|hotpot; pan
+1517|お鍋|おなべ|hotpot (polite)
+1518|寄せ鍋|よせなべ|mixed hotpot
+1519|ちゃんこ鍋|ちゃんこなべ|sumo wrestlers' hotpot
+1520|すき焼き|すきやき|beef in sweet soy, dipped in raw egg
+1521|しゃぶしゃぶ||thin meat swished in hot broth
+1522|豚しゃぶ|ぶたしゃぶ|pork shabu-shabu
+1523|冷しゃぶ|れいしゃぶ|cold sliced boiled pork
+1524|水炊き|みずたき|chicken hotpot from Fukuoka
+1525|もつ鍋|もつなべ|offal hotpot from Fukuoka
+1526|湯豆腐|ゆどうふ|tofu simmered in kelp broth
+1527|キムチ鍋|キムチなべ|kimchi hotpot
+1528|豆乳鍋|とうにゅうなべ|soy milk hotpot
+1529|味噌鍋|みそなべ|miso hotpot
+1530|石狩鍋|いしかりなべ|salmon and miso hotpot from Hokkaido
+1531|きりたんぽ鍋|きりたんぽなべ|hotpot with rice sticks from Akita
+1532|鮟鱇鍋|あんこうなべ|monkfish hotpot
+1533|牡丹鍋|ぼたんなべ|wild boar hotpot
+1534|桜鍋|さくらなべ|horse meat hotpot
+1535|鴨鍋|かもなべ|duck hotpot
+1536|軍鶏鍋|しゃもなべ|gamecock hotpot
+1537|牡蠣の土手鍋|かきのどてなべ|oyster hotpot with a wall of miso
+1538|てっちり||pufferfish hotpot
+1539|てっさ||pufferfish sashimi
+1540|ふぐ刺し|ふぐさし|pufferfish sashimi
+1541|ふぐちり||pufferfish hotpot
+1542|ひれ酒|ひれざけ|hot sake with a grilled puffer fin
+1543|蟹すき|かにすき|crab hotpot
+1544|蟹しゃぶ|かにしゃぶ|crab shabu-shabu
+1545|どじょう鍋|どじょうなべ|loach hotpot
+1546|柳川鍋|やながわなべ|loach and burdock with egg
+1547|芋煮|いもに|taro and meat stew from Yamagata
+1548|はりはり鍋|はりはりなべ|hotpot with mizuna and whale or pork
+1549|火鍋|ひなべ|Chinese spicy hotpot
+1550|一人鍋|ひとりなべ|hotpot for one
+1551|小鍋|こなべ|small pot
+1552|土鍋|どなべ|clay pot
+1553|〆の雑炊|しめのぞうすい|rice porridge made in the leftover broth
+1554|〆のうどん|しめのうどん|udon cooked in the leftover broth
+1555|〆のラーメン|しめのラーメン|ramen to finish
+1556|追加肉|ついかにく|extra meat
+1557|野菜盛り|やさいもり|vegetable platter
+1558|割り下|わりした|sweet soy broth for sukiyaki
+1559|溶き卵|ときたまご|beaten egg
+1560|ポン酢|ポンず|citrus soy sauce
+1561|胡麻だれ|ごまだれ|sesame sauce
+1562|もみじおろし||grated radish with chilli
+1563|おでん||fish cakes, egg and radish stewed in broth
+1564|ちくわ||tube-shaped fish cake
+1565|ちくわぶ||chewy wheat tube (Tokyo oden)
+1566|餅巾着|もちきんちゃく|fried tofu pouch with rice cake
+1567|ごぼう巻き|ごぼうまき|burdock wrapped in fish cake
+1568|いわしつみれ||sardine balls
+1569|ロールキャベツ||cabbage roll
+1570|しらたき||konjac noodles
+1571|こんにゃく||konjac
+1572|昆布巻き|こぶまき|rolled kelp
+1573|結び昆布|むすびこんぶ|knotted kelp
+1574|がんも||fried tofu patty (short)
+1575|黒はんぺん|くろはんぺん|dark sardine fish cake from Shizuoka
+1576|からし||Japanese mustard
+1577|練り物|ねりもの|fish-paste products
+1578|蒲鉾|かまぼこ|steamed fish cake

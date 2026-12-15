@@ -35,16 +35,17 @@ class StatusMark extends StatelessWidget {
   }
 }
 
-/// "✓ Known · 3 good / 1 bad" for one card, outlined in its status colour.
+/// "Reading: ✓ Known · 3 good / 1 bad" for one card in one study mode, outlined in its status colour.
 class StatusPill extends StatelessWidget {
   final int id;
-  const StatusPill(this.id, {super.key});
+  final String mode; // 'meaning' | 'reading'
+  const StatusPill(this.id, {super.key, required this.mode});
 
   @override
   Widget build(BuildContext context) {
     final store = AppStore.instance;
-    final st = store.stats[id];
-    final s = store.status(id);
+    final st = store.statsOf(mode)[id];
+    final s = store.status(id, mode);
     final color = statusColor(context, s) ?? context.pal.muted;
     final text = st == null
         ? 'Not studied yet'
@@ -55,7 +56,7 @@ class StatusPill extends StatelessWidget {
         border: Border.all(color: s == CardStatus.fresh ? context.pal.line : color),
         borderRadius: BorderRadius.circular(20),
       ),
-      child: Text(text, style: TextStyle(fontSize: 11, color: color)),
+      child: Text('${modes[mode]}: $text', style: TextStyle(fontSize: 11, color: color)),
     );
   }
 }

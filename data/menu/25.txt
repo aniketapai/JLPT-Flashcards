@@ -1,0 +1,69 @@
+# Seasonings
+1946|調味料|ちょうみりょう|seasonings
+1947|醤油|しょうゆ|soy sauce
+1948|薄口醤油|うすくちしょうゆ|light-coloured soy sauce (saltier)
+1949|濃口醤油|こいくちしょうゆ|standard dark soy sauce
+1950|たまり醤油|たまりじょうゆ|thick, rich soy sauce
+1951|刺身醤油|さしみじょうゆ|thick soy sauce for sashimi
+1952|出汁|だし|stock
+1953|出汁醤油|だしじょうゆ|soy sauce with stock
+1954|合わせ出汁|あわせだし|kelp and bonito stock
+1955|味噌|みそ|miso
+1956|赤味噌|あかみそ|red miso
+1957|白味噌|しろみそ|white miso
+1958|合わせ味噌|あわせみそ|blended miso
+1959|八丁味噌|はっちょうみそ|dark soybean miso from Aichi
+1960|田舎味噌|いなかみそ|rustic miso
+1961|麦味噌|むぎみそ|barley miso
+1962|ねぎ味噌|ねぎみそ|miso with leek
+1963|肉味噌|にくみそ|miso with minced meat
+1964|柚子味噌|ゆずみそ|yuzu miso
+1965|酢|す|vinegar
+1966|酢味噌|すみそ|vinegared miso
+1967|砂糖|さとう|sugar
+1968|黒糖|こくとう|brown cane sugar
+1969|蜂蜜|はちみつ|honey
+1970|味醂|みりん|sweet cooking rice wine
+1971|酒粕|さけかす|sake lees
+1972|油|あぶら|oil
+1973|胡麻油|ごまあぶら|sesame oil
+1974|オリーブオイル||olive oil
+1975|塩胡椒|しおこしょう|salt and pepper
+1976|黒胡椒|くろこしょう|black pepper
+1977|一味|いちみ|plain chilli powder
+1978|七味|しちみ|seven-spice chilli powder
+1979|一味唐辛子|いちみとうがらし|plain chilli powder
+1980|七味唐辛子|しちみとうがらし|seven-spice chilli powder
+1981|柚子胡椒|ゆずこしょう|yuzu and green chilli paste
+1982|粉山椒|こなざんしょう|ground sansho
+1983|実山椒|みざんしょう|sansho berries
+1984|和がらし|わがらし|Japanese mustard
+1985|辛子|からし|mustard|One stroke from 辛い: 辛 is "hot".
+1986|辛子明太子|からしめんたいこ|spicy cod roe
+1987|辛子味噌|からしみそ|spicy or mustard miso
+1988|辛味大根|からみだいこん|hot-tasting radish
+1989|本わさび|ほんわさび|real wasabi
+1990|酢橘|すだち|small green citrus from Tokushima|Also スダチ.
+1991|臭橙|かぼす|green citrus from Oita|Usually カボス.
+1992|橙|だいだい|bitter orange
+1993|食べるラー油|たべるラーユ|crunchy chilli oil
+1994|ネギ塩|ネギしお|salt and leek
+1995|ネギダレ||leek sauce
+1996|おろしポン酢|おろしポンず|grated radish with ponzu
+1997|ゆずポン酢|ゆずポンず|yuzu ponzu
+1998|甘だれ|あまだれ|sweet sauce
+1999|辛だれ|からだれ|spicy sauce
+2000|ごまダレ||sesame sauce
+2001|梅肉|ばいにく|pickled plum paste
+2002|海苔の佃煮|のりのつくだに|seaweed simmered in soy
+2003|ケチャップ||ketchup
+2004|マスタード||mustard (Western)
+2005|タバスコ||Tabasco
+2006|バター||butter
+2007|バター醤油|バターじょうゆ|butter and soy
+2008|塩麹|しおこうじ|salted rice malt
+2009|麹|こうじ|rice malt, koji
+2010|香辛料|こうしんりょう|spices
+2011|スパイス||spices
+2012|味付け|あじつけ|seasoning; seasoned
+2013|味付け海苔|あじつけのり|seasoned seaweed

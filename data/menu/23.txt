@@ -1,0 +1,92 @@
+# Chinese
+1758|中華料理|ちゅうかりょうり|Chinese food
+1759|町中華|まちちゅうか|cheap neighbourhood Chinese
+1760|四川料理|しせんりょうり|Sichuan cuisine
+1761|広東料理|カントンりょうり|Cantonese cuisine
+1762|北京料理|ペキンりょうり|Beijing cuisine
+1763|上海料理|シャンハイりょうり|Shanghai cuisine
+1764|台湾料理|たいわんりょうり|Taiwanese cuisine
+1765|飲茶|ヤムチャ|dim sum
+1766|点心|てんしん|dim sum
+1767|焼き餃子|やきぎょうざ|pan-fried dumplings
+1768|水餃子|すいぎょうざ|boiled dumplings
+1769|揚げ餃子|あげぎょうざ|deep-fried dumplings
+1770|蒸し餃子|むしぎょうざ|steamed dumplings
+1771|羽根つき餃子|はねつきぎょうざ|dumplings with a crisp lace "wing"
+1772|海老蒸し餃子|えびむしぎょうざ|steamed prawn dumplings
+1773|小籠包|ショウロンポウ|soup dumplings|Also しょうろんぽう.
+1774|焼売|シューマイ|steamed pork dumplings|Also しゅうまい, シウマイ.
+1775|春巻き|はるまき|spring rolls
+1776|生春巻き|なまはるまき|fresh rice-paper rolls
+1777|肉まん|にくまん|steamed pork bun
+1778|豚まん|ぶたまん|steamed pork bun (Kansai)
+1779|ワンタン||wonton|Also 雲呑.
+1780|ワンタンスープ||wonton soup
+1781|炒飯|チャーハン|fried rice
+1782|五目炒飯|ごもくチャーハン|fried rice with many ingredients
+1783|蟹炒飯|かにチャーハン|crab fried rice
+1784|海老炒飯|えびチャーハン|prawn fried rice
+1785|高菜炒飯|たかなチャーハン|fried rice with pickled greens
+1786|あんかけ炒飯|あんかけチャーハン|fried rice in thick sauce
+1787|五目|ごもく|with many ingredients ("five items")
+1788|麻婆豆腐|マーボーどうふ|tofu in spicy mince sauce
+1789|麻婆茄子|マーボーなす|aubergine in spicy mince sauce
+1790|麻婆春雨|マーボーはるさめ|glass noodles in spicy mince sauce
+1791|麻婆丼|マーボーどん|spicy tofu over rice
+1792|陳麻婆豆腐|ちんマーボーどうふ|Sichuan-style numbing tofu
+1793|回鍋肉|ホイコーロー|twice-cooked pork with cabbage
+1794|青椒肉絲|チンジャオロース|shredded beef or pork with green pepper
+1795|酢豚|すぶた|sweet and sour pork
+1796|黒酢酢豚|くろずすぶた|black vinegar pork
+1797|黒酢|くろず|black vinegar
+1798|海老チリ|えびチリ|prawns in chilli sauce|Also エビチリ.
+1799|海老のチリソース|えびのチリソース|prawns in chilli sauce
+1800|海老マヨネーズ|えびマヨネーズ|prawns in mayonnaise
+1801|八宝菜|はっぽうさい|stir-fried "eight treasures"
+1802|レバニラ||liver with garlic chives
+1803|レバニラ炒め|レバニラいため|liver fried with garlic chives
+1804|ニラレバ||liver with garlic chives
+1805|野菜炒め|やさいいため|stir-fried vegetables
+1806|肉野菜炒め|にくやさいいため|stir-fried meat and vegetables
+1807|木須肉|ムースーロー|pork, egg and wood ear stir-fry
+1808|空心菜|くうしんさい|water spinach
+1809|空心菜炒め|くうしんさいいため|stir-fried water spinach
+1810|油淋鶏|ユーリンチー|fried chicken with leek vinegar sauce
+1811|棒棒鶏|バンバンジー|cold chicken with sesame sauce
+1812|よだれ鶏|よだれどり|cold chicken in chilli oil|"Drooling chicken".
+1813|鶏のカシューナッツ炒め|とりのカシューナッツいため|chicken with cashew nuts
+1814|かに玉|かにたま|crab omelette
+1815|北京ダック|ペキンダック|Peking duck
+1816|叉焼|チャーシュー|Chinese roast pork
+1817|皮蛋|ピータン|century egg
+1818|ピータン豆腐|ピータンどうふ|tofu with century egg
+1819|搾菜|ザーサイ|pickled mustard stem
+1820|鱶鰭|ふかひれ|shark fin|Also フカヒレ.
+1821|燕の巣|つばめのす|bird's nest
+1822|豆鼓|トウチ|fermented black beans
+1823|豆板醤|トウバンジャン|chilli bean paste
+1824|甜麺醤|テンメンジャン|sweet bean paste
+1825|花椒|ホアジャオ|Sichuan pepper|Also かしょう.
+1826|八角|はっかく|star anise
+1827|香菜|シャンツァイ|coriander|パクチー at Thai places.
+1828|五香粉|ウーシャンフェン|five-spice powder
+1829|酸辣湯|サンラータン|hot and sour soup|Also スーラータン.
+1830|酸辣湯麺|サンラータンメン|hot and sour noodle soup
+1831|刀削麺|とうしょうめん|knife-cut noodles
+1832|湯麺|タンメン|salt noodle soup with vegetables|Looks like 担々麺 but is a different dish.
+1833|麻辣湯|マーラータン|numbing spicy soup
+1834|麻辣|マーラー|numbing and spicy
+1835|ビーフン||rice noodles
+1836|焼きビーフン|やきビーフン|fried rice noodles
+1837|五目焼きそば|ごもくやきそば|fried noodles with many ingredients
+1838|固焼きそば|かたやきそば|crisp fried noodles
+1839|魯肉飯|ルーローハン|Taiwanese braised pork rice
+1840|大根餅|だいこんもち|fried radish cake
+1841|中華スープ|ちゅうかスープ|Chinese-style soup
+1842|玉子スープ|たまごスープ|egg drop soup
+1843|胡麻団子|ごまだんご|fried sesame balls
+1844|杏仁豆腐|あんにんどうふ|almond jelly|Also きょうにんどうふ.
+1845|マンゴープリン||mango pudding
+1846|紹興酒|しょうこうしゅ|Shaoxing rice wine
+1847|白酒|パイチュウ|strong Chinese spirit|しろざけ is a sweet white sake, a different drink.
+1848|烏龍茶|ウーロンちゃ|oolong tea

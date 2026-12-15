@@ -1,0 +1,115 @@
+# Fish & Sashimi
+648|お造り|おつくり|sashimi (polite)
+649|刺し盛り|さしもり|sashimi platter
+650|刺身盛り合わせ|さしみもりあわせ|assorted sashimi
+651|舟盛り|ふなもり|sashimi served on a wooden boat
+652|鮮魚|せんぎょ|fresh fish
+653|魚|さかな|fish
+654|焼き魚|やきざかな|grilled fish
+655|煮魚|にざかな|simmered fish
+656|青魚|あおざかな|oily blue-backed fish
+657|白身|しろみ|white fish
+658|鮪|まぐろ|tuna|Fish kanji have 魚 on the left; the right side is the clue.
+659|本鮪|ほんまぐろ|bluefin tuna
+660|黒鮪|くろまぐろ|bluefin tuna
+661|南鮪|みなみまぐろ|southern bluefin tuna
+662|インド鮪|インドまぐろ|southern bluefin tuna
+663|目鉢鮪|めばちまぐろ|bigeye tuna
+664|鬢長鮪|びんちょうまぐろ|albacore|Often ビントロ for the belly.
+665|大トロ|おおトロ|fattiest tuna belly
+666|中トロ|ちゅうトロ|medium-fatty tuna belly
+667|トロ||fatty tuna belly
+668|ビントロ||albacore belly
+669|中落ち|なかおち|tuna scraped from the bone
+670|鮭|さけ|salmon|Also しゃけ in everyday speech.
+671|サーモン||salmon (raw)
+672|鯛|たい|sea bream
+673|真鯛|まだい|red sea bream
+674|金目鯛|きんめだい|splendid alfonsino
+675|石鯛|いしだい|striped beakfish
+676|甘鯛|あまだい|tilefish
+677|黒鯛|くろだい|black sea bream
+678|平目|ひらめ|flounder|Also 鮃.
+679|鰈|かれい|flatfish, righteye flounder
+680|縁側|えんがわ|fin muscle of flounder
+681|鯖|さば|mackerel
+682|関鯖|せきさば|prized mackerel from Oita
+683|金華鯖|きんかさば|prized mackerel from Miyagi
+684|鯵|あじ|horse mackerel
+685|縞鯵|しまあじ|striped jack
+686|関鯵|せきあじ|prized horse mackerel from Oita
+687|鰯|いわし|sardine|魚 + 弱 (weak).
+688|鰹|かつお|bonito
+689|初鰹|はつがつお|first bonito of spring, lean
+690|戻り鰹|もどりがつお|returning autumn bonito, fatty
+691|鰹のたたき|かつおのたたき|seared bonito
+692|鰤|ぶり|yellowtail, adult|魚 + 師 (the last month): best in winter.
+693|寒鰤|かんぶり|winter yellowtail
+694|ハマチ||young yellowtail
+695|勘八|かんぱち|greater amberjack|Also 間八.
+696|平政|ひらまさ|yellowtail amberjack
+697|鰆|さわら|Spanish mackerel|魚 + 春 (spring).
+698|鱸|すずき|sea bass
+699|鱈|たら|cod|魚 + 雪 (snow).
+700|真鱈|まだら|Pacific cod
+701|銀鱈|ぎんだら|black cod
+702|鱧|はも|pike conger|Kyoto summer fish.
+703|穴子|あなご|sea eel
+704|鰻|うなぎ|freshwater eel
+705|鮎|あゆ|sweetfish|A summer river fish, grilled whole with salt.
+706|岩魚|いわな|char
+707|山女魚|やまめ|landlocked cherry salmon
+708|虹鱒|にじます|rainbow trout
+709|鱒|ます|trout
+710|鮟鱇|あんこう|monkfish
+711|あん肝|あんきも|monkfish liver
+712|喜知次|きちじ|thornyhead rockfish, also キンキ
+713|キンキ||thornyhead rockfish
+714|のどぐろ||blackthroat seaperch|Official name: 赤鯥 (あかむつ).
+715|鯥|むつ|gnomefish
+716|目張|めばる|rockfish
+717|笠子|かさご|scorpionfish
+718|虎魚|おこぜ|stonefish
+719|鯒|こち|flathead
+720|鱚|きす|sand whiting
+721|細魚|さより|halfbeak|Also 針魚.
+722|小肌|こはだ|gizzard shad, vinegared
+723|鰶|このしろ|adult gizzard shad
+724|鯡|にしん|herring|Also 鰊.
+725|身欠き鰊|みがきにしん|dried herring
+726|数の子|かずのこ|herring roe
+727|太刀魚|たちうお|beltfish
+728|皮剥|かわはぎ|filefish
+729|馬面剥|うまづらはぎ|black scraper filefish
+730|魳|かます|barracuda
+731|飛魚|とびうお|flying fish
+732|あご||flying fish (Kyushu), used for broth
+733|鯔|ぼら|grey mullet
+734|唐墨|からすみ|dried mullet roe
+735|白子|しらこ|milt, soft roe of cod
+736|鯨|くじら|whale
+737|鮫|さめ|shark
+738|鱏|えい|ray
+739|鱓|うつぼ|moray eel
+740|泥鰌|どじょう|loach
+741|鯉|こい|carp
+742|鮒|ふな|crucian carp
+743|白魚|しらうお|icefish
+744|生しらす|なましらす|raw baby sardines
+745|かぶと焼き|かぶとやき|grilled fish head
+746|カマ||the collar of the fish
+747|ぶりカマ||yellowtail collar
+748|あら汁|あらじる|soup from fish bones and trimmings
+749|潮汁|うしおじる|clear salt soup with fish
+750|つみれ||fish balls
+751|りゅうきゅう||soy-marinated raw fish from Oita
+752|ごま鯖|ごまさば|raw mackerel in sesame soy (Fukuoka)
+753|骨せんべい|ほねせんべい|crisp fried fish bones
+754|西京漬け|さいきょうづけ|marinated in sweet white miso
+755|みりん干し|みりんぼし|dried with mirin
+756|塩鮭|しおざけ|salted salmon
+757|鯖の味噌煮|さばのみそに|mackerel simmered in miso
+758|鰤大根|ぶりだいこん|yellowtail simmered with radish
+759|鰤しゃぶ|ぶりしゃぶ|yellowtail shabu-shabu
+760|秋刀魚の塩焼き|さんまのしおやき|salt-grilled saury
+761|カルパッチョ||carpaccio

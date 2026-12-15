@@ -1,0 +1,61 @@
+# Fast Food & Shops
+2629|ハンバーガー||hamburger
+2630|チーズバーガー||cheeseburger
+2631|ダブルチーズバーガー||double cheeseburger
+2632|てりやきバーガー||teriyaki burger
+2633|フィッシュバーガー||fish burger
+2634|月見バーガー|つきみバーガー|burger with an egg, in autumn
+2635|ライスバーガー||burger with rice buns
+2636|ポテト||chips, French fries
+2637|バリューセット||value meal
+2638|単品ポテト|たんぴんポテト|chips on their own
+2639|Ｌサイズ|エルサイズ|large
+2640|Ｍサイズ|エムサイズ|medium
+2641|Ｓサイズ|エスサイズ|small
+2642|シェイク||milkshake
+2643|ホットドッグ||hot dog
+2644|牛めし|ぎゅうめし|beef over rice (Matsuya's word)
+2645|牛皿|ぎゅうさら|the beef without the rice
+2646|豚めし|ぶためし|pork over rice
+2647|アタマの大盛り|アタマのおおもり|extra meat, normal rice
+2648|お持ち帰り専用|おもちかえりせんよう|takeaway only
+2649|店内飲食|てんないいんしょく|eating in (10% tax)
+2650|発券|はっけん|issuing a ticket
+2651|食券をお買い求めください|しょっけんをおかいもとめください|please buy a meal ticket
+2652|お釣り|おつり|change
+2653|両替|りょうがえ|money changing
+2654|呼び出し|よびだし|call button
+2655|番号札|ばんごうふだ|number tag
+2656|受け取り|うけとり|pick-up
+2657|返却口|へんきゃくぐち|tray return
+2658|タッチパネル||touch screen
+2659|注文履歴|ちゅうもんりれき|what you have ordered so far
+2660|確定|かくてい|confirm
+2661|取り消し|とりけし|cancel
+2662|戻る|もどる|back
+2663|次へ|つぎへ|next
+2664|次|つぎ|next
+2665|数量|すうりょう|quantity
+2666|合計|ごうけい|total
+2667|小計|しょうけい|subtotal
+2668|領収書|りょうしゅうしょ|receipt (formal)
+2669|伝票|でんぴょう|order slip you take to the till
+2670|温めますか|あたためますか|shall I heat it?
+2671|温め|あたため|heating
+2672|レジ袋|レジぶくろ|carrier bag
+2673|おでん種|おでんだね|items for oden
+2674|揚げ鶏|あげどり|fried chicken piece
+2675|アメリカンドッグ||corn dog
+2676|フランクフルト||large sausage on a stick
+2677|焼きとうもろこし|やきとうもろこし|grilled corn
+2678|屋台|やたい|street stall
+2679|祭り|まつり|festival
+2680|ベビーカステラ||bite-sized sponge balls
+2681|チョコバナナ||chocolate banana
+2682|イートイン||eat-in area
+2683|フードコート||food court
+2684|詰め合わせ|つめあわせ|assorted box
+2685|お土産|おみやげ|souvenir; food to take home
+2686|試食|ししょく|free tasting
+2687|量り売り|はかりうり|sold by weight
+2688|百グラム|ひゃくグラム|100 grams

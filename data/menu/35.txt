@@ -1,0 +1,111 @@
+# Hokuriku & Chains
+2749|らーめん||ramen (spelled in hiragana)|How 8番らーめん writes it.
+2750|野菜らーめん|やさいらーめん|ramen with stir-fried vegetables|The signature dish at 8番らーめん.
+2751|唐麺|からめん|spicy soupless noodles at Hachiban
+2752|麻辣唐麺|マーラーからめん|numbing, spicy soupless noodles
+2753|辣醤|ラージャン|chilli sauce
+2754|薬膳|やくぜん|cooking with medicinal herbs
+2755|とんこつ||pork bone broth
+2756|バター風味|バターふうみ|butter flavour
+2757|辛さ|からさ|how spicy it is
+2758|辛味|からみ|spiciness; spicy topping
+2759|カラ増し|カラまし|extra chilli
+2760|シビ増し|シビまし|extra numbing pepper
+2761|辛肉|からにく|spicy minced meat
+2762|純けい|じゅんけい|hen meat, chewy and full of flavour|Akiyoshi's signature skewer.
+2763|若どり|わかどり|young chicken
+2764|若皮|わかかわ|young chicken skin
+2765|きも||liver
+2766|しんぞう||heart
+2767|心臓|しんぞう|heart
+2768|しろ||pork intestine, on a skewer menu
+2769|ピートロ||fatty pork neck
+2770|牛串|ぎゅうくし|beef skewer
+2771|うずら玉子|うずらたまご|quail egg
+2772|うずら玉子揚げ|うずらたまごあげ|fried quail eggs
+2773|玉ねぎ|たまねぎ|onion
+2774|きゅうり||cucumber
+2775|とりわさ||barely cooked chicken with wasabi
+2776|五本|ごほん|five (skewers)|Akiyoshi grills and serves skewers in fives.
+2777|十本|じゅっぽん|ten (skewers)
+2778|ミラノ風ドリア|ミラノふうドリア|Milan-style rice gratin
+2779|半熟卵のミラノ風ドリア|はんじゅくたまごのミラノふうドリア|Milan-style rice gratin with a soft egg
+2780|辛味チキン|からみチキン|spicy chicken wings
+2781|小エビ|こエビ|small shrimp
+2782|小エビのサラダ|こエビのサラダ|shrimp salad
+2783|小エビのカクテル|こエビのカクテル|shrimp cocktail
+2784|青豆|あおまめ|green peas
+2785|温サラダ|おんサラダ|warm salad
+2786|ほうれん草|ほうれんそう|spinach
+2787|ほうれん草のソテー|ほうれんそうのソテー|sautéed spinach
+2788|ムール貝のガーリック焼き|ムールがいのガーリックやき|mussels baked with garlic
+2789|エスカルゴのオーブン焼き|エスカルゴのオーブンやき|oven-baked snails
+2790|若鶏のディアボラ風|わかどりのディアボラふう|grilled chicken with a spicy herb and onion sauce
+2791|チキンのチーズ焼き|チキンのチーズやき|chicken baked with cheese
+2792|ハンバーグステーキ||hamburger steak
+2793|たらこソース||cod roe sauce
+2794|イカの墨入りスパゲッティ|イカのすみいりスパゲッティ|squid ink spaghetti
+2795|墨|すみ|ink (squid)
+2796|アラビアータ||spicy tomato pasta
+2797|プロシュート||Italian cured ham
+2798|フォッカチオ||focaccia
+2799|コーンクリームスープ||creamy corn soup
+2800|粉チーズ|こなチーズ|grated cheese
+2801|ペコリーノチーズ||pecorino cheese
+2802|ラムステーキ||lamb steak
+2803|北陸|ほくりく|the Hokuriku region: Ishikawa, Fukui and Toyama
+2804|加賀|かが|old name for southern Ishikawa
+2805|能登|のと|the Noto peninsula
+2806|金沢|かなざわ|Kanazawa|Restaurants often use the old form 金澤.
+2807|金澤|かなざわ|Kanazawa, old spelling
+2808|越前|えちぜん|old name for northern Fukui
+2809|若狭|わかさ|old name for southern Fukui
+2810|氷見|ひみ|Himi, the fishing port in Toyama
+2811|加賀野菜|かがやさい|heirloom vegetables of Kanazawa
+2812|加賀蓮根|かがれんこん|sticky Kanazawa lotus root
+2813|加賀太きゅうり|かがふときゅうり|thick Kanazawa cucumber
+2814|金時草|きんじそう|purple-backed leafy green from Kanazawa
+2815|源助大根|げんすけだいこん|thick, sweet Kanazawa radish
+2816|五郎島金時|ごろうじまきんとき|Kanazawa sweet potato
+2817|能登牛|のとうし|Noto beef|Also のとぎゅう.
+2818|能登豚|のとぶた|Noto pork
+2819|氷見牛|ひみぎゅう|Himi beef
+2820|若狭牛|わかさぎゅう|Wakasa beef
+2821|能登牡蠣|のとかき|Noto oysters|Also のとがき.
+2822|加賀治部煮|かがじぶに|Kanazawa duck or chicken stew
+2823|金沢おでん|かなざわおでん|Kanazawa-style oden|Look for 車麩, 赤巻, ふかし and 梅貝.
+2824|車麩|くるまぶ|wheel-shaped wheat gluten
+2825|赤巻|あかまき|fish cake with a red swirl
+2826|ふかし||fluffy steamed fish cake (Kanazawa oden)
+2827|梅貝|ばいがい|ivory shell
+2828|甘えび|あまえび|sweet raw shrimp
+2829|白えび|しろえび|glass shrimp from Toyama
+2830|ガスえび||local brown shrimp, sweet, hardly sold elsewhere
+2831|活ズワイガニ|かつズワイガニ|live snow crab
+2832|越前がに|えちぜんがに|snow crab from Fukui
+2833|ホタルイカ||firefly squid
+2834|いしる||Noto fish sauce
+2835|河豚の子糠漬け|ふぐのこぬかづけ|pufferfish ovaries aged in rice bran|A licensed Ishikawa speciality; years of curing make it safe.
+2836|豆冨|とうふ|tofu, lucky spelling|冨 (wealth) replaces 腐 (rot).
+2837|くずし豆冨|くずしどうふ|soft, crumbled tofu
+2838|旬料理|しゅんりょうり|seasonal cooking
+2839|どじょう||loach
+2840|どじょうの蒲焼|どじょうのかばやき|grilled loach on skewers, a Kanazawa snack
+2841|ハントンライス||Kanazawa omelette rice with fried fish
+2842|とり野菜|とりやさい|Ishikawa miso hotpot style|とり is said to come from "taking" vegetables, not chicken.
+2843|越前そば|えちぜんそば|Fukui soba
+2844|越前おろしそば|えちぜんおろしそば|cold Fukui soba with grated radish
+2845|氷見うどん|ひみうどん|thin, chewy Himi udon
+2846|棒茶|ぼうちゃ|roasted tea-stem tea
+2847|加賀棒茶|かがぼうちゃ|Kanazawa roasted stem tea
+2848|菊姫|きくひめ|sake brand from Ishikawa
+2849|天狗舞|てんぐまい|sake brand from Ishikawa
+2850|手取川|てどりがわ|sake brand from Ishikawa
+2851|加賀鳶|かがとび|sake brand from Kanazawa
+2852|宗玄|そうげん|sake brand from Noto
+2853|黒龍|こくりゅう|sake brand from Fukui
+2854|満寿泉|ますいずみ|sake brand from Toyama
+2855|立山|たてやま|sake brand from Toyama
+2856|タン元|タンもと|thick, tender base of the tongue
+2857|炙りユッケ|あぶりユッケ|seared beef tartare
+2858|鹿児島地鶏|かごしまじどり|free-range chicken from Kagoshima

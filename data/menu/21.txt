@@ -1,0 +1,82 @@
+# Kaiseki
+1615|懐石|かいせき|meal served with the tea ceremony; refined cuisine
+1616|会席|かいせき|multi-course banquet meal
+1617|懐石料理|かいせきりょうり|refined multi-course cuisine
+1618|会席料理|かいせきりょうり|banquet cuisine
+1619|割烹|かっぽう|counter restaurant with refined cooking
+1620|料亭|りょうてい|high-class traditional restaurant
+1621|精進料理|しょうじんりょうり|Buddhist vegetarian cuisine
+1622|和食|わしょく|Japanese food
+1623|日本料理|にほんりょうり|Japanese cuisine
+1624|郷土料理|きょうどりょうり|regional cooking
+1625|八寸|はっすん|tray of small seasonal bites
+1626|向付|むこうづけ|the sashimi course
+1627|椀物|わんもの|the soup course
+1628|お吸い物|おすいもの|clear soup
+1629|吸物|すいもの|clear soup
+1630|煮物椀|にものわん|simmered dish in a lidded bowl
+1631|焼物|やきもの|the grilled course; also pottery
+1632|鉢肴|はちざかな|the grilled course, served in a bowl
+1633|強肴|しいざかな|extra dish to go with sake
+1634|炊き合わせ|たきあわせ|vegetables simmered separately and served together
+1635|焚き合わせ|たきあわせ|vegetables simmered separately and served together
+1636|油物|あぶらもの|the fried course
+1637|止め椀|とめわん|the last soup
+1638|留椀|とめわん|the last soup
+1639|香の物|こうのもの|pickles (formal)
+1640|水菓子|みずがし|fruit, or a light dessert to finish
+1641|水物|みずもの|fruit, or a light dessert to finish
+1642|箸休め|はしやすめ|palate cleanser between dishes
+1643|小付|こづけ|small opening dish
+1644|付出し|つきだし|small opening dish
+1645|台の物|だいのもの|dish cooked over a small flame at the table
+1646|進肴|すすめざかな|extra dish to go with sake
+1647|造里|つくり|sashimi (decorative spelling)|Also 造り, 御造里.
+1648|食前酒|しょくぜんしゅ|aperitif
+1649|茶碗蒸し|ちゃわんむし|savoury steamed custard
+1650|真薯|しんじょ|light fish or prawn dumpling|Also 真丈, 糝薯.
+1651|海老真薯|えびしんじょ|prawn dumpling
+1652|飛龍頭|ひりょうず|fried tofu patty (Kyoto)|Also ひろうす.
+1653|蕪蒸し|かぶらむし|fish steamed under grated turnip
+1654|道明寺|どうみょうじ|coarse sticky rice flour
+1655|道明寺蒸し|どうみょうじむし|fish steamed with sticky rice
+1656|餡|あん|thick sauce; sweet bean paste
+1657|銀餡|ぎんあん|clear thick dashi sauce
+1658|鼈甲餡|べっこうあん|amber soy-based thick sauce
+1659|木の芽|きのめ|young sansho leaves
+1660|木の芽焼き|きのめやき|grilled with sansho leaves
+1661|木の芽和え|きのめあえ|dressed with sansho-leaf miso
+1662|柚子|ゆず|yuzu citrus
+1663|柚庵|ゆうあん|soy, mirin and yuzu marinade
+1664|蓬|よもぎ|mugwort
+1665|若竹煮|わかたけに|bamboo shoot with wakame
+1666|風呂吹き大根|ふろふきだいこん|soft simmered radish with miso
+1667|田楽|でんがく|grilled with sweet miso
+1668|豆腐田楽|とうふでんがく|tofu grilled with sweet miso
+1669|筑前煮|ちくぜんに|chicken and root vegetables simmered together
+1670|きんぴら||spicy-sweet fried root vegetables
+1671|きんぴらごぼう||spicy-sweet fried burdock
+1672|ひじき煮|ひじきに|simmered hijiki seaweed
+1673|治部煮|じぶに|duck stew from Kanazawa
+1675|松前漬け|まつまえづけ|squid and kelp marinated in soy
+1676|南蛮|なんばん|with chilli, leek or sweet vinegar
+1677|利休|りきゅう|with sesame (after the tea master)
+1678|吉野|よしの|thickened with kudzu starch
+1679|吉野煮|よしのに|simmered in kudzu-thickened sauce
+1680|時雨煮|しぐれに|simmered in soy with ginger
+1681|有馬煮|ありまに|simmered with sansho pepper
+1682|黄身酢|きみず|egg yolk and vinegar sauce
+1683|黄身焼き|きみやき|grilled with an egg yolk glaze
+1684|土佐酢|とさず|vinegar with bonito stock
+1685|三杯酢|さんばいず|vinegar, soy and sugar
+1686|二杯酢|にはいず|vinegar and soy
+1687|桜|さくら|cherry blossom; horse meat; spring
+1688|花見|はなみ|blossom viewing
+1689|お節|おせち|New Year dishes
+1690|お節料理|おせちりょうり|New Year dishes
+1691|雑煮|ぞうに|New Year soup with rice cake
+1692|先付三種|さきづけさんしゅ|three small starters
+1693|朝食付き|ちょうしょくつき|breakfast included
+1694|夕食|ゆうしょく|dinner
+1695|素泊まり|すどまり|room only, no meals
+1696|一泊二食付き|いっぱくにしょくつき|one night with two meals

@@ -30,7 +30,7 @@ class Dictionary {
 
   Dictionary._(this.entries);
 
-  /// Deck words come first (N5, then N4, then N3, so a word in two levels points at the easier card),
+  /// Deck words come first (N5, then N4, then N3, then the menu words, so a word in two levels points at the easier card),
   /// then words that only appear inside example sentences, then kanji.
   factory Dictionary.build(List<VocabCard> cards, List<VocabCard> kanji) {
     final map = <String, DictEntry>{};
@@ -45,6 +45,7 @@ class Dictionary {
       if (ex == null) continue;
       for (final t in ex.tokens) {
         if (isPunct(t) || t.m.isEmpty) continue;
+        if (c.lv == menuLv && !map.containsKey('${t.w}|${t.r}')) continue; // prices and the like
         final e = map.putIfAbsent('${t.w}|${t.r}', () => DictEntry(w: t.w, r: t.r, rm: t.rm, m: t.m));
         if (e.cards.isEmpty && !e.lvs.contains(c.lv)) e.lvs.add(c.lv);
         if (!e.refs.contains(c.id)) e.refs.add(c.id);
@@ -62,9 +63,9 @@ class Dictionary {
   static final _latin = RegExp(r"^[a-z\s'\-āīūēōâîûêô]+$");
 
   /// Ranked search over kanji, kana, romaji and English.
-  /// [lv] keeps entries from that level; [cardsOnly] keeps deck cards.
+  /// [lv] keeps entries from that level; [cardsOnly] keeps deck words (no kanji).
   List<DictEntry> search(String raw, {int? lv, bool cardsOnly = false, int limit = maxResults}) {
-    final pool = entries.where((e) => (!cardsOnly || e.card != null) && (lv == null || e.lvs.contains(lv)));
+    final pool = entries.where((e) => (!cardsOnly || (e.card != null && !e.kanji)) && (lv == null || e.lvs.contains(lv)));
     final q = raw.trim().toLowerCase();
     if (q.isEmpty) {
       return pool.where((e) => e.card != null).take(limit).toList();

@@ -1,0 +1,61 @@
+# Western Food
+1697|洋食|ようしょく|Japanese-style Western food
+1698|ハンバーグ||hamburger steak, no bun
+1699|和風ハンバーグ|わふうハンバーグ|hamburger steak with soy and radish
+1700|煮込みハンバーグ|にこみハンバーグ|hamburger steak stewed in sauce
+1701|チーズインハンバーグ||hamburger steak with cheese inside
+1702|おろしハンバーグ||hamburger steak with grated radish
+1703|デミグラスソース||demi-glace sauce
+1704|和風|わふう|Japanese style
+1705|洋風|ようふう|Western style
+1706|オムライス||omelette over ketchup rice
+1707|オムレツ||omelette
+1708|スクランブルエッグ||scrambled eggs
+1709|ゆで卵|ゆでたまご|boiled egg
+1710|カレーライス||curry rice
+1711|カレー||curry
+1712|ビーフカレー||beef curry
+1713|ポークカレー||pork curry
+1714|野菜カレー|やさいカレー|vegetable curry
+1715|キーマカレー||minced meat curry
+1716|ドライカレー||dry curry
+1717|スープカレー||soupy curry from Hokkaido
+1718|焼きカレー|やきカレー|baked curry from Kitakyushu
+1719|欧風カレー|おうふうカレー|rich European-style curry
+1720|ハヤシライス||hashed beef rice
+1721|ビーフシチュー||beef stew
+1722|クリームシチュー||cream stew
+1723|タンシチュー||tongue stew
+1724|ナポリタン||ketchup spaghetti
+1725|ミートソース||meat sauce
+1726|エビピラフ||prawn pilaf
+1727|ピラフ||pilaf
+1728|チキンライス||ketchup rice with chicken
+1729|ドリア||rice gratin
+1730|グラタン||gratin
+1731|マカロニグラタン||macaroni gratin
+1732|トルコライス||Nagasaki plate: pilaf, spaghetti and cutlet
+1733|ポークソテー||sautéed pork
+1734|ポークチャップ||pork in ketchup sauce
+1735|チキンソテー||sautéed chicken
+1736|ムニエル||fish fried in butter
+1737|鮭のムニエル|さけのムニエル|salmon fried in butter
+1738|コーンスープ||corn soup
+1739|コンソメスープ||clear consommé
+1740|ポタージュ||thick creamy soup
+1741|クラムチャウダー||clam chowder
+1742|ミネストローネ||minestrone
+1743|ライス付き|ライスつき|with rice
+1744|パンまたはライス||bread or rice
+1745|または||or
+1746|スープ||soup
+1747|サラダバー||salad bar
+1748|ドリンクバー||unlimited self-service soft drinks
+1749|スープバー||unlimited self-service soup
+1750|ドレッシング||dressing
+1751|和風ドレッシング|わふうドレッシング|soy-based dressing
+1752|胡麻ドレッシング|ごまドレッシング|sesame dressing
+1753|付け合わせ|つけあわせ|garnish, side vegetables
+1754|サイドメニュー||side dishes
+1755|グリル||grill
+1756|ミックスグリル||mixed grill

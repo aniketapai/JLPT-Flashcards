@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/models.dart';
 import '../state/store.dart';
 import '../theme.dart';
 
@@ -9,6 +10,25 @@ Future<void> showStudyOptions(BuildContext context) {
     isScrollControlled: true,
     builder: (context) => const _StudyOptions(),
   );
+}
+
+/// Meaning / Reading: what a card asks for.
+class StudyModeSwitch extends StatelessWidget {
+  const StudyModeSwitch({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final store = AppStore.instance;
+    return ListenableBuilder(
+      listenable: store,
+      builder: (context, _) => SegmentedButton<String>(
+        showSelectedIcon: false,
+        segments: [for (final m in modes.entries) ButtonSegment(value: m.key, label: Text(m.value))],
+        selected: {store.settings.study},
+        onSelectionChanged: (v) => store.setMode(v.first),
+      ),
+    );
+  }
 }
 
 class _StudyOptions extends StatelessWidget {
@@ -34,36 +54,23 @@ class _StudyOptions extends StatelessWidget {
               children: [
                 Text('LEVEL', style: label),
                 const SizedBox(height: 8),
-                Row(
-                  children: [
-                    Expanded(
-                      child: SegmentedButton<int>(
-                        showSelectedIcon: false,
-                        segments: [for (final lv in levels) ButtonSegment(value: lv, label: Text('N$lv'))],
-                        selected: {st.lv},
-                        onSelectionChanged: (v) => store.setLevel(v.first),
-                      ),
-                    ),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: SegmentedButton<String>(
-                        showSelectedIcon: false,
-                        segments: [
-                          for (final m in modes.entries) ButtonSegment(value: m.key, label: Text(m.value)),
-                        ],
-                        selected: {st.mode},
-                        onSelectionChanged: (v) => store.setMode(v.first),
-                      ),
-                    ),
-                  ],
+                SegmentedButton<int>(
+                  showSelectedIcon: false,
+                  segments: [for (final lv in levels) ButtonSegment(value: lv, label: Text(lvName(lv)))],
+                  selected: {st.lv},
+                  onSelectionChanged: (v) => store.setLevel(v.first),
                 ),
+                const SizedBox(height: 20),
+                Text('STUDY', style: label),
+                const SizedBox(height: 8),
+                const StudyModeSwitch(),
                 const SizedBox(height: 20),
                 Text('DECK', style: label),
                 const SizedBox(height: 8),
                 _DeckTile(
-                  icon: st.mode == 'kanji' ? Icons.translate : Icons.layers_outlined,
+                  icon: Icons.layers_outlined,
                   title: '${store.levelLabel} range',
-                  subtitle: '${store.n} ${st.mode == 'kanji' ? 'kanji' : 'cards'} · pick a range',
+                  subtitle: '${store.n} cards · pick a range',
                   selected: st.deck == null,
                   onTap: () => store.setDeck(null),
                 ),
@@ -71,7 +78,7 @@ class _StudyOptions extends StatelessWidget {
                   _DeckTile(
                     icon: Icons.bookmark_outline,
                     title: c.name,
-                    subtitle: '${c.ids.length} word${c.ids.length == 1 ? '' : 's'}',
+                    subtitle: '${modes[c.kind]} · ${c.ids.length} word${c.ids.length == 1 ? '' : 's'}',
                     selected: st.deck == c.id,
                     onTap: () => store.setDeck(c.id),
                   ),
@@ -84,21 +91,24 @@ class _StudyOptions extends StatelessWidget {
                 if (st.deck == null) ...[
                   const SizedBox(height: 20),
                   Text('RANGE', style: label),
-                  _RangePicker(key: ValueKey('${st.mode}${st.lv}')), // new level: fresh text fields
+                  _RangePicker(key: ValueKey(st.lv)), // new level: fresh text fields
                 ],
                 const SizedBox(height: 20),
                 Text('DIRECTION', style: label),
                 const SizedBox(height: 8),
-                SegmentedButton<String>(
-                  showSelectedIcon: false,
-                  segments: const [
-                    ButtonSegment(value: 'jp', label: Text('JP → EN')),
-                    ButtonSegment(value: 'en', label: Text('EN → JP')),
-                    ButtonSegment(value: 'mix', label: Text('Mixed')),
-                  ],
-                  selected: {st.dir},
-                  onSelectionChanged: (v) => store.setDir(v.first),
-                ),
+                if (store.reading)
+                  Text('Kanji → reading. Always from the Japanese.', style: TextStyle(fontSize: 13, color: p.muted))
+                else
+                  SegmentedButton<String>(
+                    showSelectedIcon: false,
+                    segments: const [
+                      ButtonSegment(value: 'jp', label: Text('JP → EN')),
+                      ButtonSegment(value: 'en', label: Text('EN → JP')),
+                      ButtonSegment(value: 'mix', label: Text('Mixed')),
+                    ],
+                    selected: {st.dir},
+                    onSelectionChanged: (v) => store.setDir(v.first),
+                  ),
                 const SizedBox(height: 20),
                 Text('WHICH CARDS', style: label),
                 const SizedBox(height: 8),
@@ -224,8 +234,28 @@ class _RangePickerState extends State<_RangePicker> {
           _sync();
         }, icon: Icon(i, size: 18));
 
+    final sections = store.sections;
+    final at = sections.indexWhere((s) => s.from == st.from && s.to == st.to);
     return Column(
       children: [
+        if (sections.isNotEmpty)
+          DropdownButton<int>(
+            isExpanded: true,
+            value: at < 0 ? null : at,
+            hint: const Text('Pick a section…'),
+            items: [
+              for (final (i, s) in sections.indexed)
+                DropdownMenuItem(
+                  value: i,
+                  child: Text('${s.name} (${s.to - s.from + 1})', overflow: TextOverflow.ellipsis),
+                ),
+            ],
+            onChanged: (i) {
+              if (i == null) return;
+              store.setRange(sections[i].from, sections[i].to);
+              _sync();
+            },
+          ),
         RangeSlider(
           min: 1,
           max: store.n.toDouble(),

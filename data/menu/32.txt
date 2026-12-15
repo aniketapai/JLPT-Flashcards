@@ -1,0 +1,66 @@
+# Allergies
+2564|アレルギー||allergy
+2565|食物アレルギー|しょくもつアレルギー|food allergy
+2566|アレルゲン||allergen
+2567|特定原材料|とくていげんざいりょう|allergens that must be labelled
+2568|原材料|げんざいりょう|ingredients
+2569|原産地|げんさんち|country or place of origin
+2570|卵|たまご|egg
+2571|乳|にゅう|milk (allergen label)
+2572|乳製品|にゅうせいひん|dairy products
+2573|小麦|こむぎ|wheat
+2574|落花生|らっかせい|peanuts (label)
+2575|ピーナッツ||peanuts
+2576|胡桃|くるみ|walnut|くるみ on allergy labels.
+2577|木の実|きのみ|tree nuts
+2578|ナッツ||nuts
+2579|アーモンド||almond
+2580|カシューナッツ||cashew nuts
+2581|ゼラチン||gelatine
+2582|含む|ふくむ|to contain
+2583|含まれています|ふくまれています|it contains ...
+2584|含みます|ふくみます|contains
+2585|入っています|はいっています|there is ... in it
+2586|入り|いり|with ... in it
+2587|不使用|ふしよう|not used; free of|卵不使用: made without egg.
+2588|使用|しよう|used
+2589|使用しています|しようしています|we use ...
+2590|卵不使用|たまごふしよう|made without egg
+2591|乳不使用|にゅうふしよう|made without milk
+2592|動物性|どうぶつせい|of animal origin
+2593|植物性|しょくぶつせい|plant-based
+2594|菜食|さいしょく|vegetarian diet
+2595|ベジタリアン||vegetarian
+2596|ヴィーガン||vegan|Also ビーガン.
+2597|ベジタリアン対応|ベジタリアンたいおう|suitable for vegetarians
+2598|対応|たいおう|we can accommodate
+2599|肉なし|にくなし|no meat
+2600|肉抜き|にくぬき|without the meat
+2601|魚介類|ぎょかいるい|fish and shellfish
+2602|ハラール||halal
+2603|ハラル||halal
+2604|グルテンフリー||gluten-free
+2605|米粉|こめこ|rice flour
+2606|無糖|むとう|unsweetened
+2607|低糖質|ていとうしつ|low-carb
+2608|糖質オフ|とうしつオフ|reduced carbs
+2609|糖質ゼロ|とうしつゼロ|zero carbs
+2610|減塩|げんえん|reduced salt
+2611|低カロリー|ていカロリー|low calorie
+2612|塩分|えんぶん|salt content
+2613|カロリー||calories
+2614|アルコール||alcohol
+2615|アルコール不使用|アルコールふしよう|contains no alcohol
+2616|加熱用|かねつよう|must be cooked before eating
+2617|生食用|せいしょくよう|safe to eat raw
+2618|よく焼いて|よくやいて|cook it well
+2619|食中毒|しょくちゅうどく|food poisoning
+2620|お召し上がりください|おめしあがりください|please eat or enjoy
+2621|お早めに|おはやめに|soon
+2622|賞味期限|しょうみきげん|best-before date
+2623|消費期限|しょうひきげん|use-by date
+2624|妊娠中|にんしんちゅう|pregnant
+2625|お子様|おこさま|children
+2626|お子様メニュー|おこさまメニュー|children's menu
+2627|苦手な食材|にがてなしょくざい|foods you do not like
+2628|食材|しょくざい|ingredients

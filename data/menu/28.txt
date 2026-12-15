@@ -1,0 +1,77 @@
+# Tea & Coffee
+2204|ソフトドリンク||soft drinks
+2205|水|みず|water
+2206|お水|おみず|water (polite)
+2207|お湯|おゆ|hot water
+2208|白湯|さゆ|plain hot water
+2209|炭酸水|たんさんすい|sparkling water
+2210|お茶|おちゃ|tea
+2211|緑茶|りょくちゃ|green tea
+2212|煎茶|せんちゃ|standard green tea
+2213|玉露|ぎょくろ|finest shade-grown green tea
+2214|抹茶|まっちゃ|powdered green tea
+2215|抹茶ラテ|まっちゃラテ|matcha latte
+2216|ほうじ茶|ほうじちゃ|roasted green tea
+2217|ほうじ茶ラテ|ほうじちゃラテ|roasted tea latte
+2218|玄米茶|げんまいちゃ|green tea with roasted rice
+2219|番茶|ばんちゃ|everyday green tea
+2220|麦茶|むぎちゃ|barley tea
+2221|蕎麦茶|そばちゃ|buckwheat tea
+2222|昆布茶|こぶちゃ|salty kelp tea|Not kombucha.
+2223|ウーロン茶|ウーロンちゃ|oolong tea
+2224|ジャスミン茶|ジャスミンちゃ|jasmine tea
+2225|さんぴん茶|さんぴんちゃ|jasmine tea (Okinawa)
+2226|粗茶|そちゃ|humble word for the tea you serve
+2227|新茶|しんちゃ|first tea of the year
+2228|紅茶|こうちゃ|black tea
+2229|ミルクティー||milk tea
+2230|レモンティー||lemon tea
+2231|ストレートティー||plain black tea
+2232|アイスティー||iced tea
+2233|タピオカミルクティー||bubble tea
+2234|コーヒー||coffee
+2235|ホットコーヒー||hot coffee
+2236|アイスコーヒー||iced coffee
+2237|ホット||hot; at a café, a hot coffee
+2238|アイス||iced; ice cream
+2239|ブレンドコーヒー||house blend
+2240|ブレンド||house blend
+2241|アメリカン||weak black coffee
+2242|カフェオレ||coffee with milk
+2243|カフェラテ||latte
+2244|カプチーノ||cappuccino
+2245|エスプレッソ||espresso
+2246|ウインナーコーヒー||coffee with whipped cream|"Vienna coffee": no sausage.
+2247|水出しコーヒー|みずだしコーヒー|cold brew
+2248|自家焙煎|じかばいせん|roasted in house
+2249|焙煎|ばいせん|roasting
+2250|深煎り|ふかいり|dark roast
+2251|浅煎り|あさいり|light roast
+2252|中煎り|ちゅういり|medium roast
+2253|豆乳|とうにゅう|soy milk
+2254|牛乳|ぎゅうにゅう|milk
+2255|ミルク||milk; creamer
+2256|ココア||cocoa
+2257|オレンジジュース||orange juice
+2258|りんごジュース||apple juice
+2259|グレープフルーツジュース||grapefruit juice
+2260|トマトジュース||tomato juice
+2261|果汁|かじゅう|fruit juice
+2262|果汁百パーセント|かじゅうひゃくパーセント|100% juice
+2263|野菜ジュース|やさいジュース|vegetable juice
+2264|コーラ||cola
+2265|ジンジャーエール||ginger ale
+2266|メロンソーダ||melon soda
+2267|クリームソーダ||melon soda with ice cream
+2268|ラムネ||old-fashioned lemon soda with a marble
+2269|サイダー||clear sweet soda
+2270|レモンスカッシュ||lemon soda
+2271|レモネード||lemonade
+2272|カルピス||milky sweet yoghurt-like drink
+2273|ミックスジュース||blended fruit and milk (Osaka)
+2274|スムージー||smoothie
+2275|喫茶店|きっさてん|old-style coffee shop
+2276|喫茶|きっさ|coffee shop
+2277|カフェ||café
+2278|ケーキセット||cake with a drink
+2279|ドリンクセット||with a drink

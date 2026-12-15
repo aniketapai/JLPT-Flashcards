@@ -1,0 +1,37 @@
+# Okonomiyaki
+1579|粉もん|こなもん|flour-based foods of Osaka
+1580|お好み焼き|おこのみやき|savoury cabbage pancake
+1581|広島風お好み焼き|ひろしまふうおこのみやき|layered pancake with noodles|In Hiroshima they simply call it お好み焼き.
+1582|豚玉|ぶたたま|okonomiyaki with pork|〜玉 on an okonomiyaki menu: the filling plus egg.
+1583|いか玉|いかたま|okonomiyaki with squid
+1584|海老玉|えびたま|okonomiyaki with prawn
+1585|牛すじ玉|ぎゅうすじたま|okonomiyaki with beef tendon
+1586|ミックス玉|ミックスたま|okonomiyaki with mixed fillings
+1587|モダン焼き|モダンやき|okonomiyaki with fried noodles
+1588|ねぎ焼き|ねぎやき|thin pancake full of green onion
+1589|とん平焼き|とんぺいやき|pork wrapped in omelette
+1590|もんじゃ焼き|もんじゃやき|runny griddled batter from Tokyo
+1591|明太もちもんじゃ|めんたいもちもんじゃ|monja with cod roe and rice cake
+1592|土手|どて|the ring of cabbage you build for monja
+1593|たこ焼き|たこやき|octopus balls
+1594|明石焼き|あかしやき|eggy octopus balls dipped in broth
+1595|そばめし||chopped noodles fried with rice
+1596|ソース焼きそば|ソースやきそば|noodles fried in brown sauce
+1597|塩焼きそば|しおやきそば|salt-flavoured fried noodles
+1598|海鮮焼きそば|かいせんやきそば|seafood fried noodles
+1599|目玉焼き|めだまやき|fried egg
+1600|目玉焼きのせ|めだまやきのせ|topped with a fried egg
+1601|かつお節|かつおぶし|bonito flakes|Also 鰹節.
+1602|青のり|あおのり|green seaweed flakes
+1603|マヨネーズ||mayonnaise
+1604|お好みソース|おこのみソース|okonomiyaki sauce
+1605|山芋鉄板|やまいもてっぱん|grated yam cooked on a hot plate
+1606|長芋ステーキ|ながいもステーキ|griddled yam slices
+1607|ホルモン焼きうどん|ホルモンやきうどん|udon fried with offal
+1608|鉄板餃子|てっぱんぎょうざ|dumplings on a hot plate
+1609|もちチーズ||rice cake and cheese
+1610|明太チーズ|めんたいチーズ|cod roe and cheese
+1611|明太マヨ|めんたいマヨ|cod roe mayonnaise
+1612|いか焼き|いかやき|grilled squid; squid pancake in Osaka
+1613|ヘラ||small metal spatula
+1614|鉄板|てっぱん|iron griddle

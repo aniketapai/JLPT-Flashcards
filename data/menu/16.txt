@@ -1,0 +1,92 @@
+# Ramen
+1285|ラーメン||ramen
+1286|中華そば|ちゅうかそば|ramen (the older name, usually light soy)
+1287|支那そば|しなそば|ramen (an old name)
+1288|醤油ラーメン|しょうゆラーメン|soy ramen
+1289|塩ラーメン|しおラーメン|salt ramen
+1290|味噌ラーメン|みそラーメン|miso ramen
+1291|豚骨|とんこつ|pork bone broth
+1292|豚骨ラーメン|とんこつラーメン|pork bone ramen
+1293|豚骨醤油|とんこつしょうゆ|pork bone and soy
+1294|博多ラーメン|はかたラーメン|thin noodles in pork bone broth
+1295|札幌味噌ラーメン|さっぽろみそラーメン|Sapporo miso ramen
+1296|喜多方ラーメン|きたかたラーメン|light ramen with flat curly noodles
+1297|尾道ラーメン|おのみちラーメン|soy ramen with pork back fat
+1298|家系|いえけい|thick pork-soy ramen from Yokohama
+1299|二郎系|じろうけい|huge, garlicky, vegetable-piled ramen
+1300|鶏白湯|とりパイタン|creamy chicken broth|白湯 alone can also be さゆ, hot water.
+1301|清湯|チンタン|clear broth
+1302|鶏清湯|とりチンタン|clear chicken broth
+1303|魚介|ぎょかい|fish and shellfish (broth)
+1304|魚介豚骨|ぎょかいとんこつ|fish and pork bone broth
+1305|煮干し|にぼし|dried sardines (broth)
+1306|煮干しラーメン|にぼしラーメン|dried sardine ramen
+1307|つけ麺|つけめん|noodles dipped in separate broth
+1308|油そば|あぶらそば|noodles with sauce, no soup
+1309|まぜそば||noodles mixed with sauce and toppings
+1310|台湾まぜそば|たいわんまぜそば|spicy mince mixing noodles (from Nagoya)
+1311|汁なし|しるなし|without soup
+1312|汁なし担々麺|しるなしたんたんめん|soupless dandan noodles
+1313|担々麺|たんたんめん|spicy sesame noodles|Also 担担麺, 坦々麺.
+1314|冷やし中華|ひやしちゅうか|cold noodles with toppings, summer only
+1315|冷やしラーメン|ひやしラーメン|cold ramen
+1316|チャーシューメン||ramen with lots of roast pork
+1317|わんたん麺|わんたんめん|ramen with wontons
+1318|五目ラーメン|ごもくラーメン|ramen with many toppings
+1319|野菜ラーメン|やさいラーメン|ramen with vegetables
+1320|もやしラーメン||ramen with bean sprouts
+1321|サンマーメン||ramen with thick bean sprout sauce|From Yokohama; no saury in it.
+1322|ちゃんぽん||Nagasaki noodles with seafood and vegetables
+1323|皿うどん|さらうどん|crisp noodles with thick sauce
+1324|味玉|あじたま|seasoned soft-boiled egg
+1325|煮玉子|にたまご|seasoned boiled egg
+1326|半熟|はんじゅく|soft-boiled
+1327|半熟卵|はんじゅくたまご|soft-boiled egg
+1328|固ゆで|かたゆで|hard-boiled
+1329|メンマ||seasoned bamboo shoots
+1330|なると||fish cake with a pink swirl
+1331|背脂|せあぶら|pork back fat
+1332|背脂チャッチャ|せあぶらチャッチャ|back fat sprinkled on top
+1333|香味油|こうみゆ|flavoured oil
+1334|マー油|マーユ|black garlic oil
+1335|高菜トッピング|たかなトッピング|pickled greens topping
+1336|のりトッピング||extra seaweed
+1337|トッピング||topping
+1338|全部のせ|ぜんぶのせ|with all the toppings
+1339|特製ラーメン|とくせいラーメン|the house special, with more toppings
+1340|麺|めん|noodles
+1341|細麺|ほそめん|thin noodles
+1342|太麺|ふとめん|thick noodles
+1343|中太麺|ちゅうぶとめん|medium-thick noodles
+1344|極太麺|ごくぶとめん|very thick noodles
+1345|縮れ麺|ちぢれめん|curly noodles
+1346|ストレート麺|ストレートめん|straight noodles
+1347|平打ち麺|ひらうちめん|flat noodles
+1348|自家製麺|じかせいめん|house-made noodles
+1349|麺の硬さ|めんのかたさ|firmness of the noodles
+1350|硬め|かため|firm|Hakata scale, firm to soft: 粉落とし, ハリガネ, バリカタ, カタ, 普通, やわ.
+1351|普通|ふつう|normal
+1352|柔らかめ|やわらかめ|soft
+1353|バリカタ||very firm
+1354|ハリガネ||nearly raw ("wire")
+1355|粉落とし|こなおとし|barely dipped in hot water
+1356|味の濃さ|あじのこさ|strength of flavour
+1357|油の量|あぶらのりょう|amount of oil
+1358|脂多め|あぶらおおめ|extra fat
+1359|少なめ|すくなめ|less than usual
+1360|多め|おおめ|more than usual
+1361|増し|まし|increased|ヤサイマシ: more vegetables, at 二郎-type shops.
+1362|抜き|ぬき|without
+1363|なし||none
+1364|麺少なめ|めんすくなめ|fewer noodles
+1365|ニンニク入れますか|ニンニクいれますか|do you want garlic?
+1366|ニンニク抜き|ニンニクぬき|without garlic
+1367|追い飯|おいめし|rice added to the leftover sauce
+1368|スープ割り|スープわり|broth to thin leftover dipping sauce
+1369|半チャーハン|はんチャーハン|half portion of fried rice
+1370|半チャーハンセット|はんチャーハンセット|ramen with half fried rice
+1371|餃子セット|ぎょうざセット|set with dumplings
+1372|チャーシュー丼|チャーシューどん|roast pork over rice
+1373|あつもり||dipping noodles served hot
+1374|ひやもり||dipping noodles served cold
+1375|大盛無料|おおもりむりょう|large size at no extra cost

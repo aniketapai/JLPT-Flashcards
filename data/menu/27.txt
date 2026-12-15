@@ -1,0 +1,97 @@
+# Beer & Cocktails
+2108|ビール||beer
+2109|生ビール|なまビール|draught beer
+2110|瓶ビール|びんビール|bottled beer
+2111|中瓶|ちゅうびん|500 ml bottle
+2112|大瓶|おおびん|633 ml bottle
+2113|小瓶|こびん|small bottle
+2114|中ジョッキ|ちゅうジョッキ|medium mug
+2115|大ジョッキ|だいジョッキ|large mug
+2116|小ジョッキ|しょうジョッキ|small mug
+2117|ジョッキ||beer mug
+2118|メガジョッキ||huge mug
+2119|ピッチャー||pitcher
+2120|黒ビール|くろビール|dark beer
+2121|クラフトビール||craft beer
+2122|地ビール|じビール|local beer
+2123|樽生|たるなま|draught from the keg
+2124|発泡酒|はっぽうしゅ|low-malt beer
+2125|ノンアルコール||non-alcoholic
+2126|ノンアルコールビール||non-alcoholic beer
+2127|ノンアル||non-alcoholic (short)
+2128|サワー||shochu, soda and fruit
+2129|レモンサワー||lemon sour
+2130|生レモンサワー|なまレモンサワー|sour with fresh lemon
+2131|生搾り|なましぼり|freshly squeezed
+2132|生搾りレモンサワー|なましぼりレモンサワー|freshly squeezed lemon sour
+2133|グレープフルーツサワー||grapefruit sour
+2134|梅サワー|うめサワー|plum sour
+2135|梅干しサワー|うめぼしサワー|pickled plum sour
+2136|ライムサワー||lime sour
+2137|巨峰サワー|きょほうサワー|Kyoho grape sour
+2138|カルピスサワー||Calpis sour
+2139|塩レモンサワー|しおレモンサワー|salty lemon sour
+2140|男梅サワー|おとこうめサワー|very salty plum sour
+2141|酎ハイ|ちゅうハイ|shochu with soda|Also チューハイ.
+2142|レモン酎ハイ|レモンちゅうハイ|lemon chuhai
+2143|ウーロンハイ||shochu with oolong tea
+2144|緑茶ハイ|りょくちゃハイ|shochu with green tea
+2145|ジャスミンハイ||shochu with jasmine tea
+2146|コーン茶ハイ|コーンちゃハイ|shochu with corn tea
+2147|トマトハイ||shochu with tomato juice
+2148|ホッピー||beer-flavoured mixer with shochu
+2149|白ホッピー|しろホッピー|pale Hoppy
+2150|黒ホッピー|くろホッピー|dark Hoppy
+2151|ナカ||refill of the shochu for Hoppy|中 = the inside; ソト 外 = the Hoppy bottle.
+2152|ソト||refill of the Hoppy itself
+2153|電気ブラン|でんきブラン|old Tokyo brandy blend
+2154|ハイボール||whisky and soda
+2155|角ハイボール|かくハイボール|highball with Suntory Kakubin
+2156|ジンジャーハイボール||whisky with ginger ale
+2157|コークハイ||whisky or shochu with cola
+2158|メガハイボール||giant highball
+2159|濃いめハイボール|こいめハイボール|strong highball
+2160|ウイスキー||whisky
+2161|国産ウイスキー|こくさんウイスキー|Japanese whisky
+2162|山崎|やまざき|a famous Japanese single malt
+2163|白州|はくしゅう|a famous Japanese single malt
+2164|響|ひびき|a famous Japanese blended whisky
+2165|知多|ちた|a Japanese grain whisky
+2166|梅酒|うめしゅ|plum liqueur
+2167|柚子酒|ゆずしゅ|yuzu liqueur
+2168|果実酒|かじつしゅ|fruit liqueurs
+2169|杏露酒|シンルチュウ|apricot liqueur
+2170|あらごし梅酒|あらごしうめしゅ|plum liqueur with pulp
+2171|ワイン||wine
+2172|赤ワイン|あかワイン|red wine
+2173|白ワイン|しろワイン|white wine
+2174|グラスワイン||wine by the glass
+2175|ボトルワイン||bottled wine
+2176|赤|あか|red
+2177|白|しろ|white
+2178|デキャンタ||carafe
+2179|スパークリングワイン||sparkling wine
+2180|シャンパン||champagne
+2181|サングリア||sangria
+2182|フルボディ||full-bodied
+2183|ミディアムボディ||medium-bodied
+2184|重め|おもめ|heavier
+2185|軽め|かるめ|lighter
+2186|カクテル||cocktail
+2187|カシスオレンジ||cassis and orange
+2188|カシスソーダ||cassis and soda
+2189|カシスウーロン||cassis and oolong
+2190|ファジーネーブル||peach liqueur and orange
+2191|ジントニック||gin and tonic
+2192|モスコミュール||Moscow mule
+2193|カルーアミルク||Kahlúa and milk
+2194|モヒート||mojito
+2195|ジン||gin
+2196|ウォッカ||vodka
+2197|ラム酒|ラムしゅ|rum
+2198|テキーラ||tequila
+2199|ブランデー||brandy
+2200|マッコリ||Korean cloudy rice wine
+2201|お酒が弱い方|おさけがよわいかた|people who cannot drink much
+2202|氷なし|こおりなし|no ice
+2203|氷|こおり|ice; shaved ice on a blue and red flag

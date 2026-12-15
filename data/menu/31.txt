@@ -1,0 +1,97 @@
+# Regional
+2467|北海道|ほっかいどう|Hokkaido
+2468|ちゃんちゃん焼き|ちゃんちゃんやき|salmon and vegetables griddled with miso
+2469|松前|まつまえ|with kelp (from Hokkaido)
+2470|ルイベ||half-frozen salmon sashimi
+2471|三平汁|さんぺいじる|salted fish soup from Hokkaido
+2472|いかめし||squid stuffed with rice
+2473|帯広豚丼|おびひろぶたどん|charcoal-grilled pork bowl
+2474|じゃっぱ汁|じゃっぱじる|cod trimmings soup from Aomori
+2475|せんべい汁|せんべいじる|soup with wheat crackers from Aomori
+2476|いちご煮|いちごに|sea urchin and abalone soup|No strawberries: the urchin looks like them.
+2477|じゃじゃ麺|じゃじゃめん|noodles with meat miso from Morioka
+2478|しょっつる鍋|しょっつるなべ|fish sauce hotpot from Akita
+2479|鰰|はたはた|sandfish from Akita
+2480|牛タン定食|ぎゅうタンていしょく|grilled tongue set from Sendai
+2481|芋煮会|いもにかい|riverside taro stew party
+2482|玉こんにゃく|たまこんにゃく|round konjac on a stick from Yamagata
+2483|こづゆ||festive scallop broth from Aizu
+2484|納豆汁|なっとうじる|natto miso soup
+2485|宇都宮餃子|うつのみやぎょうざ|dumplings from Utsunomiya
+2486|くさや||extremely smelly dried fish
+2487|江戸|えど|old Tokyo
+2488|のっぺ||taro and vegetable stew from Niigata
+2489|栃尾の油揚げ|とちおのあぶらあげ|huge thick fried tofu from Niigata
+2490|ホタルイカの沖漬け|ホタルイカのおきづけ|firefly squid pickled whole in soy
+2491|沖漬け|おきづけ|squid pickled in soy on the boat
+2492|へしこ||mackerel pickled in rice bran from Fukui
+2493|おやき||stuffed buckwheat buns from Nagano
+2494|馬刺し盛り合わせ|ばさしもりあわせ|assorted raw horse meat
+2495|蜂の子|はちのこ|bee or wasp larvae
+2496|蝗の佃煮|いなごのつくだに|grasshoppers simmered in soy
+2497|ざざむし||river insects simmered in soy from Nagano
+2498|富士宮焼きそば|ふじのみややきそば|firm fried noodles from Shizuoka
+2499|名古屋めし|なごやめし|Nagoya specialities
+2500|天むす|てんむす|rice ball with prawn tempura
+2501|あんかけスパ||spaghetti in peppery thick sauce (Nagoya)
+2502|手こね寿司|てこねずし|marinated bonito over sushi rice (Mie)
+2503|赤福|あかふく|rice cake under bean paste from Ise
+2504|京料理|きょうりょうり|Kyoto cuisine
+2505|鱧の湯引き|はものゆびき|blanched pike conger
+2506|湯引き|ゆびき|briefly blanched
+2507|どて焼き|どてやき|beef tendon stewed in miso (Osaka)
+2508|かす汁|かすじる|soup with sake lees
+2509|かすうどん||udon with crisp beef intestine (Osaka)
+2511|出雲そば|いずもそば|soba from Shimane
+2512|瓦そば|かわらそば|tea soba on a hot roof tile
+2513|牡蠣の土手焼き|かきのどてやき|oysters grilled with miso
+2514|鰹の塩たたき|かつおのしおたたき|seared bonito with salt (Kochi)
+2515|皿鉢料理|さわちりょうり|huge shared platter from Kochi
+2516|じゃこ天|じゃこてん|fried fish cake from Ehime
+2517|鯛そうめん|たいそうめん|sea bream with thin noodles
+2518|一銭洋食|いっせんようしょく|old-style folded pancake
+2519|辛子蓮根|からしれんこん|lotus root stuffed with mustard (Kumamoto)
+2520|だご汁|だごじる|dumpling soup from Kyushu
+2521|団子汁|だんごじる|flat dumpling soup from Oita
+2522|冷や汁|ひやじる|cold miso soup over rice from Miyazaki
+2523|地鶏の炭火焼き|じどりのすみびやき|charcoal-blackened chicken from Miyazaki
+2524|きびなご||silver-stripe herring from Kagoshima
+2525|きびなごの刺身|きびなごのさしみ|silver-stripe herring sashimi
+2526|黒豚しゃぶしゃぶ|くろぶたしゃぶしゃぶ|black pork shabu-shabu
+2527|佐世保バーガー|させぼバーガー|big burgers from Sasebo
+2528|卓袱料理|しっぽくりょうり|Nagasaki round-table cuisine
+2529|沖縄料理|おきなわりょうり|Okinawan cuisine
+2530|ラフテー||Okinawan braised pork belly
+2531|チャンプルー||Okinawan stir-fry
+2532|フーチャンプルー||wheat gluten stir-fry
+2533|ソーミンチャンプルー||thin noodle stir-fry
+2534|ジューシーご飯|ジューシーごはん|Okinawan pork and vegetable rice
+2535|島らっきょう|しまらっきょう|small pungent Okinawan shallots
+2536|ジーマーミ豆腐|ジーマーミどうふ|peanut "tofu"
+2537|豆腐よう|とうふよう|strong fermented Okinawan tofu
+2538|スク豆腐|スクどうふ|tofu with salted baby fish
+2539|グルクン||banana fish, the Okinawan emblem fish
+2540|てびち||Okinawan stewed pig's trotters
+2541|山羊汁|やぎじる|goat soup
+2542|海蛇|うみへび|sea snake (soup called イラブー汁)
+2543|オリオンビール||Okinawan beer
+2544|シークワーサー||small sour Okinawan citrus
+2545|鯨ベーコン|くじらベーコン|whale bacon
+2546|鯨の竜田揚げ|くじらのたつたあげ|fried marinated whale
+2547|生レバー|なまレバー|raw liver (beef and pork are banned)
+2548|脳みそ|のうみそ|brain
+2549|睾丸|こうがん|testicles
+2550|ホーデン||testicles (yakiton word)
+2551|白子ポン酢|しらこポンず|cod milt with ponzu
+2552|白子の天ぷら|しらこのてんぷら|cod milt tempura
+2553|河豚の白子|ふぐのしらこ|pufferfish milt
+2554|スッポン鍋|スッポンなべ|turtle hotpot
+2555|生き血|いきち|fresh blood (turtle)
+2556|蝮|まむし|viper; in Osaka also eel on rice
+2557|鮭とば|さけとば|salmon jerky
+2558|氷下魚|こまい|dried saffron cod from Hokkaido
+2559|なまこ酢|なまこす|sea cucumber in vinegar
+2560|あん肝ポン酢|あんきもポンず|monkfish liver with ponzu
+2561|莫久来|ばくらい|salted sea squirt and sea cucumber guts
+2562|うるか||salted sweetfish guts
+2563|めふん||salted salmon kidney
